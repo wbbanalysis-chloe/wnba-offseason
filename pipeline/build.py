@@ -21,6 +21,9 @@ RAW_DIR = REPO_ROOT / "data" / "raw"
 OUTPUT_PATH = REPO_ROOT / "data" / "clean" / "player_seasons.parquet"
 # Birth dates verified by hand where player_core contradicts itself across seasons.
 DOB_OVERRIDES_PATH = Path(__file__).resolve().parent / "dob_overrides.csv"
+# Players ESPN gave two athlete_ids; each row maps the old id onto the current one
+# (docs/decisions.md 2026-11-19).
+ID_MERGES_PATH = Path(__file__).resolve().parent / "id_merges.csv"
 
 RELEASE_BASE = "https://github.com/sportsdataverse/sportsdataverse-data/releases/download"
 # file stem -> release tag. Stems are what upstream names the per-season files.
@@ -203,6 +206,20 @@ def add_team_shares(df, box):
     return df.drop(columns=["team_minutes", "team_games"])
 
 
+def apply_id_merges(df, merges):
+    """Rewrite old athlete_ids to the player's current one, so a player split
+    across two ESPN ids becomes one player before anything is grouped by id.
+    """
+    mapping = dict(zip(merges["old_athlete_id"], merges["new_athlete_id"]))
+    # A chain (a -> b -> c) would leave b behind; every target must be final.
+    chained = set(mapping.values()) & set(mapping)
+    if chained:
+        raise ValueError(f"id_merges.csv maps onto ids that are themselves merged: {sorted(chained)}")
+    df = df.copy()
+    df["athlete_id"] = df["athlete_id"].replace(mapping)
+    return df
+
+
 def resolve_birth_dates(core, overrides):
     """One birth date per athlete_id, as a Series indexed by athlete_id.
 
@@ -266,8 +283,11 @@ def validate(df, box):
         )
 
 
-def build_player_seasons(box, schedules, core, dob_overrides):
+def build_player_seasons(box, schedules, core, dob_overrides, id_merges=None):
     """Raw frames in, validated player-season table out."""
+    if id_merges is not None:
+        box = apply_id_merges(box, id_merges)
+        core = apply_id_merges(core, id_merges)
     regular = filter_regular_season(box, excluded_game_ids(box, schedules))
     df = aggregate_player_seasons(regular)
     df = add_rates(df)
@@ -284,6 +304,7 @@ def main():
         schedules=load_dataset("wnba_schedule"),
         core=load_dataset("player_core"),
         dob_overrides=pd.read_csv(DOB_OVERRIDES_PATH),
+        id_merges=pd.read_csv(ID_MERGES_PATH),
     )
     OUTPUT_PATH.parent.mkdir(parents=True, exist_ok=True)
     df.to_parquet(OUTPUT_PATH, index=False)

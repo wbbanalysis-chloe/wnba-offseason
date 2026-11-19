@@ -147,7 +147,7 @@ Age = (date of the season's first regular-season game − `player_core.date_of_b
 
 All three verified values happen to match the 2026 file, but the pipeline does not rely on "most recent file wins": a conflict with no override stops the build.
 
-**Missing birth dates** — four player-seasons have no `date_of_birth` in any season's file. Per Chloe, look up only those at or above 200 minutes; all four are below it, so age stays null: Makayla Epps 2017 (64 min), Aleah Goodman 2021 (3), Raina Perez 2022 (2), Li Yueru 2022 (80). The pipeline fails if a player-season with 200+ minutes ever has a null age.
+**Missing birth dates** — four player-seasons have no `date_of_birth` in any season's file. Per Chloe, look up only those at or above 200 minutes; all four are below it, so age stays null: Makayla Epps 2017 (64 min), Aleah Goodman 2021 (3), Raina Perez 2022 (2), Li Yueru 2022 (80). (Li Yueru 2022 has an age since the 2026-11-19 ID merge below, from her other ID's birth date.) The pipeline fails if a player-season with 200+ minutes ever has a null age.
 
 **Alternative considered:** take the most recent `player_core` file's value for conflicts. Rejected by Chloe — verify against an outside source and record it.
 
@@ -203,8 +203,18 @@ A player-season needs at least 200 regular-season minutes (after the All-Star an
 
 ## 2026-10-06 — Open item: players split across more than one `athlete_id`
 
-**Status:** Open. To be handled on `fix/player-id-merges` after PR #3 merges.
+**Status:** Resolved 2026-11-19 on `fix/player-id-merges`; see the entry below.
 
 Li Yueru appears under two ESPN `athlete_id`s: `4422426` for 2022 (80 minutes, no birth date) and `4336633` for 2024–2026. The pipeline keys on `athlete_id`, so she is two different players in the output, and any before/after comparison across the split would miss her. This is the only case noticed so far; how many others exist is unknown.
 
 **Plan (Chloe, 2026-10-06):** find every player split across `athlete_id`s — same normalized name and birth date, or same name in non-overlapping seasons — build a documented merge map, and report the candidate list to Chloe before applying it.
+
+## 2026-11-19 — Merge players split across two `athlete_id`s
+
+**Decision (Chloe approved the candidate list, 2026-11-19):** merge Li Yueru's 2022 ID `4422426` into her current ID `4336633`. It is the only split found.
+
+**How the candidates were found:** all 564 `athlete_id`s in the output were compared three ways: (1) the same name after removing accents, punctuation and suffixes; (2) similar names (fuzzy match above 0.8, or the same words in a different order) in seasons that don't overlap; (3) the same birth date. Only Li Yueru matched as one person. Name changes (e.g. Skylar Diggins-Smith, Nia Coffey/Brodie, Maria Vadeeva/Kliundikova) already share one ID. All 17 same-birth-date pairs are clearly different players (e.g. A'ja Wilson and Beatrice Mompremier).
+
+**How:** `pipeline/id_merges.csv` lists `old_athlete_id → new_athlete_id` with the evidence and approval date. `build.apply_id_merges` rewrites `player_box` and `player_core` before anything is grouped by player, and refuses chained merges (A → B → C). Output still has 1,987 player-seasons; the only change is Li Yueru 2022, which now carries ID `4336633` and an age (23.1). Spot check: 128/128 against WNBA.com.
+
+**Alternative considered:** fix the ID only in downstream tables. Rejected: every later step would have to remember it, and age, stints and team shares are computed in the pipeline.
