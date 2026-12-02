@@ -1,0 +1,8 @@
+stat,weight,std_error,version,note
+oreb,0.198,0.042,1,Plus/minus regression on 2015-2026 regular-season player-games (team-season fixed effects; SE clustered by game)
+dreb,0.668,0.022,1,same
+ast,1.028,0.026,1,same
+stl,1.047,0.050,1,same
+blk,0.411,0.060,1,same
+tov,-1.031,0.039,1,same
+pf,-0.147,0.031,1,same
