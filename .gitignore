@@ -4,5 +4,4 @@ data/raw/
 .venv/
 __pycache__/
 .pytest_cache/
-data/clean/wnba_game_score.parquet
 data/clean/wnba_league_constants.csv
