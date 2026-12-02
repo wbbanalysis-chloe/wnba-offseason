@@ -256,3 +256,15 @@ Li Yueru appears under two ESPN `athlete_id`s: `4422426` for 2022 (80 minutes, n
 - Adjusting the formula to move individual players (e.g. Caitlin Clark). Rejected: that is tuning to opinion, and her gap between box score and on-court results flips sign from year to year.
 
 **Known limits:** box scores barely see defense. The 2026 champion Valkyries outscored opponents by 7.1 a game, but their box scores predict +2.2 (the largest miss of 2026). Blending in adjusted plus/minus, as Box Plus/Minus does, is future work.
+
+## 2026-12-02 — Robustness: offseason leagues compared with each other (added after seeing results)
+
+**Status:** Requested by Chloe, 2026-12-02. **Added after the main Study 1 result was known**, so it is a robustness check, not a planned test.
+
+**Why:** Rest is the weakest comparison group (31 player-offseasons, mixes rest with injury recovery, unusually bad 2023→2024), and if better players are the ones who play in an offseason league it is also the least similar group. Comparing the leagues with each other removes rest from the question.
+
+**How (notebook section 7):** For each pair (Unrivaled vs overseas, Unrivaled vs AU, AU vs overseas), keep only those two groups in the 200-minute main sample and run the model 2 and model 3 regressions, clustered by player, for Hollinger Game Score per 40 and the WNBA Game Score per 40. Holm-adjusted p-values across the three pairs within each model and metric.
+
+**Result:** no pair differs (smallest raw p = 0.24; all Holm-adjusted p ≥ 0.73). Unrivaled vs overseas could detect a gap of about 1.2 Hollinger Game Score per 40 points.
+
+**Alternative considered:** keep all four groups in one regression and just switch the reference category. That lets rest still shape the year effects and control coefficients, which is what this check is meant to avoid. The estimates are similar either way (e.g. Unrivaled vs overseas, model 2: +0.12 two-group vs +0.21 all-group).
