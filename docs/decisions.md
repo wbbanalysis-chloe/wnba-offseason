@@ -218,3 +218,41 @@ Li Yueru appears under two ESPN `athlete_id`s: `4422426` for 2022 (80 minutes, n
 **How:** `pipeline/id_merges.csv` lists `old_athlete_id → new_athlete_id` with the evidence and approval date. `build.apply_id_merges` rewrites `player_box` and `player_core` before anything is grouped by player, and refuses chained merges (A → B → C). Output still has 1,987 player-seasons; the only change is Li Yueru 2022, which now carries ID `4336633` and an age (23.1). Spot check: 128/128 against WNBA.com.
 
 **Alternative considered:** fix the ID only in downstream tables. Rejected: every later step would have to remember it, and age, stints and team shares are computed in the pipeline.
+
+## 2026-12-02 — WNBA Game Score (secondary metric, built after seeing results)
+
+**Status:** Approved (Chloe, 2026-12-02). **Built after the main Study 1 result was known**, so it is a secondary/robustness outcome. Hollinger's Game Score per 40 stays the pre-planned main outcome.
+
+**Why:** Hollinger set Game Score's weights by judgment for the NBA, and no one has retuned them for the WNBA. A made 2 nets +1.7 and a miss −0.7, so a player comes out ahead shooting 29% on 2s. No public source has derived and tested Game Score weights on WNBA data. Research notes: https://claude.ai/artifact/GrBB4BqDSbyjMJ4sDRVSgv
+
+**The recipe (fixed for every season, past and future):**
+- **Shot values come from possession math with that season's league averages**, the same idea as PER's yearly constants:
+  - made 2 = 2 − ppp, made 3 = 3 − ppp, made FT = 1 − 0.44·ppp
+  - missed FG = −ppp·(1 − orb), missed FT = −0.44·ppp
+  - ppp is league points per possession and orb is the league offensive rebound rate. ppp rose from 0.97 (2015) to 1.06 (2026).
+- **The other seven weights are fixed numbers** in `pipeline/wnba_game_score_weights.csv` (version 1): OREB 0.20, DREB 0.67, AST 1.03, STL 1.05, BLK 0.41, TOV −1.03, PF −0.15.
+  - They come from a regression of each player's game plus/minus on her box-score counts and minutes, over 51,404 regular-season player-games from 2015 to 2026.
+  - The regression uses team-season fixed effects, so each player is compared only to her teammates, and standard errors are clustered by game. R² is 0.148.
+  - A refit is a new version on a stated schedule (suggested: every five seasons), never automatic.
+
+**Validation:** first fit on 2015–2022, then tested on 2023–2026, which the fit never saw.
+
+| Test | Hollinger | WNBA Game Score |
+|---|---|---|
+| Player-game plus/minus explained (R²) | 0.117 | 0.146 |
+| Correlation with team point margin | 0.835 | 0.885 |
+| Correlation with the same player's next season | 0.753 | 0.745 |
+
+- A leave-one-season-out check found no systematic over-rating of high-assist or high-usage players (p = 0.48 and 0.89).
+- Turnover-heavy players do slightly worse on the court than their score says (p = 0.02, clear in only 1 of 12 seasons). This is logged for a future check.
+- The assist weight has drifted down about 0.02 a year, which is why the weights are versioned rather than frozen forever.
+
+**Study 1 rerun** (notebook section 6): same null result. In model 2, Unrivaled vs rest is +0.08 (95% CI −0.72 to +0.88).
+
+**Alternatives considered:**
+- Pure regression weights for shots. Rejected: a made 2 came out at only 0.76, which under-rated efficient scorers (Kelsey Mitchell 2026: 55% on 2s, 45% on 3s).
+- Hollinger's shot weights. Rejected: they reward volume shooting.
+- Rebounds by possession math (OREB 0.75 / DREB 0.25) and assists at Hollinger's 0.7. Both did worse on held-out seasons.
+- Adjusting the formula to move individual players (e.g. Caitlin Clark). Rejected: that is tuning to opinion, and her gap between box score and on-court results flips sign from year to year.
+
+**Known limits:** box scores barely see defense. The 2026 champion Valkyries outscored opponents by 7.1 a game, but their box scores predict +2.2 (the largest miss of 2026). Blending in adjusted plus/minus, as Box Plus/Minus does, is future work.

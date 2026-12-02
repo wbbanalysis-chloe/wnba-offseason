@@ -47,4 +47,5 @@ The end product is a live web app where anyone can pick a player (or a group of 
 - Pipeline: `python pipeline/build.py`
 - Pipeline acceptance check (after a build): `python -m pipeline.spot_check`
 - Pipeline tests: `pytest`
+- WNBA Game Score (secondary metric, after a build): `python -m pipeline.wnba_game_score` (`--refit` prints the regression)
 - App: `npm run dev` (http://localhost:3000)
