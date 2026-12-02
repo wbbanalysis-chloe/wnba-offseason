@@ -268,3 +268,21 @@ Li Yueru appears under two ESPN `athlete_id`s: `4422426` for 2022 (80 minutes, n
 **Result:** no pair differs (smallest raw p = 0.24; all Holm-adjusted p ≥ 0.73). Unrivaled vs overseas could detect a gap of about 1.2 Hollinger Game Score per 40 points.
 
 **Alternative considered:** keep all four groups in one regression and just switch the reference category. That lets rest still shape the year effects and control coefficients, which is what this check is meant to avoid. The estimates are similar either way (e.g. Unrivaled vs overseas, model 2: +0.12 two-group vs +0.21 all-group).
+
+## 2026-12-02 — Robustness: injured players vs. true rest (added after seeing results)
+
+**Status:** Approved by Chloe, 2026-12-02. **Added after the main Study 1 result was known**, so it is a robustness check, not a planned test.
+
+**Why:** the rest group means "not found in a collected offseason league", which mixes players who chose to rest with players recovering from injury or surgery. Injured players could make rest a misleading comparison group.
+
+**Labels (`data/study1/rest_injury_labels.csv`):** each of the 31 rest player-offseasons in the main sample, hand-labeled from news and team reports.
+- `injury_rehab` (11): a report of an injury, surgery or illness that kept her out of winter play or that she was recovering from in the offseason. Every row has a `source_url`.
+- `true_rest` (19): no such report found. This is absence of evidence, so a few could be unreported injuries.
+- `unclear` (1): Nyara Sabally 2025-26, knee problems during 2025 but no report of offseason rehab.
+- `confidence` = medium for two injury labels on weaker sources: Tiffany Mitchell 2024-25 (sepsis; timing within the offseason not confirmed) and Hailey Van Lith 2025-26 (ankle; one fan-site source).
+
+**How (notebook section 8):** rerun models 2 and 3, both Game Scores, dropping `injury_rehab` rest players (main version keeps `unclear` as true rest; strict version drops her too).
+
+**Result:** same null. Injured rest players changed by −0.46 on average vs +0.16 for true rest, so they were pulling rest down; without them every gap shrinks toward zero (Unrivaled model 2: +0.44 → −0.06, p ≈ 0.9).
+
+**Alternatives considered:** move injured players into a fourth "injured" group instead of dropping them (too small at 11 to estimate); label injuries from a structured injury database (none public and free for the WNBA covering these offseasons).
