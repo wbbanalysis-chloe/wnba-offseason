@@ -286,3 +286,18 @@ Li Yueru appears under two ESPN `athlete_id`s: `4422426` for 2022 (80 minutes, n
 **Result:** same null. Injured rest players changed by −0.46 on average vs +0.16 for true rest, so they were pulling rest down; without them every gap shrinks toward zero (Unrivaled model 2: +0.44 → −0.06, p ≈ 0.9).
 
 **Alternatives considered:** move injured players into a fourth "injured" group instead of dropping them (too small at 11 to estimate); label injuries from a structured injury database (none public and free for the WNBA covering these offseasons).
+
+## 2026-12-03 — Exploratory: first 10 games of the next season (added after seeing results)
+
+**Status:** Requested by Chloe, 2026-12-03. **Added after the main Study 1 result was known**, so it is exploratory, not a planned test.
+
+**Why:** an offseason effect (sharpness coming out of Unrivaled in March, or fatigue from a long overseas season) would most likely show early in the WNBA season and could fade by the end of it. A full-season average would hide that.
+
+**How (notebook section 9):** `python -m pipeline.first_ten_games` sums each player's first 10 regular-season games played (same filters, ID merges and Game Score formula as `build.py`; DNPs don't count) into `data/study1/first10_game_score.csv`. Two versions, models 1–3, clustered by player:
+- A. full season before (200+ min) → first 10 games after.
+- B. first 10 games before → first 10 games after.
+On each first-10 side the player needs 10 games played and **100+ minutes** across them. 200 minutes in 10 games would keep almost only starters.
+
+**Result:** null for every group in both versions (all p ≥ 0.25). A: Unrivaled +0.4 to +0.9 vs rest, close to the full-season estimates. B: Unrivaled −0.5 to +0.5. The change is noisier over 10 games (SD 4.0 in A, 4.5 in B, vs 3.1), so the detectable gap for Unrivaled is about 2.3 (A) to 2.9 (B), vs 1.7 for full seasons.
+
+**Alternatives considered:** first N games by calendar date (e.g. through June 15) instead of a fixed game count. Teams play different numbers of games by a given date, so a fixed count compares like with like. First 5 or 15 games: 5 is too noisy, and 15 is already a third of a 44-game season.
