@@ -19,7 +19,7 @@
 
 ## Software
 
-Python 3 with `pandas` and `matplotlib` (tested with Python 3.13, pandas 3, matplotlib 3.10). Any recent Anaconda install or Google Colab has both.
+Python 3 with `pandas` and `matplotlib` (tested with Python 3.13, pandas 3, matplotlib 3.11). Any recent Anaconda install or Google Colab has both.
 
 ## How to run
 
