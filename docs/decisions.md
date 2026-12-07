@@ -389,3 +389,12 @@ Chennedy Carter is removed from the 2027 candidate list. **Excluded by analyst j
 - Low returning competition: a small effect.
 - In-season absence: about 5% against 2–3%, but it is only known in hindsight.
 - In the backtest, limited to players who made a roster the next season, the box-score model gets 9 of 80. Adding team context gives 8, and adding in-season absence too gives 10. None of these features changes the model; they are kept as analysis.
+
+## 2026-12-07 — BSAN 6030 course version of the breakout prediction (`bsan6030_breakout/`)
+
+Chloe chose to make the 2027 breakout prediction her BSAN 6030 final (it replaces the Unrivaled draft). The course asks for one raw CSV cleaned in the notebook, so the notebook rebuilds everything from the stacked raw box scores instead of reading the pipeline's parquet.
+
+- **Same definitions** as `analysis/breakout.py`: WNBA Game Score, top-5% jump, top 40, former-star rule, 200-minute floor, Carter exclusion (same neutral wording). The notebook reproduces the 1,987 player-seasons, 39 breakouts and the model backtest (7 of 80 against 2.0 random).
+- **No age.** Birth dates are in a different file (`player_core`), so age is left out. *Alternative considered:* a second input file, which the course rules don't allow. The model without age gives the same 2027 top 10 in the same order, and the same backtest.
+- **One ranking, not two.** The checklist used age (29 or under); without it, its top 10 fills up with veterans. The course version shows only the model, plus a pivot table of breakout rates by role and Game Score per 40.
+- **League points per possession and offensive rebound rates** are typed into the notebook (from team box scores, another file), rounded to 4 decimals. Game Scores differ from the pipeline's by under 0.05.
