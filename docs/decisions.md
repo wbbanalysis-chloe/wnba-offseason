@@ -301,3 +301,26 @@ On each first-10 side the player needs 10 games played and **100+ minutes** acro
 **Result:** null for every group in both versions (all p ≥ 0.25). A: Unrivaled +0.4 to +0.9 vs rest, close to the full-season estimates. B: Unrivaled −0.5 to +0.5. The change is noisier over 10 games (SD 4.0 in A, 4.5 in B, vs 3.1), so the detectable gap for Unrivaled is about 2.3 (A) to 2.9 (B), vs 1.7 for full seasons.
 
 **Alternatives considered:** first N games by calendar date (e.g. through June 15) instead of a fixed game count. Teams play different numbers of games by a given date, so a fixed count compares like with like. First 5 or 15 games: 5 is too noisy, and 15 is already a third of a 44-game season.
+
+## 2026-12-07 — Breakout prediction for 2027 (separate from Study 1)
+
+**Status:** Choices made by Chloe, 2026-12-07. New question, not part of Study 1: using WNBA data alone, who is likely to break out in 2027? Code: `analysis/breakout.py`; outputs in `data/breakout/`.
+
+**Definition of a breakout (Chloe chose option 1 of 3):** season s+1 is a breakout if all of these hold:
+- her **Game Score per team game** (season Game Score ÷ her team's games) rises by at least the 95th percentile of all year-over-year changes, 2015–2026 (5.25 for Hollinger Game Score);
+- she finishes season s+1 in the league's **top 40** by Game Score per team game;
+- she was **never top 20** before. This rules out stars returning from injury (Caitlin Clark 2026, Breanna Stewart 2026).
+This gives 39 breakouts from 2016 to 2026. It includes Veronica Burton 2025, Gabby Williams 2025 and Jessica Shepard 2026. Williams's 2026 does not count, because her Game Score per team game fell (rank 21 → 41). Rookies like Olivia Miles 2026 can't be predicted, because they have no earlier WNBA season.
+- *Alternatives considered:* (2) going from outside the top 60 into the top 30, which misses Shepard 2026; (3) team minutes share up 5+ points and Game Score per 40 up 3+, which catches only Burton.
+
+**Candidates:** 200+ minutes in the season before, and never top 20. Chloe asked for a sensitivity check at 100/200/300/400 minutes (`minutes_sensitivity.csv`). 200 did best in the backtest (model 10 of 80 picks; 6, 5 and 3 at the other floors), but the differences are only a few picks. A floor of 300 or more drops many future breakouts, because they came from small roles (Burton had 396 minutes in 2024).
+
+**Ranking (Chloe chose "both side by side"):**
+- **Model:** logistic regression on Game Score per 40, team minutes share, age, TS%, games share, seasons in the data, and minutes, all from the season before. Each feature is standardized.
+- **Checklist:** under 12% of team minutes, age 29 or younger, ranked by Game Score per 40. **Its cutoffs were chosen after looking at every season**, so its backtest is flattering.
+
+**Honest accuracy (rolling backtest):** for each season from 2018 to 2025, the model is fit only on earlier seasons and names a top 10 for the next season. Model: 10 hits in 80 picks. Checklist: 8. Random picks: about 2.7. That is about 3 to 4 times chance, but roughly 1 in 8 named players breaks out. The probabilities run high: across the backtest the model expected 30 breakouts and 23 happened. Read the ranking, not the percentages.
+
+**Left out on purpose:** a teammate leaving or getting hurt. It clearly matters (Olivia Miles got a bigger role while Napheesa Collier played 16 games in 2026), but 2027 rosters aren't known until free agency. It can be added as a separate check later. A rising trend the season before did not predict a breakout.
+
+**Check:** `--metric wnba` reruns everything with the WNBA Game Score: 35 breakouts, model 6 of 80, checklist 5, random 2.2.
