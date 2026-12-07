@@ -32,8 +32,8 @@ In Colab, you can also skip uploading the CSV: if the notebook doesn't find the 
 
 ## Contribution statement
 
-Individual project; all work by Chloe Barroukh.
+Individual project by Chloe Barroukh. I chose the business question and made every analysis decision: how a "breakout" is defined, the rule for leaving out former stars and the 200-minute floor. I also chose the main measure. The only Game Score in common use was built for the NBA, so rather than use it as is, I designed a WNBA Game Score that adapts it to the women's game, with weights fitted to WNBA games. I reviewed and approved all code and text. AI assistance is described below.
 
 ## AI-use statement
 
-_To be written at the end of the project._
+I used an AI assistant to help write and check the Python code, to lay out options for my design decisions, and to draft and edit the written explanations. I made all analysis decisions, reviewed every output against the source data, and am responsible for the final analysis and conclusions.
