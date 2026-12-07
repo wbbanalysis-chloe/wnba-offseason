@@ -1,0 +1,9 @@
+predicting_season,candidates,actual_breakouts,model_hits_in_top10,checklist_hits_in_top10,expected_hits_if_random,model_hits,checklist_hits,missed
+2019,84,1,0,0,0.12,,,Leilani Mitchell
+2020,83,5,0,0,0.6,,,"Betnijah Laney-Hamilton, Kahleah Copper, Brionna Jones, Myisha Hines-Allen, Brianna Turner"
+2021,68,1,0,0,0.15,,,Mercedes Russell
+2022,76,2,2,2,0.26,"Jessica Shepard, Cheyenne Parker-Tyus","Cheyenne Parker-Tyus, Jessica Shepard",
+2023,74,2,1,0,0.27,Satou Sabally,,Elizabeth Williams
+2024,74,2,1,0,0.27,Odyssey Sims,,Bridget Carleton
+2025,81,3,2,3,0.37,"Gabby Williams, Azura Stevens","Gabby Williams, Azura Stevens, Veronica Burton",
+2026,94,2,0,0,0.21,,,"Megan DiLeo, Carla Leite"
