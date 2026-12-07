@@ -1,0 +1,15 @@
+factor,group,candidates,breakouts,rate
+expansion_team,0.0,938,30,0.032
+expansion_team,1.0,21,3,0.143
+coach_change,0.0,656,22,0.034
+coach_change,1.0,303,11,0.036
+changed_team,0.0,655,24,0.037
+changed_team,1.0,304,9,0.03
+returning_competition,"(0.0, 0.7]",150,7,0.047
+returning_competition,"(0.7, 0.85]",355,12,0.034
+returning_competition,"(0.85, 1.0]",340,10,0.029
+returning_competition,"(1.0, 3.0]",114,4,0.035
+in_season_absence (hindsight),"(-0.01, 0.1]",218,5,0.023
+in_season_absence (hindsight),"(0.1, 0.2]",464,14,0.03
+in_season_absence (hindsight),"(0.2, 0.3]",192,10,0.052
+in_season_absence (hindsight),"(0.3, 2.0]",85,4,0.047
