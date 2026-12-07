@@ -1,0 +1,4 @@
+features,hits_of_80,random_hits,breakouts_to_find
+box score only (current model),9,2.3,20
++ team context (known after free agency),8,2.3,20
++ team context + in-season injuries (hindsight),10,2.3,20

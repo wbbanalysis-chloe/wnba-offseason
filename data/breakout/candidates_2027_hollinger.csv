@@ -1,23 +1,25 @@
 name,teams,age_at_season_start,yrs,minutes,team_minutes_share,gs40,ts_pct,rank,model_probability,model_rank,checklist_rank
-Dominique Malonga,Seattle Storm,20.474,2,926.0,0.105,19.132,0.547,30.0,0.498,1,1.0
-Aneesah Morrow,Connecticut Sun / Toronto Tempo,23.261,2,601.0,0.067,15.454,0.492,75.0,0.455,2,10.0
-Aziaha James,Dallas Wings,23.466,2,460.0,0.052,14.73,0.473,100.0,0.41,3,14.0
-Jordan Harrison,Portland Fire,22.031,1,223.0,0.025,12.395,0.531,151.0,0.289,4,26.0
-Nyara Sabally,Toronto Tempo,26.196,4,574.0,0.065,16.997,0.612,68.0,0.283,5,3.0
-Isabelle Harrison,Toronto Tempo,32.611,9,758.0,0.086,15.172,0.508,52.0,0.273,6,
-Marina Mabrey,Toronto Tempo,29.645,8,943.0,0.107,18.125,0.599,33.0,0.257,7,
-Madina Okot,Atlanta Dream,21.706,1,385.0,0.044,16.81,0.622,102.0,0.239,8,4.0
-Anastasiia Olairi Kosu,Minnesota Lynx,21.046,2,308.0,0.035,13.182,0.559,131.0,0.229,9,21.0
-Gabby Williams,Golden State Valkyries,29.659,8,978.0,0.111,15.407,0.506,41.0,0.208,10,
-Carla Leite,Portland Fire,22.059,2,1018.0,0.114,18.279,0.605,27.0,0.191,11,2.0
-Aaliyah Edwards,Connecticut Sun,23.83,3,620.0,0.07,14.832,0.573,73.0,0.181,12,12.0
-Olivia Nelson-Ododa,Connecticut Sun,25.722,5,701.0,0.079,16.223,0.616,54.0,0.169,13,7.0
-Laeticia Amihere,Golden State Valkyries,24.827,4,455.0,0.052,13.231,0.546,107.0,0.157,14,19.0
-Kiki Iriafen,Washington Mystics,22.7,2,1153.0,0.129,17.027,0.56,25.0,0.141,15,
-Cameron Brink,Los Angeles Sparks,24.35,3,596.0,0.067,14.161,0.577,87.0,0.135,17,15.0
-Kiki Rice,Toronto Tempo,22.313,1,760.0,0.086,15.111,0.589,53.0,0.123,18,11.0
-Sydney Taylor,Chicago Sky,24.879,1,762.0,0.086,14.808,0.542,57.0,0.116,19,13.0
-Han Xu,New York Liberty,26.519,4,603.0,0.068,15.562,0.613,72.0,0.106,21,9.0
-Janelle Salaun,Golden State Valkyries,24.671,2,881.0,0.1,15.991,0.584,42.0,0.098,22,8.0
-NaLyssa Smith,Las Vegas Aces,25.747,5,923.0,0.104,16.65,0.642,38.0,0.091,25,6.0
-Natasha Mack,Phoenix Mercury,28.509,4,818.0,0.093,16.782,0.64,44.0,0.081,29,5.0
+Cheyenne Parker-Tyus,Las Vegas Aces,33.708,12,348.0,0.039,17.701,0.627,103.0,0.49,1,
+Dominique Malonga,Seattle Storm,20.474,2,926.0,0.105,19.132,0.547,30.0,0.441,2,1.0
+Aneesah Morrow,Connecticut Sun / Toronto Tempo,23.261,2,601.0,0.067,15.454,0.492,75.0,0.434,3,10.0
+Aziaha James,Dallas Wings,23.466,2,460.0,0.052,14.73,0.473,100.0,0.406,4,14.0
+Jordan Harrison,Portland Fire,22.031,1,223.0,0.025,12.395,0.531,151.0,0.293,5,26.0
+Isabelle Harrison,Toronto Tempo,32.611,9,758.0,0.086,15.172,0.508,52.0,0.266,6,
+Nyara Sabally,Toronto Tempo,26.196,4,574.0,0.065,16.997,0.612,68.0,0.238,7,3.0
+Anastasiia Olairi Kosu,Minnesota Lynx,21.046,2,308.0,0.035,13.182,0.559,131.0,0.233,8,21.0
+Marina Mabrey,Toronto Tempo,29.645,8,943.0,0.107,18.125,0.599,33.0,0.215,9,
+Madina Okot,Atlanta Dream,21.706,1,385.0,0.044,16.81,0.622,102.0,0.199,10,4.0
+Gabby Williams,Golden State Valkyries,29.659,8,978.0,0.111,15.407,0.506,41.0,0.194,11,
+Aaliyah Edwards,Connecticut Sun,23.83,3,620.0,0.07,14.832,0.573,73.0,0.158,12,12.0
+Azura Stevens,Chicago Sky,30.264,9,784.0,0.089,12.832,0.509,64.0,0.157,13,
+Laeticia Amihere,Golden State Valkyries,24.827,4,455.0,0.052,13.231,0.546,107.0,0.153,14,19.0
+Elizabeth Williams,Chicago Sky,32.873,12,757.0,0.085,11.498,0.475,81.0,0.15,15,
+Olivia Nelson-Ododa,Connecticut Sun,25.722,5,701.0,0.079,16.223,0.616,54.0,0.142,20,7.0
+Carla Leite,Portland Fire,22.059,2,1018.0,0.114,18.279,0.605,27.0,0.136,22,2.0
+Cameron Brink,Los Angeles Sparks,24.35,3,596.0,0.067,14.161,0.577,87.0,0.116,24,15.0
+Kiki Rice,Toronto Tempo,22.313,1,760.0,0.086,15.111,0.589,53.0,0.093,28,11.0
+Sydney Taylor,Chicago Sky,24.879,1,762.0,0.086,14.808,0.542,57.0,0.086,31,13.0
+Han Xu,New York Liberty,26.519,4,603.0,0.068,15.562,0.613,72.0,0.083,32,9.0
+Janelle Salaun,Golden State Valkyries,24.671,2,881.0,0.1,15.991,0.584,42.0,0.069,38,8.0
+NaLyssa Smith,Las Vegas Aces,25.747,5,923.0,0.104,16.65,0.642,38.0,0.066,42,6.0
+Natasha Mack,Phoenix Mercury,28.509,4,818.0,0.093,16.782,0.64,44.0,0.053,58,5.0

@@ -348,3 +348,44 @@ Chennedy Carter is removed from the 2027 candidate list. **Excluded by analyst j
 - **The 2027 list changed a lot.** The model now leans mostly on "small role", and its top 10 is mostly players with 200–350 minutes. The checklist list (Leite, Mack, J. Harrison, Holmes, Nelson-Ododa, Malonga, Sabally …) changed less.
 
 **Alternative considered:** keep Hollinger as the main measure because its backtest is stronger. Not chosen. A better backtest can come from rewarding the scoring volume that coaches also reward with minutes, so it doesn't by itself make Hollinger the better measure of a player's value.
+
+## 2026-12-07 — Breakout prediction: who counts as a "former star"
+
+**Status:** Chloe, 2026-12-07 (option 1 of 3).
+
+**Problem:** the first rule treated anyone ever ranked top 20 as a former star, so her jump didn't count. On the WNBA Game Score that excluded Jessica Shepard 2026, who won Most Improved Player. She had ranked 18th in 2023, but in 2025 she played 40 of 44 games in a small role.
+
+**New rule** (`former_star()` in `analysis/breakout.py`): a player is a former star, and her jump is a comeback, if she was **ever top 10**, or she was **top 20 and played under 60% of her team's games** in the season before.
+
+**What changed (WNBA Game Score):**
+- Breakouts go from 35 to 39. Added: Shepard 2026, Jordin Canada 2026, Nneka Ogwumike 2016, Diana Taurasi 2018.
+- Taurasi 2018 is a known false positive. She was a star before 2015, when our data starts.
+- Clark 2026 and Stewart 2026 stay out.
+- Backtest: the model gets 7 of 80 picks, the checklist 6 and random picks 2.0.
+
+**Alternatives considered:**
+- Exclude only top-20 players who missed games. That would let healthy MVP-level seasons count as breakouts: Parker 2020, Wilson 2020, and Stewart 2026 on Hollinger.
+- Keep the old rule.
+
+## 2026-12-07 — Breakout prediction: checks against MIP voting and team context (exploratory)
+
+**Requested by Chloe, 2026-12-07.**
+
+**MIP check** (`analysis/breakout_validation.py`, `data/breakout/mip_check.csv`; sources in `mip_voting_2016-2026.csv`, from Basketball-Reference voting pages):
+- The rule calls 8 of 11 MIP winners (2016–2026) breakouts, and 15 of 38 top-3 vote-getters.
+- The winners it misses improved mostly in efficiency from an already decent rank (Jackie Young 2022, Brionna Jones 2021), or mostly on defense (DiJonai Carrington 2024, who also finished 44th).
+- Lowering the jump bar to the 90th or 85th percentile catches no more winners and labels far more breakouts, so the 95th-percentile bar stays.
+
+**Team context** (`analysis/breakout_context.py`; head coaches in `head_coaches.csv` from Basketball-Reference team pages, one source per row). All of these describe the season being predicted:
+- **Coaching change:** start-of-season coach versus the previous season's final coach; expansion teams count as a change.
+- **Expansion team.**
+- **Moved teams:** relocations are not moves.
+- **Returning competition:** her new teammates' minutes share from last season.
+- **In-season absence (hindsight only):** the share of those minutes lost to games missed.
+
+**Results:**
+- Expansion: 14% of candidates broke out, against 3% (3 of 21; only two expansion years).
+- Coaching change and moving teams: no difference.
+- Low returning competition: a small effect.
+- In-season absence: about 5% against 2–3%, but it is only known in hindsight.
+- In the backtest, limited to players who made a roster the next season, the box-score model gets 9 of 80. Adding team context gives 8, and adding in-season absence too gives 10. None of these features changes the model; they are kept as analysis.

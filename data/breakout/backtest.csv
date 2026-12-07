@@ -1,9 +1,9 @@
 predicting_season,candidates,actual_breakouts,model_hits_in_top10,checklist_hits_in_top10,expected_hits_if_random,model_hits,checklist_hits,missed
-2019,84,1,0,0,0.12,,,Leilani Mitchell
-2020,83,5,0,0,0.6,,,"Betnijah Laney-Hamilton, Kahleah Copper, Brionna Jones, Myisha Hines-Allen, Brianna Turner"
-2021,68,1,0,0,0.15,,,Mercedes Russell
-2022,76,2,2,2,0.26,"Jessica Shepard, Cheyenne Parker-Tyus","Cheyenne Parker-Tyus, Jessica Shepard",
-2023,74,2,1,0,0.27,Satou Sabally,,Elizabeth Williams
-2024,74,2,1,0,0.27,Odyssey Sims,,Bridget Carleton
-2025,81,3,2,3,0.37,"Gabby Williams, Azura Stevens","Gabby Williams, Azura Stevens, Veronica Burton",
-2026,94,2,0,0,0.21,,,"Megan DiLeo, Carla Leite"
+2019,101,1,0,0,0.1,,,Leilani Mitchell
+2020,100,5,0,0,0.5,,,"Betnijah Laney-Hamilton, Kahleah Copper, Brionna Jones, Myisha Hines-Allen, Brianna Turner"
+2021,85,1,0,0,0.12,,,Mercedes Russell
+2022,98,2,2,2,0.2,"Jessica Shepard, Cheyenne Parker-Tyus","Cheyenne Parker-Tyus, Jessica Shepard",
+2023,93,2,1,0,0.22,Satou Sabally,,Elizabeth Williams
+2024,93,2,1,0,0.22,Odyssey Sims,,Bridget Carleton
+2025,99,3,2,3,0.3,"Gabby Williams, Azura Stevens","Gabby Williams, Azura Stevens, Veronica Burton",
+2026,117,4,1,1,0.34,Jordin Canada,Jessica Shepard,"Megan DiLeo, Carla Leite"

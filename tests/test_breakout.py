@@ -58,15 +58,22 @@ def test_real_data_examples_wnba_game_score():
     assert {("Veronica Burton", 2025), ("Gabby Williams", 2025)} <= hits
     assert ("Caitlin Clark", 2026) not in hits        # comeback from injury
     assert ("Gabby Williams", 2026) not in hits       # her 2026 Game Score per team game fell
-    # Shepard ranked 18th in 2023 on the WNBA Game Score, so her 2026 jump counts as a
-    # former top-20 player returning, not a breakout (it IS a breakout on Hollinger).
-    assert ("Jessica Shepard", 2026) not in hits
+    # Shepard ranked 18th in 2023, but in 2025 she played 40 of 44 games in a small role,
+    # so she is not a "former star" and her 2026 MIP season counts.
+    assert ("Jessica Shepard", 2026) in hits
+    assert ("Breanna Stewart", 2026) not in hits
 
 
 def test_real_data_examples_hollinger():
     hits = _hits("hollinger")
     assert {("Veronica Burton", 2025), ("Gabby Williams", 2025), ("Jessica Shepard", 2026)} <= hits
     assert ("Caitlin Clark", 2026) not in hits
+    assert ("Breanna Stewart", 2026) not in hits
+
+
+def test_healthy_top20_player_in_small_role_can_break_out():
+    df = pd.DataFrame({"best_rank_so_far": [18, 18, 8], "team_games_share": [0.9, 0.3, 0.9]})
+    assert b.former_star(df).tolist() == [False, True, True]
 
 
 def test_exclusions_only_touch_the_named_season():

@@ -1,0 +1,39 @@
+season,mip_rank,player_name,team,vote_share,rule_says_breakout,rank_before,rank_after,jump,why_not,source_url
+2026,1,Jessica Shepard,DAL,0.39,True,28.0,3.0,5.72,,https://www.basketball-reference.com/wnba/awards/awards_2026.html#all_mip
+2026,2,Shakira Austin,WAS,0.34,False,50.0,20.0,3.94,jump 3.9 < 4.0,https://www.basketball-reference.com/wnba/awards/awards_2026.html#all_mip
+2026,3,Carla Leite,POR,0.15,True,110.0,27.0,4.93,,https://www.basketball-reference.com/wnba/awards/awards_2026.html#all_mip
+2025,1,Veronica Burton,GSV,0.94,True,86.0,7.0,7.41,,https://www.basketball-reference.com/wnba/awards/awards_2025.html#all_mip
+2025,2,Azura Stevens,LAS,0.03,True,66.0,11.0,6.42,,https://www.basketball-reference.com/wnba/awards/awards_2025.html#all_mip
+2025,3T,Allisha Gray,ATL,0.01,False,27.0,9.0,2.8,jump 2.8 < 4.0,https://www.basketball-reference.com/wnba/awards/awards_2025.html#all_mip
+2025,3T,Natisha Hiedeman,MIN,0.01,False,68.0,38.0,2.24,jump 2.2 < 4.0,https://www.basketball-reference.com/wnba/awards/awards_2025.html#all_mip
+2024,1,DiJonai Carrington,CON,0.42,False,82.0,44.0,2.56,jump 2.6 < 4.0; finished rank 44 (> 40),https://www.basketball-reference.com/wnba/awards/awards_2024.html#all_mip
+2024,2,Dearica Hamby,LAS,0.27,False,42.0,7.0,5.76,former star (best rank 10),https://www.basketball-reference.com/wnba/awards/awards_2024.html#all_mip
+2024,3,Bridget Carleton,MIN,0.22,True,89.0,30.0,4.52,,https://www.basketball-reference.com/wnba/awards/awards_2024.html#all_mip
+2023,1,Satou Sabally,DAL,0.62,True,109.0,6.0,9.24,,https://www.basketball-reference.com/wnba/awards/awards_2023.html#all_mip
+2023,2,Jordin Canada,LAS,0.3,False,42.0,15.0,3.42,jump 3.4 < 4.0,https://www.basketball-reference.com/wnba/awards/awards_2023.html#all_mip
+2023,3,Alanna Smith,CHI,0.05,True,129.0,27.0,6.42,,https://www.basketball-reference.com/wnba/awards/awards_2023.html#all_mip
+2022,1,Jackie Young,LVA,0.57,False,18.0,9.0,1.73,jump 1.7 < 4.0,https://www.basketball-reference.com/wnba/awards/awards_2022.html#all_mip
+2022,2,Sabrina Ionescu,NYL,0.18,False,10.0,3.0,3.45,jump 3.5 < 4.0; former star (best rank 10),https://www.basketball-reference.com/wnba/awards/awards_2022.html#all_mip
+2022,3,Sophie Cunningham,PHO,0.12,False,78.0,43.0,2.53,jump 2.5 < 4.0; finished rank 43 (> 40),https://www.basketball-reference.com/wnba/awards/awards_2022.html#all_mip
+2021,1,Brionna Jones,CON,0.78,False,35.0,15.0,1.91,jump 1.9 < 4.0,https://www.basketball-reference.com/wnba/awards/awards_2021.html#all_mip
+2021,2,Kelsey Plum,LVA,0.16,False,,,,no WNBA season the year before,https://www.basketball-reference.com/wnba/awards/awards_2021.html#all_mip
+2021,3,Marina Mabrey,DAL,0.04,False,44.0,34.0,1.01,jump 1.0 < 4.0,https://www.basketball-reference.com/wnba/awards/awards_2021.html#all_mip
+2020,1,Betnijah Laney-Hamilton,ATL,0.53,True,61.0,14.0,4.6,,https://www.basketball-reference.com/wnba/awards/awards_2020.html#all_mip
+2020,2,Myisha Hines-Allen,WAS,0.45,True,110.0,7.0,9.44,,https://www.basketball-reference.com/wnba/awards/awards_2020.html#all_mip
+2020,3,Angel McCoughtry,LVA,0.02,False,149.0,16.0,8.17,former star (best rank 9),https://www.basketball-reference.com/wnba/awards/awards_2020.html#all_mip
+2019,1,Leilani Mitchell,PHO,0.6,True,80.0,15.0,5.52,,https://www.basketball-reference.com/wnba/awards/awards_2019.html#all_mip
+2019,2,Odyssey Sims,MIN,0.11,False,65.0,21.0,3.73,jump 3.7 < 4.0,https://www.basketball-reference.com/wnba/awards/awards_2019.html#all_mip
+2019,3T,Jordin Canada,SEA,0.07,False,69.0,33.0,2.87,jump 2.9 < 4.0,https://www.basketball-reference.com/wnba/awards/awards_2019.html#all_mip
+2019,3T,Mercedes Russell,SEA,0.07,False,125.0,41.0,4.88,finished rank 41 (> 40),https://www.basketball-reference.com/wnba/awards/awards_2019.html#all_mip
+2018,1,Natasha Howard,SEA,0.74,True,82.0,20.0,4.82,,https://www.basketball-reference.com/wnba/awards/awards_2018.html#all_mip
+2018,2,Natasha Cloud,WAS,0.1,False,80.0,35.0,3.1,jump 3.1 < 4.0,https://www.basketball-reference.com/wnba/awards/awards_2018.html#all_mip
+2018,3T,Kayla Thornton,DAL,0.05,False,62.0,37.0,2.16,jump 2.2 < 4.0,https://www.basketball-reference.com/wnba/awards/awards_2018.html#all_mip
+2018,3T,Courtney Vandersloot,CHI,0.05,False,9.0,6.0,1.57,jump 1.6 < 4.0; former star (best rank 3),https://www.basketball-reference.com/wnba/awards/awards_2018.html#all_mip
+2017,1,Jonquel Jones,CON,0.8,True,54.0,4.0,7.29,,https://www.basketball-reference.com/wnba/awards/awards_2017.html#all_mip
+2017,2,Chelsea Gray,LAS,0.08,True,71.0,8.0,6.09,,https://www.basketball-reference.com/wnba/awards/awards_2017.html#all_mip
+2017,3T,Isabelle Harrison,SAS,0.05,False,119.0,44.0,4.26,finished rank 44 (> 40),https://www.basketball-reference.com/wnba/awards/awards_2017.html#all_mip
+2017,3T,Allie Quigley,CHI,0.05,True,68.0,13.0,4.74,,https://www.basketball-reference.com/wnba/awards/awards_2017.html#all_mip
+2016,1,Elizabeth Williams,ATL,0.36,True,108.0,27.0,4.73,,https://www.basketball-reference.com/wnba/awards/awards_2016.html#all_mip
+2016,2,Tayler Hill,WAS,0.23,False,88.0,31.0,3.66,jump 3.7 < 4.0,https://www.basketball-reference.com/wnba/awards/awards_2016.html#all_mip
+2016,3T,Jewell Loyd,SEA,0.13,False,51.0,18.0,2.83,jump 2.8 < 4.0,https://www.basketball-reference.com/wnba/awards/awards_2016.html#all_mip
+2016,3T,Sugar Rodgers,NYL,0.13,False,67.0,24.0,3.49,jump 3.5 < 4.0,https://www.basketball-reference.com/wnba/awards/awards_2016.html#all_mip
