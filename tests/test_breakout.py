@@ -54,3 +54,9 @@ def test_real_data_examples():
     assert {("Veronica Burton", 2025), ("Gabby Williams", 2025), ("Jessica Shepard", 2026)} <= hits
     assert ("Caitlin Clark", 2026) not in hits        # comeback from injury
     assert ("Gabby Williams", 2026) not in hits       # her 2026 Game Score per team game fell
+
+
+def test_exclusions_only_touch_the_named_season():
+    now = pd.DataFrame({"athlete_id": [4280892, 1]})
+    assert b.drop_exclusions(now, 2027).athlete_id.tolist() == [1]
+    assert b.drop_exclusions(now, 2026).athlete_id.tolist() == [4280892, 1]

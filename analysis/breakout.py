@@ -16,6 +16,8 @@ Design choices (Chloe, 2026-12-07; logged in docs/decisions.md):
          ranked by Game Score per 40.
     The checklist's cutoffs were chosen AFTER looking at every past season, so its
     backtest score is flattering. The model's backtest is the fair one.
+  * Players listed in analysis/breakout_exclusions.csv are removed from the 2027 list
+    only (analyst judgment, with the reason logged). The backtest is unchanged.
   * Main metric is Hollinger's Game Score (as in Study 1); `--metric wnba` reruns
     everything with the WNBA Game Score as a check.
 
@@ -35,6 +37,7 @@ import statsmodels.api as sm
 ROOT = Path(__file__).resolve().parents[1]
 CLEAN = ROOT / "data" / "clean"
 OUT = ROOT / "data" / "breakout"
+EXCLUSIONS = ROOT / "analysis" / "breakout_exclusions.csv"
 
 JUMP_QUANTILE = 0.95   # top 5% of year-over-year jumps
 TOP_N_AFTER = 40       # must end the breakout season in the top 40
@@ -155,6 +158,17 @@ def backtest(pool: pd.DataFrame, last_season: int) -> pd.DataFrame:
     return pd.DataFrame(rows)
 
 
+def drop_exclusions(now: pd.DataFrame, predicting_season: int) -> pd.DataFrame:
+    """Remove players Chloe excluded by hand from the forward-looking list.
+
+    Exclusions live in analysis/breakout_exclusions.csv with a reason, so they are
+    visible and auditable. They only affect the list for `predicting_season`: past
+    seasons, the backtest and the model fit are unchanged."""
+    ex = pd.read_csv(EXCLUSIONS)
+    ids = ex.loc[ex.predicting_season == predicting_season, "athlete_id"]
+    return now[~now.athlete_id.isin(ids)]
+
+
 def minutes_sensitivity(df: pd.DataFrame, last: int, floors=(100, 200, 300, 400)) -> pd.DataFrame:
     """Rerun the backtest and the next-season top 10 at several minutes floors.
 
@@ -165,6 +179,7 @@ def minutes_sensitivity(df: pd.DataFrame, last: int, floors=(100, 200, 300, 400)
         pool = candidate_pool(df, floor)
         bt = backtest(pool, last)
         hist, now = pool[pool.season < last], pool[pool.season == last].copy()
+        now = drop_exclusions(now, last + 1)
         model, mu, sd = fit_model(hist)
         now["p"] = predict(model, mu, sd, now)
         now["c"] = checklist_score(now)
@@ -187,6 +202,7 @@ def main(metric: str = "hollinger") -> None:
     pool = candidate_pool(df)
     history = pool[pool.season < last]       # seasons whose next season we know
     now = pool[pool.season == last].copy()   # 2026 players -> 2027 candidates
+    now = drop_exclusions(now, last + 1)     # hand exclusions, see breakout_exclusions.csv
 
     bt = backtest(pool, last)
 

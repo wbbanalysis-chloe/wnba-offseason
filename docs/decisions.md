@@ -324,3 +324,13 @@ This gives 39 breakouts from 2016 to 2026. It includes Veronica Burton 2025, Gab
 **Left out on purpose:** a teammate leaving or getting hurt. It clearly matters (Olivia Miles got a bigger role while Napheesa Collier played 16 games in 2026), but 2027 rosters aren't known until free agency. It can be added as a separate check later. A rising trend the season before did not predict a breakout.
 
 **Check:** `--metric wnba` reruns everything with the WNBA Game Score: 35 breakouts, model 6 of 80, checklist 5, random 2.2.
+
+## 2026-12-07 — Breakout prediction: hand exclusion from the 2027 list
+
+**Status:** Chloe, 2026-12-07.
+
+Chennedy Carter is removed from the 2027 candidate list. **Excluded by analyst judgment: uncertain 2027 roster status.** The model and checklist both ranked her #1, on 219 minutes in 2026.
+
+- Exclusions live in `analysis/breakout_exclusions.csv`, with the season they apply to and a reason. They affect only the forward-looking list.
+- The model fit, the backtest and the past-breakout labels are unchanged. This is a judgment about whether a player will be on a 2027 roster, not about the method.
+- *Alternative considered:* keep her on the list with a note. Rejected because the list is meant to name players likely to play in 2027.
