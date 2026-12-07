@@ -301,3 +301,21 @@ On each first-10 side the player needs 10 games played and **100+ minutes** acro
 **Result:** null for every group in both versions (all p ≥ 0.25). A: Unrivaled +0.4 to +0.9 vs rest, close to the full-season estimates. B: Unrivaled −0.5 to +0.5. The change is noisier over 10 games (SD 4.0 in A, 4.5 in B, vs 3.1), so the detectable gap for Unrivaled is about 2.3 (A) to 2.9 (B), vs 1.7 for full seasons.
 
 **Alternatives considered:** first N games by calendar date (e.g. through June 15) instead of a fixed game count. Teams play different numbers of games by a given date, so a fixed count compares like with like. First 5 or 15 games: 5 is too noisy, and 15 is already a third of a 44-game season.
+
+## 2026-12-07 — BSAN 6030 final project: who thrives in Unrivaled's 3-on-3 format
+
+**Status:** Topic and position grouping chosen by Chloe, 2026-12-07. Metric, minutes floors and season pairing proposed by Claude, awaiting her review in the PR. Replaces the FIBA World Cup topic for the course (that draft stays on its own branch).
+
+**Question:** do guards and forwards/centers differ in how much they rise or fall in Unrivaled compared with the WNBA season just before? User: Unrivaled's player selection staff.
+
+**Input file:** `bsan6030_unrivaled/unrivaled_wnba_stats_2024-2026.csv`, built by `bsan6030_unrivaled/build_input_csv.py`. It stacks the Unrivaled stats (per game, as scraped) and WNBA 2024 and 2025 season totals summed with `pipeline/build.py`'s own filters. No cleaning happens in the build, because the course grades the cleaning in the notebook. The WNBA rows match `player_seasons_2015-2026.csv` exactly on games, minutes and points (339 of 339).
+
+**Choices:**
+- **Pairing:** Unrivaled season S with WNBA season S−1 (the season that just ended). Matching on names with accents removed (Azurá Stevens, Temi Fágbénlé). Kiki Jefferson drops (no WNBA 2024 season).
+- **Minutes floors:** 100+ Unrivaled minutes (about five full games) and 200+ WNBA minutes. 74 of 92 paired player-seasons (52 players) remain.
+- **Position groups:** ESPN's G vs F and C together. Only 9 center seasons.
+- **Measure:** percentile rank on Game Score per 40 within each Unrivaled season's group, in each league. Rank change = Unrivaled minus WNBA. Ranks, because Unrivaled Game Score per 40 is about double the WNBA's, so raw values can't be compared directly. eFG% change is a secondary measure that compares directly.
+
+**Result:** no position difference (guards +0.2, forwards/centers −0.3 average rank change). WNBA and Unrivaled Game Score per 40 correlate at 0.57. Rank change doesn't repeat for the 22 players with two seasons (r = 0.01).
+
+**Alternatives considered:** group by WNBA role tier (rejected: built from the WNBA numbers being compared, so regression to the mean drives it; top third falls −16, bottom third rises +19), or by 3-point rate. Raw Game Score per 40 ratio instead of ranks (a ratio rewards low WNBA baselines the same way).
