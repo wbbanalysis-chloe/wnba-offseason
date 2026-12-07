@@ -334,3 +334,17 @@ Chennedy Carter is removed from the 2027 candidate list. **Excluded by analyst j
 - Exclusions live in `analysis/breakout_exclusions.csv`, with the season they apply to and a reason. They affect only the forward-looking list.
 - The model fit, the backtest and the past-breakout labels are unchanged. This is a judgment about whether a player will be on a 2027 roster, not about the method.
 - *Alternative considered:* keep her on the list with a note. Rejected because the list is meant to name players likely to play in 2027.
+
+## 2026-12-07 — Breakout prediction: WNBA Game Score becomes the main measure
+
+**Status:** Chloe, 2026-12-07. This replaces the "main metric" part of the first breakout entry above. Hollinger's Game Score is now the check (`--metric hollinger`; files with the `_hollinger` suffix).
+
+**Why:** the WNBA Game Score fits the women's game better (see the 2026-12-02 entry). Study 1 is unchanged; this applies only to the breakout analysis.
+
+**What changed (200-minute floor):**
+- **Breakouts:** the jump threshold is 3.96 WNBA Game Score per team game, which gives 35 breakouts from 2016 to 2026 (Hollinger: 39). Burton 2025 and Gabby Williams 2025 are still breakouts. **Jessica Shepard 2026 no longer counts:** she ranked 18th in 2023 on the WNBA Game Score, so she is treated as a former top-20 player coming back.
+- **Backtest:** the model gets 6 of 80 picks, the checklist 5 and random picks 2.2 (Hollinger: 10, 8 and 2.7). There are fewer breakouts to find (18 in the backtest pool, versus 23).
+- **Minutes limits** (model hits of 80): 100 → 5, 200 → 6, 300 → 4, 400 → 2. 200 is still best.
+- **The 2027 list changed a lot.** The model now leans mostly on "small role", and its top 10 is mostly players with 200–350 minutes. The checklist list (Leite, Mack, J. Harrison, Holmes, Nelson-Ododa, Malonga, Sabally …) changed less.
+
+**Alternative considered:** keep Hollinger as the main measure because its backtest is stronger. Not chosen. A better backtest can come from rewarding the scoring volume that coaches also reward with minutes, so it doesn't by itself make Hollinger the better measure of a player's value.

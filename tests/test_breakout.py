@@ -47,13 +47,26 @@ def test_checklist_excludes_big_roles_and_older_players():
     assert score.iloc[0] == 15.0 and np.isneginf(score.iloc[1:]).all()
 
 
-def test_real_data_examples():
-    """Spot checks against the real parquet: Chloe's examples."""
-    df, _ = b.label_breakouts(b.add_history(b.load()))
-    hits = set(zip(df[df.breakout].name, df[df.breakout].season + 1))
-    assert {("Veronica Burton", 2025), ("Gabby Williams", 2025), ("Jessica Shepard", 2026)} <= hits
+def _hits(metric):
+    df, _ = b.label_breakouts(b.add_history(b.load(metric)))
+    return set(zip(df[df.breakout].name, df[df.breakout].season + 1))
+
+
+def test_real_data_examples_wnba_game_score():
+    """Spot checks against the real parquet (main metric): Chloe's examples."""
+    hits = _hits("wnba")
+    assert {("Veronica Burton", 2025), ("Gabby Williams", 2025)} <= hits
     assert ("Caitlin Clark", 2026) not in hits        # comeback from injury
     assert ("Gabby Williams", 2026) not in hits       # her 2026 Game Score per team game fell
+    # Shepard ranked 18th in 2023 on the WNBA Game Score, so her 2026 jump counts as a
+    # former top-20 player returning, not a breakout (it IS a breakout on Hollinger).
+    assert ("Jessica Shepard", 2026) not in hits
+
+
+def test_real_data_examples_hollinger():
+    hits = _hits("hollinger")
+    assert {("Veronica Burton", 2025), ("Gabby Williams", 2025), ("Jessica Shepard", 2026)} <= hits
+    assert ("Caitlin Clark", 2026) not in hits
 
 
 def test_exclusions_only_touch_the_named_season():

@@ -18,12 +18,12 @@ Design choices (Chloe, 2026-12-07; logged in docs/decisions.md):
     backtest score is flattering. The model's backtest is the fair one.
   * Players listed in analysis/breakout_exclusions.csv are removed from the 2027 list
     only (analyst judgment, with the reason logged). The backtest is unchanged.
-  * Main metric is Hollinger's Game Score (as in Study 1); `--metric wnba` reruns
-    everything with the WNBA Game Score as a check.
+  * Main metric is the WNBA Game Score (Chloe, 2026-12-07: it fits the women's game
+    better). `--metric hollinger` reruns everything with Hollinger's Game Score as a check.
 
 Run:
-  python -m analysis.breakout              # Hollinger Game Score (main)
-  python -m analysis.breakout --metric wnba
+  python -m analysis.breakout                     # WNBA Game Score (main)
+  python -m analysis.breakout --metric hollinger  # check
 Writes CSVs to data/breakout/.
 """
 
@@ -51,7 +51,7 @@ FEATURES = ["gs40", "team_minutes_share", "age_at_season_start", "ts_pct",
             "team_games_share", "yrs", "minutes"]
 
 
-def load(metric: str = "hollinger") -> pd.DataFrame:
+def load(metric: str = "wnba") -> pd.DataFrame:
     """One row per player-season with the metric chosen as `gs` (season total) and `gs40`."""
     ps = pd.read_parquet(CLEAN / "player_seasons.parquet")
     if metric == "wnba":
@@ -196,7 +196,7 @@ def minutes_sensitivity(df: pd.DataFrame, last: int, floors=(100, 200, 300, 400)
     return pd.DataFrame(rows)
 
 
-def main(metric: str = "hollinger") -> None:
+def main(metric: str = "wnba") -> None:
     df, threshold = label_breakouts(add_history(load(metric)))
     last = int(df.season.max())
     pool = candidate_pool(df)
@@ -226,7 +226,7 @@ def main(metric: str = "hollinger") -> None:
                                 "rank_next": "rank_after"}).sort_values("breakout_season")
 
     OUT.mkdir(parents=True, exist_ok=True)
-    tag = "" if metric == "hollinger" else "_wnba_gs"
+    tag = "" if metric == "wnba" else "_hollinger"
     cands.to_csv(OUT / f"candidates_{last + 1}{tag}.csv", index=False)
     bt.to_csv(OUT / f"backtest{tag}.csv", index=False)
     past.round(3).to_csv(OUT / f"past_breakouts{tag}.csv", index=False)
@@ -247,5 +247,5 @@ def main(metric: str = "hollinger") -> None:
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
-    ap.add_argument("--metric", choices=["hollinger", "wnba"], default="hollinger")
+    ap.add_argument("--metric", choices=["wnba", "hollinger"], default="wnba")
     main(ap.parse_args().metric)
