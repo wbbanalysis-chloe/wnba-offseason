@@ -1,7 +1,6 @@
-"""Build the single input file for the BSAN 6030 breakout project.
+"""Build the single input file for the breakout notebook.
 
-Professor Tao's rules ask for ONE CSV that the notebook reads and cleans. The breakout
-question needs many seasons, and the source publishes one file per season, so this
+The notebook reads one CSV, and the source publishes one file per season, so this
 script only STACKS the twelve raw season files (2015-2026) into one CSV. It does no
 cleaning, filtering, renaming or type conversion: every value is read and written as
 the original text, so the notebook sees exactly what the source published.
