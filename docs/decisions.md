@@ -398,3 +398,10 @@ This version reads one raw CSV and does all cleaning in the notebook, so the not
 - **No age.** Birth dates are in a different file (`player_core`), so age is left out. *Alternative considered:* a second input file, left out to keep the notebook to one input. The model without age gives the same 2027 top 10 in the same order, and the same backtest.
 - **One ranking, not two.** The checklist used age (29 or under); without it, its top 10 fills up with veterans. This version shows only the model, plus a pivot table of breakout rates by role and Game Score per 40.
 - **League points per possession and offensive rebound rates** are typed into the notebook (from team box scores, another file), rounded to 4 decimals. Game Scores differ from the pipeline's by under 0.05.
+
+## 2026-12-10 — Study 1 revision: same controls for both availability measures, placebo difference test
+
+Both added after review of the report, labeled robustness in notebook sections 3 and 7.
+
+- **Availability.** Reaching 200 minutes and share of team games had been run with different control sets (the second with starting minutes), which made the two look like they disagreed (p ≈ 0.03 vs p ≈ 0.3). Now both are run with (A) the model 3 controls and (B) model 3 + starting minutes. Unrivaled vs rest: A gives +14 pts (p ≈ 0.06) and +13 pts (p ≈ 0.05); B gives +7 pts (p ≈ 0.31) and +10 pts (p ≈ 0.12). Share of team games also controls for the starting share, since it is a level outcome. *Alternative considered:* the change in team-games share (the original DiD, kept in the notebook).
+- **Placebo.** The dose and placebo equations are stacked in one model with shared controls, clustered by player (80 dose rows from 55 players; 25 appear twice). Main minus placebo = +1.23 per 100 Unrivaled minutes (95% CI −0.34 to +2.80, p ≈ 0.12), so the two slopes can't be told apart.
