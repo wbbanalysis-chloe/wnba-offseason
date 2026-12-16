@@ -425,3 +425,26 @@ This version reads one raw CSV and does all cleaning in the notebook, so the not
 - The notebook now also saves its three charts to `unrivaled_3on3/figures/` so the README can show them.
 - README rewritten for a reader outside the course: findings first, then method, limitations, how to run.
 - *Alternative considered:* keep the course folder name for traceability. Not chosen; the README's last section says where the work started.
+
+## 2026-12-16 — Follow-up: does an Unrivaled spot lead to a bigger WNBA role or salary? (`unrivaled_role/`)
+
+**Status:** Design chosen by Chloe, 2026-12-16: compare Unrivaled players with similar non-Unrivaled players on minutes share and games-started share, plus next-season salary. Sample rules and model details below were proposed by Claude and are open for her review in the PR.
+
+**Salary data:** Her Hoop Stats WNBA Salary Cap Database, 40 team cap sheets (2024: 12 teams, 2025: 13, 2026: 15), saved 2026-12-16 to `data/raw/herhoopstats_salary/` (git-ignored) and parsed by `unrivaled_role/build_salaries.py` into `wnba_salaries_2024-2026.csv` (566 player-seasons; source URL on every row).
+- Values are **cap hits**, not base salary: prorated for mid-season signings, and a waived player's hit stays with her old team. A player on two teams in a season gets the sum.
+- Only each page's own season is kept; later years on a page are future contract years.
+- Spot checks: Caitlin Clark 2024 $76,535 (her rookie-scale salary), A'ja Wilson 2025 $200,000, Napheesa Collier and A'ja Wilson 2026 $1,400,000 (supermax). Cap per season read from the same pages: $1,463,200 / $1,507,100 / $7,000,000.
+- **Salary measure = cap hit ÷ that season's cap**, because the 2026 CBA raised the cap ~4.6×. *Alternative considered:* dollars, or log dollars with a year effect. Dollars would mostly measure the new CBA; a cap share also keeps the supermax and the minimum at similar shares across years (supermax 16.5% → 20%, minimum 4.4% → 3.9%).
+- Name matching to the Study 1 table (accents and punctuation removed): every player with a WNBA season before matched. Five players who played the season after (all under 100 minutes, e.g. Bree Hall, Madison Scott) have no cap hit on any page, likely short contracts that were waived.
+
+**Games started:** from the same sportsdataverse box scores and filters as `pipeline/build.py` (`starter` column), with the Li Yueru ID merge applied. Share of team games started = starts ÷ (games played ÷ share of team games), so it uses the same team-games window as the Study 1 table. Every player-season's games matched the pipeline's count.
+
+**Sample:** Study 1 table rows (played in the WNBA the season before), who also played the season after and had 200+ WNBA minutes the season before. 239 of 339 rows; 89 Unrivaled. *Alternatives:* no minutes floor (run as a sensitivity check, same conclusions); counting a player who didn't play the season after as zero role (not done: Study 1 already covered availability, and zero would mix injuries into "role").
+
+**Unrivaled flag:** `in_unrivaled` (on an Unrivaled roster that winter), not Study 1's `offseason_group`, which assigns multi-league players to the league where they played more minutes. The question is about getting the spot.
+
+**Model:** OLS of each change on the Unrivaled flag + starting level of the same outcome + Game Score per 40 before + age + offseason, SEs clustered by player. *Alternative considered:* nearest-neighbor matching. The regression uses every player and is what Study 1 used; with 150 comparison rows, matching would throw away data.
+
+**Selection check:** players who joined Unrivaled for the first time in 2026, over 2024 → 2025 (before any of them played Unrivaled), vs other non-Unrivaled players that offseason. 72 players, 17 newcomers.
+
+**Result:** pay share +1.6 points vs similar players (95% CI +0.8 to +2.5; +1.7 in each offseason alone; +1.8 with no floor). Minutes share +0.9 (CI −0.2 to +2.1), starts share +7.3 (CI −2.1 to +16.8). Selection check: newcomers' minutes share +3.4 and starts +28 the year before joining (both clear of zero), pay share +0.6 (CI −0.8 to +2.0). Reading: Unrivaled recruits players whose roles are already growing; the pay gain doesn't show the same head start.
