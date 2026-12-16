@@ -1,0 +1,17 @@
+wnba_id,wnba_name,college_id,college_name,college_last,first_wnba,status
+1048,Aneika Henry-Morello,1048,Tracy Guerrette,2007,2015,dropped_reused_id
+1053,Glory Johnson,1053,Eva Moldre,2007,2016,dropped_reused_id
+835,Marissa Coleman,5138,Marissa Coleman,2009,2015,ambiguous_name_not_linked
+835,Marissa Coleman,11611,- Marissa Coleman,2009,2015,ambiguous_name_not_linked
+856,Kristi Toliver,5135,Kristi Toliver,2009,2015,ambiguous_name_not_linked
+856,Kristi Toliver,11609,- Kristi Toliver,2009,2015,ambiguous_name_not_linked
+982,Carolyn Swords,8018,Carolyn Swords,2011,2015,ambiguous_name_not_linked
+982,Carolyn Swords,14845,- Carolyn Swords,2011,2015,ambiguous_name_not_linked
+1001,Angel Robinson,5872,Angel Robinson,2010,2017,ambiguous_name_not_linked
+1001,Angel Robinson,8473,Angel Robinson,2011,2017,ambiguous_name_not_linked
+1008,Jasmine Thomas,7816,Jasmine Thomas,2011,2015,ambiguous_name_not_linked
+1008,Jasmine Thomas,12069,Jasmine Thomas,2013,2015,ambiguous_name_not_linked
+1051,Lynetta Kizer,10315,Lynetta Kizer,2012,2015,ambiguous_name_not_linked
+1051,Lynetta Kizer,11608,- Lynetta Kizer,2009,2015,ambiguous_name_not_linked
+2987891,Courtney Williams,17321,Courtney Williams,2016,2016,ambiguous_name_not_linked
+2987891,Courtney Williams,17400,Courtney Williams,2016,2016,ambiguous_name_not_linked

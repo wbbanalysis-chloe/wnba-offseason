@@ -479,3 +479,12 @@ This version reads one raw CSV and does all cleaning in the notebook, so the not
 - **Unknown stays empty, never zero** (overseas stints without games or minutes).
 - **No TS% for Unrivaled** (free throws worth 1–3 points). *Alternative:* compute it anyway with a note; rejected as misleading.
 - **Unrivaled totals = per game × games** (the site only publishes per-game numbers), labeled `per_game_x_games_approx`.
+
+## 2026-12-16 — Player profiles: college seasons
+
+**Status:** Proposed by Claude for Chloe's review (part 2 of 3).
+
+- **Source:** sportsdataverse ESPN women's college basketball box scores, 2005-06 to 2025-26, summed to player × season × team. Includes conference and NCAA tournament games (how college totals are normally reported). *Alternative:* regular season only, to match the WNBA rows; rejected because the totals then wouldn't match any official college stat line.
+- **Link by ESPN ID first.** ESPN uses one ID for college and pro for recent players. Old pro IDs under 100,000 were reused for unrelated college players (IDs 1048 and 1053), so an ID match with a different name on one of those is dropped.
+- **Name fallback for older players** (who had a separate college ID): exact name after removing accents, career ending within 8 seasons before her first WNBA season, and only when exactly one college player fits. Ambiguous cases go to `college_review.csv` unlinked. *Alternative:* also match on school; not available in the WNBA data.
+- **Partial seasons are flagged, not dropped:** before 2013-14, or under 25 team games in ESPN's data.

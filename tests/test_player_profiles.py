@@ -82,7 +82,7 @@ def test_overseas_merges_li_yueru_ids_and_keeps_unknowns_empty():
 def built():
     if not bp.WNBA_PARQUET.exists():
         pytest.skip("run python pipeline/build.py first")
-    return bp.build(write=False)
+    return bp.build(write=False, with_college=False)
 
 
 def test_build_keeps_every_source_row(built):

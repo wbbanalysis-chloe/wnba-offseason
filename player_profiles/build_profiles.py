@@ -4,11 +4,13 @@ WHY THIS EXISTS
 Each league's stats live in their own file, with their own player names, their
 own season labels and their own stat basis (totals vs per game). This script
 puts them on one shared footing so a player's whole career reads as one
-timeline: WNBA summers, plus whatever she did each winter (Unrivaled, Athletes
-Unlimited, an overseas club).
+timeline: college, then WNBA summers, plus whatever she did each winter
+(Unrivaled, Athletes Unlimited, an overseas club).
 
 WHAT GOES IN
   data/clean/player_seasons.parquet         WNBA, from pipeline/build.py (totals)
+  data/raw/wbb_player_box_*.parquet         college box scores (player_profiles/college.py
+                                            downloads them; see that file for linking rules)
   player_profiles/inputs/unrivaled_...csv   Unrivaled, PER GAME (unrivaled.basketball)
   player_profiles/inputs/athletes_...csv    Athletes Unlimited, season TOTALS
   player_profiles/inputs/offseason_...csv   overseas club stints, games + minutes only
@@ -21,6 +23,7 @@ WHAT COMES OUT (player_profiles/output/)
   players.csv                one row = one player (the profile "header")
   name_crosswalk.csv         how every non-WNBA name was linked (or not) to a
                              WNBA player, so every join can be audited
+  college_review.csv         college links that were dropped or are ambiguous
   profiles.json              the same data nested per player, for the website
 
 HOW PLAYERS ARE LINKED
@@ -36,12 +39,14 @@ Run:  python player_profiles/build_profiles.py
 
 import json
 import re
+import sys
 import unicodedata
 from pathlib import Path
 
 import pandas as pd
 
 ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT))  # so `python player_profiles/build_profiles.py` can import the package
 HERE = ROOT / "player_profiles"
 INPUTS = HERE / "inputs"
 OUTPUT = HERE / "output"
@@ -57,7 +62,7 @@ ID_MERGES_CSV = ROOT / "pipeline" / "id_merges.csv"
 # Where a season sits inside its calendar year, so a career sorts in the order
 # it was played. Winter leagues (Unrivaled Jan-Mar, Athletes Unlimited Feb-Mar,
 # overseas Oct-Apr) all finish before that year's WNBA season starts in May.
-# College (added in a later step) also ends in spring and gets order 0.
+# College also ends in spring; it gets order 0.
 TIMELINE_ORDER = {"college": 0, "winter": 1, "wnba": 2}
 
 # The shared columns every league is put into. Anything a source doesn't have
@@ -342,7 +347,7 @@ def add_rates(df: pd.DataFrame) -> pd.DataFrame:
 # --------------------------------------------------------------------------
 # Assemble
 # --------------------------------------------------------------------------
-def build(write: bool = True):
+def build(write: bool = True, with_college: bool = True):
     merges_df = pd.read_csv(ID_MERGES_CSV)
     merges = dict(zip(merges_df["old_athlete_id"], merges_df["new_athlete_id"]))
 
@@ -355,6 +360,15 @@ def build(write: bool = True):
     ovs = link_players(load_overseas(merges=merges), index, overrides, "ovs")
     wnba = wnba.assign(profile_id=wnba["athlete_id"].astype(str), match_method="wnba")
 
+    frames = [wnba, unr, au, ovs]
+    college_review = pd.DataFrame()
+    if with_college:
+        from player_profiles import college
+        college.download()
+        w = pd.read_parquet(WNBA_PARQUET)
+        col, college_review = college.load_college(college.wnba_players(w))
+        frames.append(col.assign(profile_id=col["athlete_id"].astype(str)))
+
     crosswalk = (
         pd.concat([unr, au, ovs])
         [["league", "player_name", "source_key", "profile_id", "match_method"]]
@@ -363,7 +377,7 @@ def build(write: bool = True):
         .reset_index(drop=True)
     )
 
-    seasons = pd.concat([wnba, unr, au, ovs], ignore_index=True)
+    seasons = pd.concat(frames, ignore_index=True)
     seasons = add_rates(seasons)
     seasons = seasons[SEASON_COLS].sort_values(
         ["profile_id", "timeline_year", "timeline_order", "league", "competition"]
@@ -375,6 +389,7 @@ def build(write: bool = True):
         seasons.to_csv(OUTPUT / "player_league_seasons.csv", index=False, float_format="%.4g")
         players.to_csv(OUTPUT / "players.csv", index=False)
         crosswalk.to_csv(OUTPUT / "name_crosswalk.csv", index=False)
+        college_review.to_csv(OUTPUT / "college_review.csv", index=False)
         write_json(players, seasons, OUTPUT / "profiles.json")
     return seasons, players, crosswalk
 
@@ -386,6 +401,9 @@ def build_players(seasons: pd.DataFrame) -> pd.DataFrame:
     # Display name: the WNBA (ESPN) spelling when she has one, else the most
     # recent spelling from any league.
     s = seasons.sort_values(["timeline_year", "timeline_order"])
+    # (College rows keep the name ESPN had then, e.g. Miela Goodchild before
+    # she became Miela Sowah, so they are never used for the display name
+    # when a WNBA name exists.)
     wnba_name = s[s["league"] == "wnba"].groupby("profile_id")["player_name"].last()
     any_name = s.groupby("profile_id")["player_name"].last()
     name = wnba_name.reindex(any_name.index).fillna(any_name)
@@ -396,7 +414,7 @@ def build_players(seasons: pd.DataFrame) -> pd.DataFrame:
 
     p = pd.DataFrame({"player_name": name})
     p["leagues"] = s.groupby("profile_id")["league"].agg(lambda x: ";".join(sorted(set(x))))
-    for lg in ["wnba", "unrivaled", "athletes_unlimited", "overseas"]:
+    for lg in ["college", "wnba", "unrivaled", "athletes_unlimited", "overseas"]:
         y = years(lg)
         p[f"{lg}_first"] = y["min"].reindex(p.index).astype("Int64")
         p[f"{lg}_last"] = y["max"].reindex(p.index).astype("Int64")
