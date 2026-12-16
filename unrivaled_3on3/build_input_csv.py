@@ -1,10 +1,10 @@
-"""Build the single input file for the BSAN 6030 Unrivaled project.
+"""Build the single input file for the Unrivaled 3-on-3 analysis.
 
-Professor Tao's rules ask for ONE CSV that the notebook reads and cleans. This
+The notebook reads ONE raw CSV and does all cleaning itself. This
 script only *stacks* two sources into that file; it does no cleaning, filtering
 or name-matching, so all of that is visible in the notebook.
 
-Output: bsan6030_unrivaled/unrivaled_wnba_stats_2024-2026.csv
+Output: unrivaled_3on3/unrivaled_wnba_stats_2024-2026.csv
 One row = one player in one league-season. `league` says which league:
   - unrivaled rows: 2025 and 2026 seasons, copied from
     data/unrivaled_player_stats_2025-2026.csv (unrivaled.basketball stats pages).
@@ -17,7 +17,7 @@ Names are left exactly as each source spells them (e.g. "Azurá Stevens" in
 Unrivaled, "Azura Stevens" at ESPN); the notebook reconciles them.
 
 Run (needs the cached box scores from the WNBA Game Score step):
-  python bsan6030_unrivaled/build_input_csv.py <unrivaled_csv> <box_cache_dir>
+  python unrivaled_3on3/build_input_csv.py <unrivaled_csv> <box_cache_dir>
 """
 
 import sys

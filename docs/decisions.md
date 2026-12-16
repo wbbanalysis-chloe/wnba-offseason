@@ -405,7 +405,7 @@ This version reads one raw CSV and does all cleaning in the notebook, so the not
 
 **Question:** do guards and forwards/centers differ in how much they rise or fall in Unrivaled compared with the WNBA season just before? User: Unrivaled's player selection staff.
 
-**Input file:** `bsan6030_unrivaled/unrivaled_wnba_stats_2024-2026.csv`, built by `bsan6030_unrivaled/build_input_csv.py`. It stacks the Unrivaled stats (per game, as scraped) and WNBA 2024 and 2025 season totals summed with `pipeline/build.py`'s own filters. No cleaning happens in the build, because the course grades the cleaning in the notebook. The WNBA rows match `player_seasons_2015-2026.csv` exactly on games, minutes and points (339 of 339).
+**Input file:** `unrivaled_3on3/unrivaled_wnba_stats_2024-2026.csv`, built by `unrivaled_3on3/build_input_csv.py`. It stacks the Unrivaled stats (per game, as scraped) and WNBA 2024 and 2025 season totals summed with `pipeline/build.py`'s own filters. No cleaning happens in the build, because the course grades the cleaning in the notebook. The WNBA rows match `player_seasons_2015-2026.csv` exactly on games, minutes and points (339 of 339).
 
 **Choices:**
 - **Pairing:** Unrivaled season S with WNBA season S−1 (the season that just ended). Matching on names with accents removed (Azurá Stevens, Temi Fágbénlé). Kiki Jefferson drops (no WNBA 2024 season).
@@ -416,3 +416,12 @@ This version reads one raw CSV and does all cleaning in the notebook, so the not
 **Result:** no position difference (guards +0.2, forwards/centers −0.3 average rank change). WNBA and Unrivaled Game Score per 40 correlate at 0.57. Rank change doesn't repeat for the 22 players with two seasons (r = 0.01).
 
 **Alternatives considered:** group by WNBA role tier (rejected: built from the WNBA numbers being compared, so regression to the mean drives it; top third falls −16, bottom third rises +19), or by 3-point rate. Raw Game Score per 40 ratio instead of ranks (a ratio rewards low WNBA baselines the same way).
+
+## 2026-12-16 — Unrivaled 3-on-3 analysis becomes a portfolio piece
+
+**Status:** Chloe chose to finish this as a public portfolio piece, 2026-12-16. The analysis and every number in it are unchanged from the 2026-12-07 entry above.
+
+- Folder renamed `bsan6030_unrivaled/` → `unrivaled_3on3/`, notebook `FinalProject_Barroukh.ipynb` → `unrivaled_3on3_analysis.ipynb`, so the names say what the work is rather than which course it came from. The notebook's Colab fallback URL points at the new path.
+- The notebook now also saves its three charts to `unrivaled_3on3/figures/` so the README can show them.
+- README rewritten for a reader outside the course: findings first, then method, limitations, how to run.
+- *Alternative considered:* keep the course folder name for traceability. Not chosen; the README's last section says where the work started.
