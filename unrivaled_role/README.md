@@ -32,6 +32,7 @@ Companion to [Which WNBA players thrive in Unrivaled's 3-on-3 format?](../unriva
 - **Comparing like with like:** a regression of each change on the Unrivaled flag plus her starting level of that outcome, her Game Score per 40 the season before, her age and the offseason, with standard errors clustered by player. Without the starting level, regression to the mean makes Unrivaled players (who start with bigger roles) look like they lost ground.
 - **Selection check:** the same comparison for the 2026 Unrivaled newcomers over 2024 to 2025, before any of them had played Unrivaled.
 - **Sensitivity:** each offseason on its own, and with no minutes floor. The pay result holds in all of them.
+- **Free agents vs. free agents (2026):** pay can only change on a new contract, and 2026 had a huge free-agent class under the new CBA. Her Hoop Stats records how each player signed for 2026, so the 2026 comparison is rerun with a control for signing type (+1.6) and among only players who signed a new veteran deal (+2.5, 95% range +0.9 to +4.1). Unrivaled players weren't more often free agents (67% vs 72% signed new veteran deals). 2025 signings aren't recorded, so that year can't be checked this way.
 
 Every choice and the alternatives I considered are logged in [`docs/decisions.md`](../docs/decisions.md) (2026-12-16).
 
@@ -39,7 +40,7 @@ Every choice and the alternatives I considered are logged in [`docs/decisions.md
 
 - **Not causal.** The comparison controls for starting role, production and age, nothing else.
 - **Cap hits, not paychecks.** Mid-season signings are prorated, and a waived player's hit stays with the team that waived her.
-- **Mid-contract players can't change pay in one year**, which pulls every average toward zero for both groups.
+- **Mid-contract players can't change pay in one year**, which pulls every average toward zero for both groups. Checked for 2026 (above), not for 2025.
 - **Timing.** WNBA free agency opens during Unrivaled's season, so some contracts were signed before a player's Unrivaled games ended. The spot, not her Unrivaled performance, is what's tested.
 - **Small samples:** 89 Unrivaled player-offseasons; 17 newcomers in the selection check.
 
@@ -49,7 +50,7 @@ Every choice and the alternatives I considered are logged in [`docs/decisions.md
 |---|---|
 | [`unrivaled_role_analysis.ipynb`](unrivaled_role_analysis.ipynb) | The analysis: data, raw comparison, adjusted comparison, selection check, charts, findings |
 | `role_table.csv` | The analysis table (339 rows, one per player per offseason). The notebook reads only this |
-| `wnba_salaries_2024-2026.csv` | Every WNBA cap hit for 2024, 2025 and 2026 (566 player-seasons), each with the Her Hoop Stats page it came from |
+| `wnba_salaries_2024-2026.csv` | Every WNBA cap hit for 2024, 2025 and 2026 (566 player-seasons), each with the Her Hoop Stats page it came from, plus how each player signed for 2026 |
 | `build_salaries.py` | Builds the salary file from saved Her Hoop Stats team cap sheets |
 | `build_role_table.py` | Joins the Study 1 table, games started from the box scores, and salaries into `role_table.csv` |
 | `figures/` | The charts above, saved by the notebook |

@@ -10,7 +10,9 @@ offseason, and her minutes share, games share, Game Score per 40 and age. This a
 - starts and team_starts_share (games started / her team's games), before and after,
   from the same sportsdataverse box scores and filters as pipeline/build.py;
 - cap_hit and cap_share (cap hit / that season's salary cap), before and after, from
-  unrivaled_role/wnba_salaries_2024-2026.csv (built by build_salaries.py).
+  unrivaled_role/wnba_salaries_2024-2026.csv (built by build_salaries.py);
+- signing_after: how she signed for the season after (2026 only; see build_salaries.py),
+  used to compare free agents with free agents.
 
 Why cap share and not dollars: the 2026 CBA raised the cap from $1.5M to $7M, so a
 dollar change from 2025 to 2026 is mostly the new deal. Share of the cap compares a
@@ -69,9 +71,10 @@ def add_side(table, side, starts, salaries):
     team_games = table[f"games_played_{side}"] / table[f"team_games_share_{side}"]
     table[f"team_starts_share_{side}"] = table[f"starts_{side}"] / team_games
 
-    sal = salaries.rename(columns={"season": season_col, "cap_hit": f"cap_hit_{side}", "cap_share": f"cap_share_{side}"})
+    sal = salaries.rename(columns={"season": season_col, "cap_hit": f"cap_hit_{side}",
+                                   "cap_share": f"cap_share_{side}", "signing": f"signing_{side}"})
     table = table.merge(
-        sal[[season_col, "name_key", f"cap_hit_{side}", f"cap_share_{side}"]],
+        sal[[season_col, "name_key", f"cap_hit_{side}", f"cap_share_{side}", f"signing_{side}"]],
         on=[season_col, "name_key"], how="left", validate="many_to_one",
     )
     return table
@@ -88,6 +91,7 @@ def build_table(raw_dir=build.RAW_DIR):
     starts = season_starts(raw_dir)
     for side in ("before", "after"):
         table = add_side(table, side, starts, salaries)
+    table = table.drop(columns="signing_before")  # the before seasons (2024, 2025) have none
     for stat in ("team_starts_share", "cap_share"):
         table[f"{stat}_change"] = table[f"{stat}_after"] - table[f"{stat}_before"]
     return table

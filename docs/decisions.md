@@ -448,3 +448,12 @@ This version reads one raw CSV and does all cleaning in the notebook, so the not
 **Selection check:** players who joined Unrivaled for the first time in 2026, over 2024 → 2025 (before any of them played Unrivaled), vs other non-Unrivaled players that offseason. 72 players, 17 newcomers.
 
 **Result:** pay share +1.6 points vs similar players (95% CI +0.8 to +2.5; +1.7 in each offseason alone; +1.8 with no floor). Minutes share +0.9 (CI −0.2 to +2.1), starts share +7.3 (CI −2.1 to +16.8). Selection check: newcomers' minutes share +3.4 and starts +28 the year before joining (both clear of zero), pay share +0.6 (CI −0.8 to +2.0). Reading: Unrivaled recruits players whose roles are already growing; the pay gain doesn't show the same head start.
+
+## 2026-12-16 — Follow-up: free agents vs free agents (2026 salary check)
+
+**Status:** Added after Chloe asked how the analysis accounts for 2026's large free-agent class under the new CBA. Check only; the main result and model are unchanged.
+
+- **Data:** the "2026 Signing" column of Her Hoop Stats' all-players page (https://herhoopstats.com/salary-cap-sheet/wnba/players/, saved as `players_2026.md`), joined by Her Hoop Stats player URL into `wnba_salaries_2024-2026.csv` (`signing`) and `role_table.csv` (`signing_after`). Types: UFA, RFA, Reserved, Core, Rookie, Hardship, 7D, Dev, UP, "--". No equivalent exists on the 2024 or 2025 pages.
+- **Check (2025-26 offseason, main sample, 129 rows):** control for signing type → +1.6 (p = 0.009). Only players who signed a new veteran deal (UFA, RFA, Reserved or Core; 90 rows, 34 Unrivaled) → +2.5 (95% CI +0.9 to +4.1). UFA only (61 rows) → +1.8 (CI −0.2 to +3.7). Share signing a new veteran deal: 67% of Unrivaled players, 72% of the others.
+- **Reading:** free-agent status doesn't explain the 2026 pay gap. 2024-25 can't be checked this way.
+- *Alternative considered:* inferring a new contract from a change in cap hit. Rejected because it uses the outcome to define the sample.
