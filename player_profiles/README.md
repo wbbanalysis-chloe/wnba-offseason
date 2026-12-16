@@ -1,0 +1,67 @@
+# Player profiles: one career history per player, across every league
+
+Each league keeps its own stats in its own format. This folder puts them on one
+timeline per player: her WNBA summers, plus what she did each winter
+(Unrivaled, Athletes Unlimited or an overseas club). It's the data behind the
+player pages on the portfolio site.
+
+**Version 1 covers** WNBA 2015–2026, Unrivaled 2025–2026, Athletes Unlimited
+2022–2026 and overseas club stints in 2024-25 and 2025-26. College and FIBA
+national-team play come next, in separate pull requests.
+
+## Output (`output/`)
+
+| File | One row is | Use it for |
+|---|---|---|
+| `player_league_seasons.csv` | one player × league × season × team/competition | analysis; every league in the same columns |
+| `players.csv` | one player | the profile header: name, birth date, which leagues and years |
+| `profiles.json` | one player, with her seasons nested inside | the website |
+| `name_crosswalk.csv` | one league name → player link | auditing how every non-WNBA name was matched |
+
+Rebuild with `python player_profiles/build_profiles.py` (after `python pipeline/build.py`).
+Today's build: 2,699 league-season rows for 616 players (1,987 WNBA, 93
+Unrivaled, 210 Athletes Unlimited, 409 overseas).
+
+### Key columns
+- `profile_id`: the ESPN athlete ID for anyone who has played in the WNBA.
+  Players who never did get a league-prefixed ID, e.g. `au:taj-cole`.
+- `timeline_year` + `timeline_order` sort a career in the order it was played.
+  Winter leagues finish before that year's WNBA season, so Unrivaled 2025 and
+  overseas 2024-25 both have `timeline_year` 2025 and come before WNBA 2025.
+- `stat_basis`: `season_total` (WNBA, AU, overseas) or
+  `per_game_x_games_approx` (Unrivaled only publishes per-game numbers, so
+  totals are per game × games and can be off slightly from rounding).
+- Rates: per game, per 40 minutes (a WNBA game is 40 minutes), TS%, and the
+  pipeline's Game Score per 40 for WNBA seasons.
+
+## Things to know before reading the numbers
+- **Empty means unknown, not zero.** Overseas we only have games and minutes,
+  and for 2024-25 Turkey, China and Australia not even those. Those rows say
+  she played there, with `notes` explaining why the numbers are missing.
+- **Per-40 numbers don't compare across leagues.** Unrivaled is 3-on-3 on a
+  smaller court, and its per-40 scoring runs roughly 1.5 to 2 times the WNBA's. Compare a
+  player with herself within one league, or against other players in the same
+  league.
+- **No TS% for Unrivaled.** A free throw there can be worth 1, 2 or 3 points,
+  which breaks the TS% formula.
+- **Athletes Unlimited has no team** because teams are re-drafted every week.
+  `points` is basketball points, not AU's leaderboard score.
+
+## How names are linked
+Unrivaled and AU give names, not IDs. A name links to a WNBA player only if it
+matches exactly after removing accents and punctuation (Azurá Stevens = Azura
+Stevens). Nicknames and name changes are never guessed in code: they go in
+`name_overrides.csv` and only count once `approved_on` is filled in. Overseas
+rows already carry ESPN IDs, and Li Yueru's two IDs are merged with
+`pipeline/id_merges.csv` like everywhere else.
+
+Matching results: Unrivaled 64 of 65 players linked (Kiki Jefferson has never
+played a WNBA regular-season game). AU 79 of 127 linked, 47 never played in the
+WNBA, and 1 waits for approval (Kiki Harrigan).
+
+## Inputs (`inputs/`)
+Copies of the hand-collected files from the project data library, documented in
+detail there: `unrivaled_player_stats_2025-2026.csv`,
+`athletes_unlimited_player_stats_2022-2026.csv`,
+`offseason_overseas_stints_2024-2026.csv`, `wnba_player_birthdates.csv`.
+The WNBA data comes from `data/clean/player_seasons.parquet`.

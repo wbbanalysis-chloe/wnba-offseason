@@ -425,3 +425,15 @@ This version reads one raw CSV and does all cleaning in the notebook, so the not
 - The notebook now also saves its three charts to `unrivaled_3on3/figures/` so the README can show them.
 - README rewritten for a reader outside the course: findings first, then method, limitations, how to run.
 - *Alternative considered:* keep the course folder name for traceability. Not chosen; the README's last section says where the work started.
+
+## 2026-12-16 — Player profiles across leagues (v1: WNBA, Unrivaled, AU, overseas)
+
+**Status:** Scope chosen by Chloe, 2026-12-16 (all leagues including college and FIBA, built in three PRs). The choices below are Claude's proposals for her review in this PR.
+
+- **One row per player × league × season × team/competition**, all leagues in the same columns. *Alternative:* one wide row per player-year; rejected because a player can have several winter stints in one year (Fenerbahçe = EuroLeague + Turkish league).
+- **Player ID = ESPN athlete ID** when she's played in the WNBA; otherwise a league-prefixed ID (`au:<name>`, `unr:<slug>`, `ovs:<name>`). Non-WNBA AU players are kept so every AU season has a profile.
+- **Name matching is exact after removing accents and punctuation.** Nicknames go in `player_profiles/name_overrides.csv` and need an approval date. *Alternative:* fuzzy matching; rejected because close names are often different people (e.g. Danni McCray vs Danielle McCray).
+- **Pending:** Kiki Harrigan (AU 2022) → Mikiah Herbert Harrigan (4065759). Not linked until Chloe approves.
+- **Unknown stays empty, never zero** (overseas stints without games or minutes).
+- **No TS% for Unrivaled** (free throws worth 1–3 points). *Alternative:* compute it anyway with a note; rejected as misleading.
+- **Unrivaled totals = per game × games** (the site only publishes per-game numbers), labeled `per_game_x_games_approx`.
