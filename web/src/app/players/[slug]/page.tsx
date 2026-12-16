@@ -13,7 +13,7 @@ export function generateStaticParams() {
 export async function generateMetadata(props: PageProps<"/players/[slug]">): Promise<Metadata> {
   const { slug } = await props.params;
   const player = getPlayer(slug);
-  return { title: player ? `${player.name} · Unrivaled to WNBA` : "Player not found" };
+  return { title: player ? `${player.name} · Unrivaled player lookup` : "Player not found" };
 }
 
 function Stat({ label, value }: { label: string; value: string }) {
@@ -100,7 +100,7 @@ export default async function PlayerPage(props: PageProps<"/players/[slug]">) {
   return (
     <div className="space-y-10">
       <div>
-        <Link href="/" className="text-sm text-neutral-500 hover:text-neutral-900">
+        <Link href="/players" className="text-sm text-neutral-500 hover:text-neutral-900">
           ← All players
         </Link>
         <h1 className="mt-2 text-3xl font-semibold tracking-tight">{player.name}</h1>
@@ -114,8 +114,8 @@ export default async function PlayerPage(props: PageProps<"/players/[slug]">) {
       <p className="border-t border-neutral-200 pt-4 text-xs text-neutral-500">
         One player&apos;s before and after can&apos;t show what Unrivaled did for her: contracts, injuries, teammates
         and age all move these numbers. For the comparison with similar players, see{" "}
-        <Link href="/findings" className="underline">
-          Findings
+        <Link href="/unrivaled-pay-role" className="underline">
+          Unrivaled and the next WNBA contract
         </Link>
         .
       </p>

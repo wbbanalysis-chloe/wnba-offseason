@@ -458,12 +458,12 @@ This version reads one raw CSV and does all cleaning in the notebook, so the not
 - **Reading:** free-agent status doesn't explain the 2026 pay gap. 2024-25 can't be checked this way.
 - *Alternative considered:* inferring a new contract from a change in cap hit. Rejected because it uses the outcome to define the sample.
 
-## 2026-12-16 — Web app v1: Unrivaled player lookup (`web/`)
+## 2026-12-16 — Web app v1: portfolio site with Unrivaled pages and player lookup (`web/`)
 
-**Status:** Stack chosen by Chloe, 2026-12-16 (Next.js on Vercel, as planned in CLAUDE.md). Scope and what each page shows proposed by Claude, for her review in the PR.
+**Status:** Stack chosen by Chloe, 2026-12-16 (Next.js on Vercel, as planned in CLAUDE.md). Site layout chosen by Chloe the same day: a home page with one card per analysis and one page per analysis. This first version has the two Unrivaled analyses and the lookup; Study 1, WNBA Game Score and the breakout prediction get their pages in later PRs. Page contents proposed by Claude, for her review in the PR.
 
-- **Scope:** Unrivaled players only (65 players, 93 Unrivaled seasons), not every offseason group. It's the portfolio piece for Unrivaled; the other leagues can be added later from the Study 1 table. *Alternative considered:* all 339 player-offseasons with a league filter. More to build and review for v1.
+- **Lookup scope:** Unrivaled players only (65 players, 93 Unrivaled seasons), not every offseason group. *Alternative considered:* all 339 player-offseasons with a league filter. More to build and review for v1.
 - **Data path:** `unrivaled_role/export_web_data.py` writes `web/src/data/unrivaled_players.json` from the two analysis tables. The app computes nothing, so every number on the site traces to a CSV in the repo. CLAUDE.md's plan was JSON exported from the pipeline's parquet; these tables are the analysis outputs built from that parquet.
 - **What a player page shows:** her Unrivaled per-game line, then her WNBA season before vs after each Unrivaled winter as four small bar charts (minutes share, starts share, Game Score per 40, cap share), one chart per stat because the scales differ. No adjusted comparison per player: a regression effect is about groups, so per-player pages show only what happened, with a note that one player's change has many causes.
-- **Headline numbers** on the home and Findings pages are typed in from the analysis READMEs, not recomputed. If the analysis changes, they need updating by hand.
+- **Headline numbers** on the analysis pages are typed in from the analysis READMEs, not recomputed. If the analysis changes, they need updating by hand.
 - **Position:** her most recent WNBA position from ESPN (Unrivaled lists none). Kiki Jefferson has no WNBA rows, so no position or WNBA comparison.
