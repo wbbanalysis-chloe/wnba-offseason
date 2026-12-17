@@ -25,6 +25,15 @@ export const projects: Project[] = [
       "Position doesn't predict it, WNBA level is a fair guide, and beating your WNBA level doesn't repeat from one season to the next.",
     tags: ["Percentile ranks", "pandas", "matplotlib"],
   },
+  {
+    href: "/offseason-study",
+    title: "Does the winter make the summer?",
+    question:
+      "Does where a WNBA player spends her offseason (Unrivaled, Athletes Unlimited, overseas or resting) change her next season?",
+    takeaway:
+      "No offseason made a measurable difference. With two seasons of data, the study could rule out large effects, not small ones.",
+    tags: ["Difference-in-differences", "Power analysis", "Hand-built dataset"],
+  },
 ];
 
 export const GITHUB = "https://github.com/wbbanalysis-chloe/wnba-offseason";
