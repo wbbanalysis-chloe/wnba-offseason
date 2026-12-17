@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+/* One light theme for v1: the chart colors were checked against a white surface. */
+:root {
+  --background: #ffffff;
+  --foreground: #191919;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-before: #9a9a9a; /* WNBA season before the winter */
+  --color-after: #257de0; /* WNBA season after the winter */
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+}
