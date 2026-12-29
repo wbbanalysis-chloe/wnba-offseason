@@ -34,6 +34,14 @@ export const projects: Project[] = [
       "No offseason made a measurable difference. With two seasons of data, the study could rule out large effects, not small ones.",
     tags: ["Difference-in-differences", "Power analysis", "Hand-built dataset"],
   },
+  {
+    href: "/wnba-game-score",
+    title: "A Game Score built for the WNBA",
+    question: "Hollinger's Game Score was tuned by hand for the NBA. What happens if you fit it to WNBA data?",
+    takeaway:
+      "Refit weights track team point margin better on seasons the fit never saw (0.885 vs 0.835) and stop rewarding volume shooting.",
+    tags: ["Regression", "Out-of-sample testing", "Metric design"],
+  },
 ];
 
 export const GITHUB = "https://github.com/wbbanalysis-chloe/wnba-offseason";
