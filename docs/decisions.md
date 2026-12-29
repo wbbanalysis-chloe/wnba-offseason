@@ -498,3 +498,16 @@ This version reads one raw CSV and does all cleaning in the notebook, so the not
 - **Link check:** a FIBA page counts only if its name equals the WNBA name (accents removed) and its birth date equals ours. All 134 passed.
 - **Youth events left out** (profiles start at college). **Year = FIBA's event year** (EuroBasket 2027 qualifiers played in Nov 2026 show as 2027).
 - **The input file is committed** (`player_profiles/inputs/fiba_national_team.csv`), because re-collecting it costs paid page reads; `collect_fiba.py` shows how it was parsed.
+
+## 2026-12-29 — LA launch plan, part 1: Sparks attendance and Unrivaled's published numbers
+
+**Status:** Scope chosen by Chloe, 2026-12-29 (full market sizing in three parts: attendance, fan targeting, seats-and-revenue estimate). The choices below are Claude's proposals for her review in this PR.
+
+- **Demand measure = announced WNBA attendance** from the sportsdataverse schedules. It counts tickets distributed (comps included), as reported by each team. *Alternative:* resale prices or sell-through rates; not public game by game for past seasons.
+- **2020 and 2021 dropped** (bubble, then COVID capacity limits). Rows are counted before and after in the notebook.
+- **Effects estimated on 2023–2026 only**, the current boom era with the current TV deals. *Alternative:* all of 2015–2026 with season baselines; rejected because the league changed too much (expansion, new TV partners, the 2024 surge) for one weekend or TV effect to describe both eras.
+- **Weekend = Friday to Sunday, in the home team's local time.** ESPN stores tip-off in UTC, where a 7 p.m. Pacific game is already the next day.
+- **Out-of-town neutral games dropped, in-town ones kept** (LA's 2026 game at USC's Galen Center stays; Atlanta's 2025 game in Vancouver goes).
+- **Road draw = crowd ÷ the home team's average that season**, averaged over a visitor's road games across all arenas. *Alternative:* LA games only; rejected because LA sees each visitor only 2–3 times a year.
+- **Star test:** each visiting player-season with at least 5 road games played and 3 missed, comparing crowds with and without her after removing home team × season, weekend and month. Reported with how many "significant" results chance alone would give (5% of tests). *Alternative:* a hand-picked star list only; rejected because it hides how noisy the test is.
+- **Unrivaled's own numbers are hand-compiled** in `la_launch/unrivaled_public_numbers.csv`, one row per published figure with its source URL. Tour-stop revenue per fan is a reference point only: arena one-nighters aren't home-venue nights.
