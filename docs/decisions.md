@@ -467,3 +467,15 @@ This version reads one raw CSV and does all cleaning in the notebook, so the not
 - **What a player page shows:** her Unrivaled per-game line, then her WNBA season before vs after each Unrivaled winter as four small bar charts (minutes share, starts share, Game Score per 40, cap share), one chart per stat because the scales differ. No adjusted comparison per player: a regression effect is about groups, so per-player pages show only what happened, with a note that one player's change has many causes.
 - **Headline numbers** on the analysis pages are typed in from the analysis READMEs, not recomputed. If the analysis changes, they need updating by hand.
 - **Position:** her most recent WNBA position from ESPN (Unrivaled lists none). Kiki Jefferson has no WNBA rows, so no position or WNBA comparison.
+
+## 2026-12-16 — Player profiles across leagues (v1: WNBA, Unrivaled, AU, overseas)
+
+**Status:** Scope chosen by Chloe, 2026-12-16 (all leagues including college and FIBA, built in three PRs). The choices below are Claude's proposals for her review in this PR.
+
+- **One row per player × league × season × team/competition**, all leagues in the same columns. *Alternative:* one wide row per player-year; rejected because a player can have several winter stints in one year (Fenerbahçe = EuroLeague + Turkish league).
+- **Player ID = ESPN athlete ID** when she's played in the WNBA; otherwise a league-prefixed ID (`au:<name>`, `unr:<slug>`, `ovs:<name>`). Non-WNBA AU players are kept so every AU season has a profile.
+- **Name matching is exact after removing accents and punctuation.** Nicknames go in `player_profiles/name_overrides.csv` and need an approval date. *Alternative:* fuzzy matching; rejected because close names are often different people (e.g. Danni McCray vs Danielle McCray).
+- **Pending:** Kiki Harrigan (AU 2022) → Mikiah Herbert Harrigan (4065759). Not linked until Chloe approves.
+- **Unknown stays empty, never zero** (overseas stints without games or minutes).
+- **No TS% for Unrivaled** (free throws worth 1–3 points). *Alternative:* compute it anyway with a note; rejected as misleading.
+- **Unrivaled totals = per game × games** (the site only publishes per-game numbers), labeled `per_game_x_games_approx`.
