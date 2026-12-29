@@ -1,13 +1,13 @@
 # Player profiles: one career history per player, across every league
 
 Each league keeps its own stats in its own format. This folder puts them on one
-timeline per player: her WNBA summers, plus what she did each winter
+timeline per player: college, her WNBA summers, plus what she did each winter
 (Unrivaled, Athletes Unlimited or an overseas club). It's the data behind the
 player pages on the portfolio site.
 
-**Version 1 covers** WNBA 2015–2026, Unrivaled 2025–2026, Athletes Unlimited
-2022–2026 and overseas club stints in 2024-25 and 2025-26. College and FIBA
-national-team play come next, in separate pull requests.
+**Covers** WNBA 2015–2026, NCAA Division I 2005-06 to 2025-26, Unrivaled
+2025–2026, Athletes Unlimited 2022–2026 and overseas club stints in 2024-25 and
+2025-26. FIBA national-team play comes next, in its own pull request.
 
 ## Output (`output/`)
 
@@ -17,10 +17,12 @@ national-team play come next, in separate pull requests.
 | `players.csv` | one player | the profile header: name, birth date, which leagues and years |
 | `profiles.json` | one player, with her seasons nested inside | the website |
 | `name_crosswalk.csv` | one league name → player link | auditing how every non-WNBA name was matched |
+| `college_review.csv` | one college link that was dropped or is ambiguous | deciding the leftover college matches |
 
 Rebuild with `python player_profiles/build_profiles.py` (after `python pipeline/build.py`).
-Today's build: 2,699 league-season rows for 616 players (1,987 WNBA, 93
-Unrivaled, 210 Athletes Unlimited, 409 overseas).
+Today's build: 4,352 league-season rows for 616 players (1,987 WNBA, 1,653
+college, 93 Unrivaled, 210 Athletes Unlimited, 409 overseas). The first run
+downloads about 33 MB of college box scores into `data/raw/`.
 
 ### Key columns
 - `profile_id`: the ESPN athlete ID for anyone who has played in the WNBA.
@@ -44,6 +46,12 @@ Unrivaled, 210 Athletes Unlimited, 409 overseas).
   league.
 - **No TS% for Unrivaled.** A free throw there can be worth 1, 2 or 3 points,
   which breaks the TS% formula.
+- **College seasons before 2013-14 are partial.** ESPN's college box scores
+  are complete from 2016-17, mostly complete for major-conference teams from
+  2013-14, and patchy before that (Breanna Stewart has 14 of UConn's 38 games
+  in 2012-13, Candace Parker has no minutes). Those rows say "Partial season"
+  in `notes`. College totals include conference and NCAA tournament games, the
+  way college stats are usually reported; WNBA rows are regular season only.
 - **Athletes Unlimited has no team** because teams are re-drafted every week.
   `points` is basketball points, not AU's leaderboard score.
 
@@ -58,6 +66,21 @@ rows already carry ESPN IDs, and Li Yueru's two IDs are merged with
 Matching results: Unrivaled 64 of 65 players linked (Kiki Jefferson has never
 played a WNBA regular-season game). AU 79 of 127 linked, 47 never played in the
 WNBA, and 1 waits for approval (Kiki Harrigan).
+
+### College links
+ESPN uses one ID for college and pro for players who started college around
+2016 or later, so most links are by ID. Older players had a separate college
+ID; for them, a college player with exactly the same name whose college career
+ended within 8 seasons before her first WNBA season is linked, but only when
+exactly one player fits. 423 of 563 WNBA players have college seasons. Most of
+the rest are international players, or veterans whose college years are before
+ESPN's data. `college_review.csv` lists 7 players with two same-name college
+candidates (not linked) and 2 old IDs ESPN reused for different people
+(dropped).
+
+Checked against official season totals: Caitlin Clark 2023-24 (39 games, 1,234
+points), Breanna Stewart 2015-16 (37 games, 716) and Sabrina Ionescu 2018-19
+(38 games, 755).
 
 ## Inputs (`inputs/`)
 Copies of the hand-collected files from the project data library, documented in
