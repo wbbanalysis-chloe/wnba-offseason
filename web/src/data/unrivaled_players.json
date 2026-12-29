@@ -1,0 +1,3306 @@
+{
+ "players": [
+  {
+   "slug": "aaliyah-edwards",
+   "name": "Aaliyah Edwards",
+   "position": "Forward",
+   "seasons": [
+    {
+     "unrivaledSeason": 2025,
+     "team": "Mist",
+     "unrivaled": {
+      "games": 14,
+      "minutesPerGame": 9.5,
+      "pointsPerGame": 7.6,
+      "reboundsPerGame": 5.4,
+      "assistsPerGame": 1.1
+     },
+     "wnbaBefore": {
+      "season": 2024,
+      "games": 34,
+      "minutes": 740.0,
+      "gameScorePer40": 11.28,
+      "minutesShare": 0.092,
+      "startsShare": 0.425,
+      "capHit": 73439.0,
+      "capShare": 0.0502
+     },
+     "wnbaAfter": {
+      "season": 2025,
+      "games": 36,
+      "minutes": 534.0,
+      "gameScorePer40": 10.73,
+      "minutesShare": 0.0589,
+      "startsShare": 0.0,
+      "capHit": 74909.0,
+      "capShare": 0.0497
+     }
+    },
+    {
+     "unrivaledSeason": 2026,
+     "team": "Lunar Owls",
+     "unrivaled": {
+      "games": 12,
+      "minutesPerGame": 17.7,
+      "pointsPerGame": 20.4,
+      "reboundsPerGame": 12.4,
+      "assistsPerGame": 1.8
+     },
+     "wnbaBefore": {
+      "season": 2025,
+      "games": 36,
+      "minutes": 534.0,
+      "gameScorePer40": 10.73,
+      "minutesShare": 0.0589,
+      "startsShare": 0.0,
+      "capHit": 74909.0,
+      "capShare": 0.0497
+     },
+     "wnbaAfter": {
+      "season": 2026,
+      "games": 30,
+      "minutes": 620.0,
+      "gameScorePer40": 14.83,
+      "minutesShare": 0.0703,
+      "startsShare": 0.4773,
+      "capHit": 375542.0,
+      "capShare": 0.0536
+     }
+    }
+   ]
+  },
+  {
+   "slug": "aari-mcdonald",
+   "name": "Aari McDonald",
+   "position": "Guard",
+   "seasons": [
+    {
+     "unrivaledSeason": 2026,
+     "team": "Breeze",
+     "unrivaled": {
+      "games": 1,
+      "minutesPerGame": 6.0,
+      "pointsPerGame": 2.0,
+      "reboundsPerGame": 1.0,
+      "assistsPerGame": 0.0
+     },
+     "wnbaBefore": {
+      "season": 2025,
+      "games": 20,
+      "minutes": 525.0,
+      "gameScorePer40": 11.79,
+      "minutesShare": 0.0594,
+      "startsShare": 0.2955,
+      "capHit": 58792.0,
+      "capShare": 0.039
+     },
+     "wnbaAfter": {
+      "season": 2026,
+      "games": 3,
+      "minutes": 46.0,
+      "gameScorePer40": 11.22,
+      "minutesShare": 0.0052,
+      "startsShare": 0.0,
+      "capHit": 18049.0,
+      "capShare": 0.0026
+     }
+    }
+   ]
+  },
+  {
+   "slug": "alanna-smith",
+   "name": "Alanna Smith",
+   "position": "Forward",
+   "seasons": [
+    {
+     "unrivaledSeason": 2026,
+     "team": "Mist",
+     "unrivaled": {
+      "games": 14,
+      "minutesPerGame": 9.0,
+      "pointsPerGame": 7.9,
+      "reboundsPerGame": 5.2,
+      "assistsPerGame": 0.9
+     },
+     "wnbaBefore": {
+      "season": 2025,
+      "games": 42,
+      "minutes": 1113.0,
+      "gameScorePer40": 14.3,
+      "minutesShare": 0.1261,
+      "startsShare": 0.9545,
+      "capHit": 150000.0,
+      "capShare": 0.0995
+     },
+     "wnbaAfter": {
+      "season": 2026,
+      "games": 32,
+      "minutes": 573.0,
+      "gameScorePer40": 10.04,
+      "minutesShare": 0.0648,
+      "startsShare": 0.4091,
+      "capHit": 1190000.0,
+      "capShare": 0.17
+     }
+    }
+   ]
+  },
+  {
+   "slug": "aliyah-boston",
+   "name": "Aliyah Boston",
+   "position": "Center",
+   "seasons": [
+    {
+     "unrivaledSeason": 2025,
+     "team": "Vinyl",
+     "unrivaled": {
+      "games": 13,
+      "minutesPerGame": 9.2,
+      "pointsPerGame": 5.9,
+      "reboundsPerGame": 5.4,
+      "assistsPerGame": 0.6
+     },
+     "wnbaBefore": {
+      "season": 2024,
+      "games": 40,
+      "minutes": 1232.0,
+      "gameScorePer40": 16.49,
+      "minutesShare": 0.1536,
+      "startsShare": 1.0,
+      "capHit": 75792.0,
+      "capShare": 0.0518
+     },
+     "wnbaAfter": {
+      "season": 2025,
+      "games": 44,
+      "minutes": 1332.0,
+      "gameScorePer40": 18.38,
+      "minutesShare": 0.1508,
+      "startsShare": 1.0,
+      "capHit": 83371.0,
+      "capShare": 0.0553
+     }
+    },
+    {
+     "unrivaledSeason": 2026,
+     "team": "Phantom",
+     "unrivaled": {
+      "games": 14,
+      "minutesPerGame": 17.6,
+      "pointsPerGame": 18.9,
+      "reboundsPerGame": 9.7,
+      "assistsPerGame": 2.5
+     },
+     "wnbaBefore": {
+      "season": 2025,
+      "games": 44,
+      "minutes": 1332.0,
+      "gameScorePer40": 18.38,
+      "minutesShare": 0.1508,
+      "startsShare": 1.0,
+      "capHit": 83371.0,
+      "capShare": 0.0553
+     },
+     "wnbaAfter": {
+      "season": 2026,
+      "games": 40,
+      "minutes": 1084.0,
+      "gameScorePer40": 20.85,
+      "minutesShare": 0.1217,
+      "startsShare": 0.9091,
+      "capHit": 1000000.0,
+      "capShare": 0.1429
+     }
+    }
+   ]
+  },
+  {
+   "slug": "allisha-gray",
+   "name": "Allisha Gray",
+   "position": "Guard",
+   "seasons": [
+    {
+     "unrivaledSeason": 2025,
+     "team": "Lunar Owls",
+     "unrivaled": {
+      "games": 14,
+      "minutesPerGame": 19.6,
+      "pointsPerGame": 19.4,
+      "reboundsPerGame": 5.7,
+      "assistsPerGame": 2.7
+     },
+     "wnbaBefore": {
+      "season": 2024,
+      "games": 40,
+      "minutes": 1330.0,
+      "gameScorePer40": 13.03,
+      "minutesShare": 0.1646,
+      "startsShare": 1.0,
+      "capHit": 185000.0,
+      "capShare": 0.1264
+     },
+     "wnbaAfter": {
+      "season": 2025,
+      "games": 42,
+      "minutes": 1452.0,
+      "gameScorePer40": 16.33,
+      "minutesShare": 0.1645,
+      "startsShare": 0.9545,
+      "capHit": 190000.0,
+      "capShare": 0.1261
+     }
+    },
+    {
+     "unrivaledSeason": 2026,
+     "team": "Mist",
+     "unrivaled": {
+      "games": 13,
+      "minutesPerGame": 15.7,
+      "pointsPerGame": 21.8,
+      "reboundsPerGame": 4.7,
+      "assistsPerGame": 2.8
+     },
+     "wnbaBefore": {
+      "season": 2025,
+      "games": 42,
+      "minutes": 1452.0,
+      "gameScorePer40": 16.33,
+      "minutesShare": 0.1645,
+      "startsShare": 0.9545,
+      "capHit": 190000.0,
+      "capShare": 0.1261
+     },
+     "wnbaAfter": {
+      "season": 2026,
+      "games": 44,
+      "minutes": 1436.0,
+      "gameScorePer40": 16.76,
+      "minutesShare": 0.1626,
+      "startsShare": 1.0,
+      "capHit": 1190000.0,
+      "capShare": 0.17
+     }
+    }
+   ]
+  },
+  {
+   "slug": "alyssa-thomas",
+   "name": "Alyssa Thomas",
+   "position": "Forward",
+   "seasons": [
+    {
+     "unrivaledSeason": 2025,
+     "team": "Laces",
+     "unrivaled": {
+      "games": 8,
+      "minutesPerGame": 16.4,
+      "pointsPerGame": 11.3,
+      "reboundsPerGame": 11.3,
+      "assistsPerGame": 4.5
+     },
+     "wnbaBefore": {
+      "season": 2024,
+      "games": 40,
+      "minutes": 1295.0,
+      "gameScorePer40": 15.38,
+      "minutesShare": 0.1608,
+      "startsShare": 1.0,
+      "capHit": 218000.0,
+      "capShare": 0.149
+     },
+     "wnbaAfter": {
+      "season": 2025,
+      "games": 39,
+      "minutes": 1220.0,
+      "gameScorePer40": 21.06,
+      "minutesShare": 0.1386,
+      "startsShare": 0.8864,
+      "capHit": 215000.0,
+      "capShare": 0.1427
+     }
+    },
+    {
+     "unrivaledSeason": 2026,
+     "team": "Laces",
+     "unrivaled": {
+      "games": 14,
+      "minutesPerGame": 14.6,
+      "pointsPerGame": 11.0,
+      "reboundsPerGame": 7.9,
+      "assistsPerGame": 3.4
+     },
+     "wnbaBefore": {
+      "season": 2025,
+      "games": 39,
+      "minutes": 1220.0,
+      "gameScorePer40": 21.06,
+      "minutesShare": 0.1386,
+      "startsShare": 0.8864,
+      "capHit": 215000.0,
+      "capShare": 0.1427
+     },
+     "wnbaAfter": {
+      "season": 2026,
+      "games": 42,
+      "minutes": 1393.0,
+      "gameScorePer40": 17.62,
+      "minutesShare": 0.1577,
+      "startsShare": 0.9545,
+      "capHit": 1200000.0,
+      "capShare": 0.1714
+     }
+    }
+   ]
+  },
+  {
+   "slug": "angel-reese",
+   "name": "Angel Reese",
+   "position": "Forward",
+   "seasons": [
+    {
+     "unrivaledSeason": 2025,
+     "team": "Rose",
+     "unrivaled": {
+      "games": 14,
+      "minutesPerGame": 15.7,
+      "pointsPerGame": 13.3,
+      "reboundsPerGame": 12.4,
+      "assistsPerGame": 1.9
+     },
+     "wnbaBefore": {
+      "season": 2024,
+      "games": 34,
+      "minutes": 1104.0,
+      "gameScorePer40": 14.3,
+      "minutesShare": 0.1379,
+      "startsShare": 0.85,
+      "capHit": 73439.0,
+      "capShare": 0.0502
+     },
+     "wnbaAfter": {
+      "season": 2025,
+      "games": 30,
+      "minutes": 947.0,
+      "gameScorePer40": 16.42,
+      "minutesShare": 0.1075,
+      "startsShare": 0.6818,
+      "capHit": 74909.0,
+      "capShare": 0.0497
+     }
+    },
+    {
+     "unrivaledSeason": 2026,
+     "team": "Rose",
+     "unrivaled": {
+      "games": 3,
+      "minutesPerGame": 14.0,
+      "pointsPerGame": 13.0,
+      "reboundsPerGame": 10.3,
+      "assistsPerGame": 2.0
+     },
+     "wnbaBefore": {
+      "season": 2025,
+      "games": 30,
+      "minutes": 947.0,
+      "gameScorePer40": 16.42,
+      "minutesShare": 0.1075,
+      "startsShare": 0.6818,
+      "capHit": 74909.0,
+      "capShare": 0.0497
+     },
+     "wnbaAfter": {
+      "season": 2026,
+      "games": 43,
+      "minutes": 1336.0,
+      "gameScorePer40": 18.33,
+      "minutesShare": 0.1512,
+      "startsShare": 0.9773,
+      "capHit": 350692.0,
+      "capShare": 0.0501
+     }
+    }
+   ]
+  },
+  {
+   "slug": "ariel-atkins",
+   "name": "Ariel Atkins",
+   "position": "Guard",
+   "seasons": [
+    {
+     "unrivaledSeason": 2025,
+     "team": "Laces",
+     "unrivaled": {
+      "games": 4,
+      "minutesPerGame": 7.5,
+      "pointsPerGame": 3.0,
+      "reboundsPerGame": 1.8,
+      "assistsPerGame": 1.5
+     },
+     "wnbaBefore": {
+      "season": 2024,
+      "games": 40,
+      "minutes": 1195.0,
+      "gameScorePer40": 13.58,
+      "minutesShare": 0.1485,
+      "startsShare": 1.0,
+      "capHit": 200000.0,
+      "capShare": 0.1367
+     },
+     "wnbaAfter": {
+      "season": 2025,
+      "games": 34,
+      "minutes": 972.0,
+      "gameScorePer40": 13.37,
+      "minutesShare": 0.1104,
+      "startsShare": 0.7727,
+      "capHit": 223000.0,
+      "capShare": 0.148
+     }
+    }
+   ]
+  },
+  {
+   "slug": "arike-ogunbowale",
+   "name": "Arike Ogunbowale",
+   "position": "Guard",
+   "seasons": [
+    {
+     "unrivaledSeason": 2025,
+     "team": "Vinyl",
+     "unrivaled": {
+      "games": 8,
+      "minutesPerGame": 14.4,
+      "pointsPerGame": 10.0,
+      "reboundsPerGame": 2.9,
+      "assistsPerGame": 3.4
+     },
+     "wnbaBefore": {
+      "season": 2024,
+      "games": 38,
+      "minutes": 1468.0,
+      "gameScorePer40": 15.89,
+      "minutesShare": 0.1817,
+      "startsShare": 0.95,
+      "capHit": 241984.0,
+      "capShare": 0.1654
+     },
+     "wnbaAfter": {
+      "season": 2025,
+      "games": 29,
+      "minutes": 967.0,
+      "gameScorePer40": 11.86,
+      "minutesShare": 0.1096,
+      "startsShare": 0.6591,
+      "capHit": 249032.0,
+      "capShare": 0.1652
+     }
+    },
+    {
+     "unrivaledSeason": 2026,
+     "team": "Mist",
+     "unrivaled": {
+      "games": 14,
+      "minutesPerGame": 13.1,
+      "pointsPerGame": 14.4,
+      "reboundsPerGame": 3.1,
+      "assistsPerGame": 2.4
+     },
+     "wnbaBefore": {
+      "season": 2025,
+      "games": 29,
+      "minutes": 967.0,
+      "gameScorePer40": 11.86,
+      "minutesShare": 0.1096,
+      "startsShare": 0.6591,
+      "capHit": 249032.0,
+      "capShare": 0.1652
+     },
+     "wnbaAfter": {
+      "season": 2026,
+      "games": 44,
+      "minutes": 1324.0,
+      "gameScorePer40": 14.09,
+      "minutesShare": 0.1496,
+      "startsShare": 1.0,
+      "capHit": 1190000.0,
+      "capShare": 0.17
+     }
+    }
+   ]
+  },
+  {
+   "slug": "aziaha-james",
+   "name": "Aziaha James",
+   "position": "Guard",
+   "seasons": [
+    {
+     "unrivaledSeason": 2026,
+     "team": "Phantom",
+     "unrivaled": {
+      "games": 3,
+      "minutesPerGame": 17.3,
+      "pointsPerGame": 18.0,
+      "reboundsPerGame": 4.3,
+      "assistsPerGame": 5.0
+     },
+     "wnbaBefore": {
+      "season": 2025,
+      "games": 38,
+      "minutes": 673.0,
+      "gameScorePer40": 10.97,
+      "minutesShare": 0.0763,
+      "startsShare": 0.1818,
+      "capHit": 72455.0,
+      "capShare": 0.0481
+     },
+     "wnbaAfter": {
+      "season": 2026,
+      "games": 39,
+      "minutes": 460.0,
+      "gameScorePer40": 14.73,
+      "minutesShare": 0.052,
+      "startsShare": 0.0455,
+      "capHit": 289133.0,
+      "capShare": 0.0413
+     }
+    }
+   ]
+  },
+  {
+   "slug": "azura-stevens",
+   "name": "Azurá Stevens",
+   "position": "Forward",
+   "seasons": [
+    {
+     "unrivaledSeason": 2025,
+     "team": "Rose",
+     "unrivaled": {
+      "games": 10,
+      "minutesPerGame": 10.9,
+      "pointsPerGame": 11.7,
+      "reboundsPerGame": 7.3,
+      "assistsPerGame": 1.1
+     },
+     "wnbaBefore": {
+      "season": 2024,
+      "games": 20,
+      "minutes": 495.0,
+      "gameScorePer40": 11.99,
+      "minutesShare": 0.0617,
+      "startsShare": 0.475,
+      "capHit": 215000.0,
+      "capShare": 0.1469
+     },
+     "wnbaAfter": {
+      "season": 2025,
+      "games": 44,
+      "minutes": 1250.0,
+      "gameScorePer40": 16.64,
+      "minutesShare": 0.1408,
+      "startsShare": 1.0,
+      "capHit": 195000.0,
+      "capShare": 0.1294
+     }
+    },
+    {
+     "unrivaledSeason": 2026,
+     "team": "Hive",
+     "unrivaled": {
+      "games": 10,
+      "minutesPerGame": 10.6,
+      "pointsPerGame": 10.8,
+      "reboundsPerGame": 6.5,
+      "assistsPerGame": 1.5
+     },
+     "wnbaBefore": {
+      "season": 2025,
+      "games": 44,
+      "minutes": 1250.0,
+      "gameScorePer40": 16.64,
+      "minutesShare": 0.1408,
+      "startsShare": 1.0,
+      "capHit": 195000.0,
+      "capShare": 0.1294
+     },
+     "wnbaAfter": {
+      "season": 2026,
+      "games": 32,
+      "minutes": 784.0,
+      "gameScorePer40": 12.83,
+      "minutesShare": 0.0885,
+      "startsShare": 0.7045,
+      "capHit": 1000000.0,
+      "capShare": 0.1429
+     }
+    }
+   ]
+  },
+  {
+   "slug": "betnijah-laneyhamilton",
+   "name": "Betnijah Laney-Hamilton",
+   "position": "Guard",
+   "seasons": [
+    {
+     "unrivaledSeason": 2025,
+     "team": "Laces",
+     "unrivaled": {
+      "games": 2,
+      "minutesPerGame": 16.5,
+      "pointsPerGame": 15.5,
+      "reboundsPerGame": 2.5,
+      "assistsPerGame": 1.5
+     },
+     "wnbaBefore": {
+      "season": 2024,
+      "games": 28,
+      "minutes": 849.0,
+      "gameScorePer40": 11.59,
+      "minutesShare": 0.106,
+      "startsShare": 0.625,
+      "capHit": 180000.0,
+      "capShare": 0.123
+     },
+     "wnbaAfter": null
+    }
+   ]
+  },
+  {
+   "slug": "breanna-stewart",
+   "name": "Breanna Stewart",
+   "position": "Forward",
+   "seasons": [
+    {
+     "unrivaledSeason": 2025,
+     "team": "Mist",
+     "unrivaled": {
+      "games": 14,
+      "minutesPerGame": 18.6,
+      "pointsPerGame": 19.1,
+      "reboundsPerGame": 11.1,
+      "assistsPerGame": 3.1
+     },
+     "wnbaBefore": {
+      "season": 2024,
+      "games": 38,
+      "minutes": 1240.0,
+      "gameScorePer40": 21.91,
+      "minutesShare": 0.1549,
+      "startsShare": 0.95,
+      "capHit": 205000.0,
+      "capShare": 0.1401
+     },
+     "wnbaAfter": {
+      "season": 2025,
+      "games": 31,
+      "minutes": 948.0,
+      "gameScorePer40": 20.22,
+      "minutesShare": 0.1077,
+      "startsShare": 0.7045,
+      "capHit": 222400.0,
+      "capShare": 0.1476
+     }
+    },
+    {
+     "unrivaledSeason": 2026,
+     "team": "Mist",
+     "unrivaled": {
+      "games": 14,
+      "minutesPerGame": 17.3,
+      "pointsPerGame": 21.4,
+      "reboundsPerGame": 9.1,
+      "assistsPerGame": 3.0
+     },
+     "wnbaBefore": {
+      "season": 2025,
+      "games": 31,
+      "minutes": 948.0,
+      "gameScorePer40": 20.22,
+      "minutesShare": 0.1077,
+      "startsShare": 0.7045,
+      "capHit": 222400.0,
+      "capShare": 0.1476
+     },
+     "wnbaAfter": {
+      "season": 2026,
+      "games": 42,
+      "minutes": 1385.0,
+      "gameScorePer40": 21.18,
+      "minutesShare": 0.1564,
+      "startsShare": 0.9545,
+      "capHit": 1190000.0,
+      "capShare": 0.17
+     }
+    }
+   ]
+  },
+  {
+   "slug": "brittney-griner",
+   "name": "Brittney Griner",
+   "position": "Center",
+   "seasons": [
+    {
+     "unrivaledSeason": 2025,
+     "team": "Phantom",
+     "unrivaled": {
+      "games": 14,
+      "minutesPerGame": 15.4,
+      "pointsPerGame": 16.7,
+      "reboundsPerGame": 5.8,
+      "assistsPerGame": 1.4
+     },
+     "wnbaBefore": {
+      "season": 2024,
+      "games": 30,
+      "minutes": 859.0,
+      "gameScorePer40": 20.88,
+      "minutesShare": 0.1066,
+      "startsShare": 0.75,
+      "capHit": 150000.0,
+      "capShare": 0.1025
+     },
+     "wnbaAfter": {
+      "season": 2025,
+      "games": 39,
+      "minutes": 808.0,
+      "gameScorePer40": 13.51,
+      "minutesShare": 0.0915,
+      "startsShare": 0.5682,
+      "capHit": 214466.0,
+      "capShare": 0.1423
+     }
+    },
+    {
+     "unrivaledSeason": 2026,
+     "team": "Vinyl",
+     "unrivaled": {
+      "games": 13,
+      "minutesPerGame": 8.1,
+      "pointsPerGame": 9.0,
+      "reboundsPerGame": 4.2,
+      "assistsPerGame": 0.2
+     },
+     "wnbaBefore": {
+      "season": 2025,
+      "games": 39,
+      "minutes": 808.0,
+      "gameScorePer40": 13.51,
+      "minutesShare": 0.0915,
+      "startsShare": 0.5682,
+      "capHit": 214466.0,
+      "capShare": 0.1423
+     },
+     "wnbaAfter": {
+      "season": 2026,
+      "games": 18,
+      "minutes": 455.0,
+      "gameScorePer40": 17.21,
+      "minutesShare": 0.0516,
+      "startsShare": 0.4091,
+      "capHit": 1190000.0,
+      "capShare": 0.17
+     }
+    }
+   ]
+  },
+  {
+   "slug": "brittney-sykes",
+   "name": "Brittney Sykes",
+   "position": "Guard",
+   "seasons": [
+    {
+     "unrivaledSeason": 2025,
+     "team": "Rose",
+     "unrivaled": {
+      "games": 12,
+      "minutesPerGame": 12.8,
+      "pointsPerGame": 11.6,
+      "reboundsPerGame": 3.8,
+      "assistsPerGame": 1.9
+     },
+     "wnbaBefore": {
+      "season": 2024,
+      "games": 18,
+      "minutes": 418.0,
+      "gameScorePer40": 13.6,
+      "minutesShare": 0.0519,
+      "startsShare": 0.45,
+      "capHit": 200000.0,
+      "capShare": 0.1367
+     },
+     "wnbaAfter": {
+      "season": 2025,
+      "games": 39,
+      "minutes": 1194.0,
+      "gameScorePer40": 11.86,
+      "minutesShare": 0.1382,
+      "startsShare": 0.8837,
+      "capHit": 195000.0,
+      "capShare": 0.1294
+     }
+    },
+    {
+     "unrivaledSeason": 2026,
+     "team": "Laces",
+     "unrivaled": {
+      "games": 14,
+      "minutesPerGame": 16.4,
+      "pointsPerGame": 20.3,
+      "reboundsPerGame": 4.7,
+      "assistsPerGame": 1.9
+     },
+     "wnbaBefore": {
+      "season": 2025,
+      "games": 39,
+      "minutes": 1194.0,
+      "gameScorePer40": 11.86,
+      "minutesShare": 0.1382,
+      "startsShare": 0.8837,
+      "capHit": 195000.0,
+      "capShare": 0.1294
+     },
+     "wnbaAfter": {
+      "season": 2026,
+      "games": 17,
+      "minutes": 500.0,
+      "gameScorePer40": 17.5,
+      "minutesShare": 0.0566,
+      "startsShare": 0.3864,
+      "capHit": 1190000.0,
+      "capShare": 0.17
+     }
+    }
+   ]
+  },
+  {
+   "slug": "cameron-brink",
+   "name": "Cameron Brink",
+   "position": "Forward",
+   "seasons": [
+    {
+     "unrivaledSeason": 2026,
+     "team": "Breeze",
+     "unrivaled": {
+      "games": 13,
+      "minutesPerGame": 11.8,
+      "pointsPerGame": 10.9,
+      "reboundsPerGame": 6.2,
+      "assistsPerGame": 0.9
+     },
+     "wnbaBefore": {
+      "season": 2025,
+      "games": 19,
+      "minutes": 245.0,
+      "gameScorePer40": 12.39,
+      "minutesShare": 0.0276,
+      "startsShare": 0.0,
+      "capHit": 78066.0,
+      "capShare": 0.0518
+     },
+     "wnbaAfter": {
+      "season": 2026,
+      "games": 31,
+      "minutes": 596.0,
+      "gameScorePer40": 14.16,
+      "minutesShare": 0.0675,
+      "startsShare": 0.0227,
+      "capHit": 493851.0,
+      "capShare": 0.0706
+     }
+    }
+   ]
+  },
+  {
+   "slug": "chelsea-gray",
+   "name": "Chelsea Gray",
+   "position": "Guard",
+   "seasons": [
+    {
+     "unrivaledSeason": 2025,
+     "team": "Rose",
+     "unrivaled": {
+      "games": 14,
+      "minutesPerGame": 19.9,
+      "pointsPerGame": 21.4,
+      "reboundsPerGame": 5.1,
+      "assistsPerGame": 5.5
+     },
+     "wnbaBefore": {
+      "season": 2024,
+      "games": 27,
+      "minutes": 702.0,
+      "gameScorePer40": 11.7,
+      "minutesShare": 0.0875,
+      "startsShare": 0.625,
+      "capHit": 196267.0,
+      "capShare": 0.1341
+     },
+     "wnbaAfter": {
+      "season": 2025,
+      "games": 44,
+      "minutes": 1372.0,
+      "gameScorePer40": 12.73,
+      "minutesShare": 0.1556,
+      "startsShare": 1.0,
+      "capHit": 196267.0,
+      "capShare": 0.1302
+     }
+    },
+    {
+     "unrivaledSeason": 2026,
+     "team": "Rose",
+     "unrivaled": {
+      "games": 14,
+      "minutesPerGame": 21.5,
+      "pointsPerGame": 24.2,
+      "reboundsPerGame": 5.6,
+      "assistsPerGame": 6.1
+     },
+     "wnbaBefore": {
+      "season": 2025,
+      "games": 44,
+      "minutes": 1372.0,
+      "gameScorePer40": 12.73,
+      "minutesShare": 0.1556,
+      "startsShare": 1.0,
+      "capHit": 196267.0,
+      "capShare": 0.1302
+     },
+     "wnbaAfter": {
+      "season": 2026,
+      "games": 43,
+      "minutes": 1405.0,
+      "gameScorePer40": 13.02,
+      "minutesShare": 0.1587,
+      "startsShare": 0.9773,
+      "capHit": 1000000.0,
+      "capShare": 0.1429
+     }
+    }
+   ]
+  },
+  {
+   "slug": "courtney-vandersloot",
+   "name": "Courtney Vandersloot",
+   "position": "Guard",
+   "seasons": [
+    {
+     "unrivaledSeason": 2025,
+     "team": "Mist",
+     "unrivaled": {
+      "games": 14,
+      "minutesPerGame": 12.1,
+      "pointsPerGame": 10.0,
+      "reboundsPerGame": 3.0,
+      "assistsPerGame": 3.1
+     },
+     "wnbaBefore": {
+      "season": 2024,
+      "games": 31,
+      "minutes": 692.0,
+      "gameScorePer40": 10.9,
+      "minutesShare": 0.0864,
+      "startsShare": 0.775,
+      "capHit": 194670.0,
+      "capShare": 0.133
+     },
+     "wnbaAfter": {
+      "season": 2025,
+      "games": 7,
+      "minutes": 192.0,
+      "gameScorePer40": 12.94,
+      "minutesShare": 0.0218,
+      "startsShare": 0.1591,
+      "capHit": 185000.0,
+      "capShare": 0.1228
+     }
+    }
+   ]
+  },
+  {
+   "slug": "courtney-williams",
+   "name": "Courtney Williams",
+   "position": "Guard",
+   "seasons": [
+    {
+     "unrivaledSeason": 2025,
+     "team": "Lunar Owls",
+     "unrivaled": {
+      "games": 14,
+      "minutesPerGame": 10.2,
+      "pointsPerGame": 9.4,
+      "reboundsPerGame": 4.1,
+      "assistsPerGame": 4.6
+     },
+     "wnbaBefore": {
+      "season": 2024,
+      "games": 40,
+      "minutes": 1059.0,
+      "gameScorePer40": 13.12,
+      "minutesShare": 0.1312,
+      "startsShare": 1.0,
+      "capHit": 175000.0,
+      "capShare": 0.1196
+     },
+     "wnbaAfter": {
+      "season": 2025,
+      "games": 44,
+      "minutes": 1262.0,
+      "gameScorePer40": 15.28,
+      "minutesShare": 0.143,
+      "startsShare": 1.0,
+      "capHit": 180000.0,
+      "capShare": 0.1194
+     }
+    },
+    {
+     "unrivaledSeason": 2026,
+     "team": "Breeze",
+     "unrivaled": {
+      "games": 14,
+      "minutesPerGame": 12.3,
+      "pointsPerGame": 7.9,
+      "reboundsPerGame": 4.9,
+      "assistsPerGame": 4.2
+     },
+     "wnbaBefore": {
+      "season": 2025,
+      "games": 44,
+      "minutes": 1262.0,
+      "gameScorePer40": 15.28,
+      "minutesShare": 0.143,
+      "startsShare": 1.0,
+      "capHit": 180000.0,
+      "capShare": 0.1194
+     },
+     "wnbaAfter": {
+      "season": 2026,
+      "games": 43,
+      "minutes": 1285.0,
+      "gameScorePer40": 14.01,
+      "minutesShare": 0.1459,
+      "startsShare": 0.9773,
+      "capHit": 1190000.0,
+      "capShare": 0.17
+     }
+    }
+   ]
+  },
+  {
+   "slug": "dana-evans",
+   "name": "Dana Evans",
+   "position": "Guard",
+   "seasons": [
+    {
+     "unrivaledSeason": 2026,
+     "team": "Phantom",
+     "unrivaled": {
+      "games": 1,
+      "minutesPerGame": 7.0,
+      "pointsPerGame": 5.0,
+      "reboundsPerGame": 2.0,
+      "assistsPerGame": 0.0
+     },
+     "wnbaBefore": {
+      "season": 2025,
+      "games": 44,
+      "minutes": 780.0,
+      "gameScorePer40": 9.3,
+      "minutesShare": 0.0885,
+      "startsShare": 0.0227,
+      "capHit": 89000.0,
+      "capShare": 0.0591
+     },
+     "wnbaAfter": {
+      "season": 2026,
+      "games": 14,
+      "minutes": 214.0,
+      "gameScorePer40": 4.32,
+      "minutesShare": 0.0242,
+      "startsShare": 0.0227,
+      "capHit": 380000.0,
+      "capShare": 0.0543
+     }
+    }
+   ]
+  },
+  {
+   "slug": "dearica-hamby",
+   "name": "Dearica Hamby",
+   "position": "Forward",
+   "seasons": [
+    {
+     "unrivaledSeason": 2025,
+     "team": "Vinyl",
+     "unrivaled": {
+      "games": 12,
+      "minutesPerGame": 17.1,
+      "pointsPerGame": 19.9,
+      "reboundsPerGame": 9.9,
+      "assistsPerGame": 2.3
+     },
+     "wnbaBefore": {
+      "season": 2024,
+      "games": 40,
+      "minutes": 1348.0,
+      "gameScorePer40": 16.22,
+      "minutesShare": 0.168,
+      "startsShare": 1.0,
+      "capHit": 189000.0,
+      "capShare": 0.1292
+     },
+     "wnbaAfter": {
+      "season": 2025,
+      "games": 44,
+      "minutes": 1372.0,
+      "gameScorePer40": 19.8,
+      "minutesShare": 0.1546,
+      "startsShare": 1.0,
+      "capHit": 202000.0,
+      "capShare": 0.134
+     }
+    },
+    {
+     "unrivaledSeason": 2026,
+     "team": "Vinyl",
+     "unrivaled": {
+      "games": 14,
+      "minutesPerGame": 15.1,
+      "pointsPerGame": 17.1,
+      "reboundsPerGame": 8.1,
+      "assistsPerGame": 1.1
+     },
+     "wnbaBefore": {
+      "season": 2025,
+      "games": 44,
+      "minutes": 1372.0,
+      "gameScorePer40": 19.8,
+      "minutesShare": 0.1546,
+      "startsShare": 1.0,
+      "capHit": 202000.0,
+      "capShare": 0.134
+     },
+     "wnbaAfter": {
+      "season": 2026,
+      "games": 42,
+      "minutes": 1206.0,
+      "gameScorePer40": 17.18,
+      "minutesShare": 0.1366,
+      "startsShare": 0.9545,
+      "capHit": 1100000.0,
+      "capShare": 0.1571
+     }
+    }
+   ]
+  },
+  {
+   "slug": "dijonai-carrington",
+   "name": "DiJonai Carrington",
+   "position": "Guard",
+   "seasons": [
+    {
+     "unrivaledSeason": 2025,
+     "team": "Mist",
+     "unrivaled": {
+      "games": 11,
+      "minutesPerGame": 9.3,
+      "pointsPerGame": 9.5,
+      "reboundsPerGame": 4.4,
+      "assistsPerGame": 1.8
+     },
+     "wnbaBefore": {
+      "season": 2024,
+      "games": 39,
+      "minutes": 1152.0,
+      "gameScorePer40": 11.57,
+      "minutesShare": 0.1431,
+      "startsShare": 0.975,
+      "capHit": 78469.0,
+      "capShare": 0.0536
+     },
+     "wnbaAfter": {
+      "season": 2025,
+      "games": 31,
+      "minutes": 679.0,
+      "gameScorePer40": 11.1,
+      "minutesShare": 0.077,
+      "startsShare": 0.3182,
+      "capHit": 200000.0,
+      "capShare": 0.1327
+     }
+    }
+   ]
+  },
+  {
+   "slug": "dominique-malonga",
+   "name": "Dominique Malonga",
+   "position": "Center",
+   "seasons": [
+    {
+     "unrivaledSeason": 2026,
+     "team": "Breeze",
+     "unrivaled": {
+      "games": 14,
+      "minutesPerGame": 14.1,
+      "pointsPerGame": 16.4,
+      "reboundsPerGame": 9.4,
+      "assistsPerGame": 1.0
+     },
+     "wnbaBefore": {
+      "season": 2025,
+      "games": 42,
+      "minutes": 601.0,
+      "gameScorePer40": 16.45,
+      "minutesShare": 0.0678,
+      "startsShare": 0.0,
+      "capHit": 78831.0,
+      "capShare": 0.0523
+     },
+     "wnbaAfter": {
+      "season": 2026,
+      "games": 35,
+      "minutes": 926.0,
+      "gameScorePer40": 19.13,
+      "minutesShare": 0.1049,
+      "startsShare": 0.7727,
+      "capHit": 466913.0,
+      "capShare": 0.0667
+     }
+    }
+   ]
+  },
+  {
+   "slug": "erica-wheeler",
+   "name": "Erica Wheeler",
+   "position": "Guard",
+   "seasons": [
+    {
+     "unrivaledSeason": 2026,
+     "team": "Vinyl",
+     "unrivaled": {
+      "games": 14,
+      "minutesPerGame": 11.3,
+      "pointsPerGame": 9.1,
+      "reboundsPerGame": 3.0,
+      "assistsPerGame": 2.6
+     },
+     "wnbaBefore": {
+      "season": 2025,
+      "games": 44,
+      "minutes": 1128.0,
+      "gameScorePer40": 11.28,
+      "minutesShare": 0.1273,
+      "startsShare": 0.5455,
+      "capHit": 78831.0,
+      "capShare": 0.0523
+     },
+     "wnbaAfter": {
+      "season": 2026,
+      "games": 43,
+      "minutes": 1123.0,
+      "gameScorePer40": 10.3,
+      "minutesShare": 0.1272,
+      "startsShare": 0.9318,
+      "capHit": 625000.0,
+      "capShare": 0.0893
+     }
+    }
+   ]
+  },
+  {
+   "slug": "ezi-magbegor",
+   "name": "Ezi Magbegor",
+   "position": "Forward",
+   "seasons": [
+    {
+     "unrivaledSeason": 2026,
+     "team": "Hive",
+     "unrivaled": {
+      "games": 11,
+      "minutesPerGame": 10.1,
+      "pointsPerGame": 7.5,
+      "reboundsPerGame": 5.5,
+      "assistsPerGame": 1.3
+     },
+     "wnbaBefore": {
+      "season": 2025,
+      "games": 44,
+      "minutes": 1201.0,
+      "gameScorePer40": 12.74,
+      "minutesShare": 0.1356,
+      "startsShare": 1.0,
+      "capHit": 186000.0,
+      "capShare": 0.1234
+     },
+     "wnbaAfter": {
+      "season": 2026,
+      "games": 14,
+      "minutes": 285.0,
+      "gameScorePer40": 10.65,
+      "minutesShare": 0.0323,
+      "startsShare": 0.2045,
+      "capHit": 1250000.0,
+      "capShare": 0.1786
+     }
+    }
+   ]
+  },
+  {
+   "slug": "haley-jones",
+   "name": "Haley Jones",
+   "position": "Guard",
+   "seasons": [
+    {
+     "unrivaledSeason": 2026,
+     "team": "Hive",
+     "unrivaled": {
+      "games": 4,
+      "minutesPerGame": 8.0,
+      "pointsPerGame": 5.8,
+      "reboundsPerGame": 2.8,
+      "assistsPerGame": 1.5
+     },
+     "wnbaBefore": {
+      "season": 2025,
+      "games": 28,
+      "minutes": 593.0,
+      "gameScorePer40": 9.81,
+      "minutesShare": 0.0821,
+      "startsShare": 0.4444,
+      "capHit": 46645.0,
+      "capShare": 0.031
+     },
+     "wnbaAfter": {
+      "season": 2026,
+      "games": 10,
+      "minutes": 80.0,
+      "gameScorePer40": 12.85,
+      "minutesShare": 0.0128,
+      "startsShare": 0.0,
+      "capHit": 318049.0,
+      "capShare": 0.0454
+     }
+    }
+   ]
+  },
+  {
+   "slug": "jackie-young",
+   "name": "Jackie Young",
+   "position": "Guard",
+   "seasons": [
+    {
+     "unrivaledSeason": 2025,
+     "team": "Laces",
+     "unrivaled": {
+      "games": 6,
+      "minutesPerGame": 13.2,
+      "pointsPerGame": 15.5,
+      "reboundsPerGame": 3.0,
+      "assistsPerGame": 3.0
+     },
+     "wnbaBefore": {
+      "season": 2024,
+      "games": 37,
+      "minutes": 1204.0,
+      "gameScorePer40": 15.09,
+      "minutesShare": 0.15,
+      "startsShare": 0.925,
+      "capHit": 169950.0,
+      "capShare": 0.1161
+     },
+     "wnbaAfter": {
+      "season": 2025,
+      "games": 44,
+      "minutes": 1337.0,
+      "gameScorePer40": 18.22,
+      "minutesShare": 0.1516,
+      "startsShare": 1.0,
+      "capHit": 169950.0,
+      "capShare": 0.1128
+     }
+    },
+    {
+     "unrivaledSeason": 2026,
+     "team": "Laces",
+     "unrivaled": {
+      "games": 14,
+      "minutesPerGame": 15.6,
+      "pointsPerGame": 16.6,
+      "reboundsPerGame": 3.8,
+      "assistsPerGame": 3.4
+     },
+     "wnbaBefore": {
+      "season": 2025,
+      "games": 44,
+      "minutes": 1337.0,
+      "gameScorePer40": 18.22,
+      "minutesShare": 0.1516,
+      "startsShare": 1.0,
+      "capHit": 169950.0,
+      "capShare": 0.1128
+     },
+     "wnbaAfter": {
+      "season": 2026,
+      "games": 43,
+      "minutes": 1388.0,
+      "gameScorePer40": 19.78,
+      "minutesShare": 0.1567,
+      "startsShare": 0.9773,
+      "capHit": 1190000.0,
+      "capShare": 0.17
+     }
+    }
+   ]
+  },
+  {
+   "slug": "jewell-loyd",
+   "name": "Jewell Loyd",
+   "position": "Guard",
+   "seasons": [
+    {
+     "unrivaledSeason": 2025,
+     "team": "Mist",
+     "unrivaled": {
+      "games": 12,
+      "minutesPerGame": 13.6,
+      "pointsPerGame": 12.2,
+      "reboundsPerGame": 2.7,
+      "assistsPerGame": 2.3
+     },
+     "wnbaBefore": {
+      "season": 2024,
+      "games": 37,
+      "minutes": 1246.0,
+      "gameScorePer40": 15.14,
+      "minutesShare": 0.1545,
+      "startsShare": 0.925,
+      "capHit": 241984.0,
+      "capShare": 0.1654
+     },
+     "wnbaAfter": {
+      "season": 2025,
+      "games": 44,
+      "minutes": 1244.0,
+      "gameScorePer40": 11.1,
+      "minutesShare": 0.1411,
+      "startsShare": 0.5682,
+      "capHit": 249032.0,
+      "capShare": 0.1652
+     }
+    }
+   ]
+  },
+  {
+   "slug": "jordin-canada",
+   "name": "Jordin Canada",
+   "position": "Guard",
+   "seasons": [
+    {
+     "unrivaledSeason": 2025,
+     "team": "Vinyl",
+     "unrivaled": {
+      "games": 12,
+      "minutesPerGame": 12.5,
+      "pointsPerGame": 9.6,
+      "reboundsPerGame": 3.5,
+      "assistsPerGame": 3.5
+     },
+     "wnbaBefore": {
+      "season": 2024,
+      "games": 20,
+      "minutes": 625.0,
+      "gameScorePer40": 12.01,
+      "minutesShare": 0.0773,
+      "startsShare": 0.45,
+      "capHit": 185000.0,
+      "capShare": 0.1264
+     },
+     "wnbaAfter": {
+      "season": 2025,
+      "games": 28,
+      "minutes": 784.0,
+      "gameScorePer40": 13.91,
+      "minutesShare": 0.0888,
+      "startsShare": 0.5909,
+      "capHit": 190000.0,
+      "capShare": 0.1261
+     }
+    },
+    {
+     "unrivaledSeason": 2026,
+     "team": "Laces",
+     "unrivaled": {
+      "games": 12,
+      "minutesPerGame": 9.4,
+      "pointsPerGame": 7.8,
+      "reboundsPerGame": 3.9,
+      "assistsPerGame": 2.9
+     },
+     "wnbaBefore": {
+      "season": 2025,
+      "games": 28,
+      "minutes": 784.0,
+      "gameScorePer40": 13.91,
+      "minutesShare": 0.0888,
+      "startsShare": 0.5909,
+      "capHit": 190000.0,
+      "capShare": 0.1261
+     },
+     "wnbaAfter": {
+      "season": 2026,
+      "games": 43,
+      "minutes": 1339.0,
+      "gameScorePer40": 14.96,
+      "minutesShare": 0.1516,
+      "startsShare": 0.9773,
+      "capHit": 650000.0,
+      "capShare": 0.0929
+     }
+    }
+   ]
+  },
+  {
+   "slug": "kahleah-copper",
+   "name": "Kahleah Copper",
+   "position": "Guard",
+   "seasons": [
+    {
+     "unrivaledSeason": 2025,
+     "team": "Rose",
+     "unrivaled": {
+      "games": 7,
+      "minutesPerGame": 15.9,
+      "pointsPerGame": 16.6,
+      "reboundsPerGame": 6.7,
+      "assistsPerGame": 0.7
+     },
+     "wnbaBefore": {
+      "season": 2024,
+      "games": 37,
+      "minutes": 1200.0,
+      "gameScorePer40": 14.24,
+      "minutesShare": 0.149,
+      "startsShare": 0.925,
+      "capHit": 241984.0,
+      "capShare": 0.1654
+     },
+     "wnbaAfter": {
+      "season": 2025,
+      "games": 28,
+      "minutes": 752.0,
+      "gameScorePer40": 12.89,
+      "minutesShare": 0.0855,
+      "startsShare": 0.6364,
+      "capHit": 248134.0,
+      "capShare": 0.1646
+     }
+    },
+    {
+     "unrivaledSeason": 2026,
+     "team": "Rose",
+     "unrivaled": {
+      "games": 11,
+      "minutesPerGame": 17.0,
+      "pointsPerGame": 19.0,
+      "reboundsPerGame": 4.4,
+      "assistsPerGame": 0.8
+     },
+     "wnbaBefore": {
+      "season": 2025,
+      "games": 28,
+      "minutes": 752.0,
+      "gameScorePer40": 12.89,
+      "minutesShare": 0.0855,
+      "startsShare": 0.6364,
+      "capHit": 248134.0,
+      "capShare": 0.1646
+     },
+     "wnbaAfter": {
+      "season": 2026,
+      "games": 40,
+      "minutes": 1319.0,
+      "gameScorePer40": 15.31,
+      "minutesShare": 0.1493,
+      "startsShare": 0.9091,
+      "capHit": 1200000.0,
+      "capShare": 0.1714
+     }
+    }
+   ]
+  },
+  {
+   "slug": "kate-martin",
+   "name": "Kate Martin",
+   "position": "Guard",
+   "seasons": [
+    {
+     "unrivaledSeason": 2025,
+     "team": "Laces",
+     "unrivaled": {
+      "games": 6,
+      "minutesPerGame": 13.0,
+      "pointsPerGame": 8.7,
+      "reboundsPerGame": 5.2,
+      "assistsPerGame": 0.8
+     },
+     "wnbaBefore": {
+      "season": 2024,
+      "games": 34,
+      "minutes": 391.0,
+      "gameScorePer40": 5.67,
+      "minutesShare": 0.0487,
+      "startsShare": 0.05,
+      "capHit": 67249.0,
+      "capShare": 0.046
+     },
+     "wnbaAfter": {
+      "season": 2025,
+      "games": 42,
+      "minutes": 686.0,
+      "gameScorePer40": 8.27,
+      "minutesShare": 0.0778,
+      "startsShare": 0.0909,
+      "capHit": 68595.0,
+      "capShare": 0.0455
+     }
+    },
+    {
+     "unrivaledSeason": 2026,
+     "team": "Breeze",
+     "unrivaled": {
+      "games": 13,
+      "minutesPerGame": 10.4,
+      "pointsPerGame": 6.0,
+      "reboundsPerGame": 3.2,
+      "assistsPerGame": 1.2
+     },
+     "wnbaBefore": {
+      "season": 2025,
+      "games": 42,
+      "minutes": 686.0,
+      "gameScorePer40": 8.27,
+      "minutesShare": 0.0778,
+      "startsShare": 0.0909,
+      "capHit": 68595.0,
+      "capShare": 0.0455
+     },
+     "wnbaAfter": {
+      "season": 2026,
+      "games": 19,
+      "minutes": 145.0,
+      "gameScorePer40": 9.24,
+      "minutesShare": 0.0185,
+      "startsShare": 0.0,
+      "capHit": 144390.0,
+      "capShare": 0.0206
+     }
+    }
+   ]
+  },
+  {
+   "slug": "katie-lou-samuelson",
+   "name": "Katie Lou Samuelson",
+   "position": "Forward",
+   "seasons": [
+    {
+     "unrivaledSeason": 2025,
+     "team": "Phantom",
+     "unrivaled": {
+      "games": 14,
+      "minutesPerGame": 11.5,
+      "pointsPerGame": 7.1,
+      "reboundsPerGame": 2.9,
+      "assistsPerGame": 1.7
+     },
+     "wnbaBefore": {
+      "season": 2024,
+      "games": 37,
+      "minutes": 671.0,
+      "gameScorePer40": 7.39,
+      "minutesShare": 0.0836,
+      "startsShare": 0.375,
+      "capHit": 175000.0,
+      "capShare": 0.1196
+     },
+     "wnbaAfter": null
+    }
+   ]
+  },
+  {
+   "slug": "kayla-mcbride",
+   "name": "Kayla McBride",
+   "position": "Guard",
+   "seasons": [
+    {
+     "unrivaledSeason": 2025,
+     "team": "Laces",
+     "unrivaled": {
+      "games": 13,
+      "minutesPerGame": 19.2,
+      "pointsPerGame": 22.4,
+      "reboundsPerGame": 5.8,
+      "assistsPerGame": 2.9
+     },
+     "wnbaBefore": {
+      "season": 2024,
+      "games": 39,
+      "minutes": 1237.0,
+      "gameScorePer40": 14.08,
+      "minutesShare": 0.1532,
+      "startsShare": 0.975,
+      "capHit": 208000.0,
+      "capShare": 0.1422
+     },
+     "wnbaAfter": {
+      "season": 2025,
+      "games": 39,
+      "minutes": 1221.0,
+      "gameScorePer40": 13.48,
+      "minutesShare": 0.1384,
+      "startsShare": 0.8864,
+      "capHit": 205000.0,
+      "capShare": 0.136
+     }
+    }
+   ]
+  },
+  {
+   "slug": "kelsey-mitchell",
+   "name": "Kelsey Mitchell",
+   "position": "Guard",
+   "seasons": [
+    {
+     "unrivaledSeason": 2026,
+     "team": "Hive",
+     "unrivaled": {
+      "games": 14,
+      "minutesPerGame": 18.1,
+      "pointsPerGame": 17.8,
+      "reboundsPerGame": 2.9,
+      "assistsPerGame": 2.3
+     },
+     "wnbaBefore": {
+      "season": 2025,
+      "games": 44,
+      "minutes": 1385.0,
+      "gameScorePer40": 16.81,
+      "minutesShare": 0.1568,
+      "startsShare": 1.0,
+      "capHit": 269244.0,
+      "capShare": 0.1787
+     },
+     "wnbaAfter": {
+      "season": 2026,
+      "games": 44,
+      "minutes": 1430.0,
+      "gameScorePer40": 21.08,
+      "minutesShare": 0.1605,
+      "startsShare": 1.0,
+      "capHit": 1400000.0,
+      "capShare": 0.2
+     }
+    }
+   ]
+  },
+  {
+   "slug": "kelsey-plum",
+   "name": "Kelsey Plum",
+   "position": "Guard",
+   "seasons": [
+    {
+     "unrivaledSeason": 2026,
+     "team": "Phantom",
+     "unrivaled": {
+      "games": 14,
+      "minutesPerGame": 18.6,
+      "pointsPerGame": 22.6,
+      "reboundsPerGame": 4.9,
+      "assistsPerGame": 5.0
+     },
+     "wnbaBefore": {
+      "season": 2025,
+      "games": 43,
+      "minutes": 1508.0,
+      "gameScorePer40": 15.78,
+      "minutesShare": 0.1699,
+      "startsShare": 0.9773,
+      "capHit": 202000.0,
+      "capShare": 0.134
+     },
+     "wnbaAfter": {
+      "season": 2026,
+      "games": 17,
+      "minutes": 521.0,
+      "gameScorePer40": 20.08,
+      "minutesShare": 0.0682,
+      "startsShare": 0.3947,
+      "capHit": 999999.0,
+      "capShare": 0.1429
+     }
+    }
+   ]
+  },
+  {
+   "slug": "kiana-williams",
+   "name": "Kiana Williams",
+   "position": "Guard",
+   "seasons": [
+    {
+     "unrivaledSeason": 2026,
+     "team": "Breeze",
+     "unrivaled": {
+      "games": 1,
+      "minutesPerGame": 8.0,
+      "pointsPerGame": 6.0,
+      "reboundsPerGame": 4.0,
+      "assistsPerGame": 0.0
+     },
+     "wnbaBefore": {
+      "season": 2025,
+      "games": 11,
+      "minutes": 107.0,
+      "gameScorePer40": 10.43,
+      "minutesShare": 0.0122,
+      "startsShare": 0.0,
+      "capHit": 33873.0,
+      "capShare": 0.0225
+     },
+     "wnbaAfter": {
+      "season": 2026,
+      "games": 24,
+      "minutes": 311.0,
+      "gameScorePer40": 5.63,
+      "minutesShare": 0.0518,
+      "startsShare": 0.0,
+      "capHit": 257196.0,
+      "capShare": 0.0367
+     }
+    }
+   ]
+  },
+  {
+   "slug": "kiki-iriafen",
+   "name": "Kiki Iriafen",
+   "position": "Forward",
+   "seasons": [
+    {
+     "unrivaledSeason": 2026,
+     "team": "Phantom",
+     "unrivaled": {
+      "games": 14,
+      "minutesPerGame": 10.5,
+      "pointsPerGame": 11.9,
+      "reboundsPerGame": 5.4,
+      "assistsPerGame": 0.8
+     },
+     "wnbaBefore": {
+      "season": 2025,
+      "games": 44,
+      "minutes": 1187.0,
+      "gameScorePer40": 14.5,
+      "minutesShare": 0.1344,
+      "startsShare": 1.0,
+      "capHit": 78831.0,
+      "capShare": 0.0523
+     },
+     "wnbaAfter": {
+      "season": 2026,
+      "games": 41,
+      "minutes": 1153.0,
+      "gameScorePer40": 17.03,
+      "minutesShare": 0.1288,
+      "startsShare": 0.9318,
+      "capHit": 407163.0,
+      "capShare": 0.0582
+     }
+    }
+   ]
+  },
+  {
+   "slug": "kiki-jefferson",
+   "name": "Kiki Jefferson",
+   "position": null,
+   "seasons": [
+    {
+     "unrivaledSeason": 2025,
+     "team": "Lunar Owls",
+     "unrivaled": {
+      "games": 2,
+      "minutesPerGame": 8.5,
+      "pointsPerGame": 10.0,
+      "reboundsPerGame": 3.5,
+      "assistsPerGame": 0.5
+     },
+     "wnbaBefore": null,
+     "wnbaAfter": null
+    }
+   ]
+  },
+  {
+   "slug": "lexie-hull",
+   "name": "Lexie Hull",
+   "position": "Guard",
+   "seasons": [
+    {
+     "unrivaledSeason": 2025,
+     "team": "Rose",
+     "unrivaled": {
+      "games": 14,
+      "minutesPerGame": 11.5,
+      "pointsPerGame": 6.4,
+      "reboundsPerGame": 3.1,
+      "assistsPerGame": 1.6
+     },
+     "wnbaBefore": {
+      "season": 2024,
+      "games": 34,
+      "minutes": 670.0,
+      "gameScorePer40": 8.47,
+      "minutesShare": 0.0835,
+      "startsShare": 0.275,
+      "capHit": 77669.0,
+      "capShare": 0.0531
+     },
+     "wnbaAfter": {
+      "season": 2025,
+      "games": 44,
+      "minutes": 1187.0,
+      "gameScorePer40": 8.58,
+      "minutesShare": 0.1344,
+      "startsShare": 0.6818,
+      "capHit": 88261.0,
+      "capShare": 0.0586
+     }
+    },
+    {
+     "unrivaledSeason": 2026,
+     "team": "Rose",
+     "unrivaled": {
+      "games": 13,
+      "minutesPerGame": 10.0,
+      "pointsPerGame": 4.5,
+      "reboundsPerGame": 3.1,
+      "assistsPerGame": 0.5
+     },
+     "wnbaBefore": {
+      "season": 2025,
+      "games": 44,
+      "minutes": 1187.0,
+      "gameScorePer40": 8.58,
+      "minutesShare": 0.1344,
+      "startsShare": 0.6818,
+      "capHit": 88261.0,
+      "capShare": 0.0586
+     },
+     "wnbaAfter": {
+      "season": 2026,
+      "games": 44,
+      "minutes": 819.0,
+      "gameScorePer40": 7.48,
+      "minutesShare": 0.0919,
+      "startsShare": 0.9318,
+      "capHit": 765000.0,
+      "capShare": 0.1093
+     }
+    }
+   ]
+  },
+  {
+   "slug": "li-yueru",
+   "name": "Li Yueru",
+   "position": "Center",
+   "seasons": [
+    {
+     "unrivaledSeason": 2026,
+     "team": "Mist",
+     "unrivaled": {
+      "games": 13,
+      "minutesPerGame": 5.2,
+      "pointsPerGame": 4.3,
+      "reboundsPerGame": 2.6,
+      "assistsPerGame": 0.2
+     },
+     "wnbaBefore": {
+      "season": 2025,
+      "games": 31,
+      "minutes": 518.0,
+      "gameScorePer40": 11.41,
+      "minutesShare": 0.063,
+      "startsShare": 0.2927,
+      "capHit": 66079.0,
+      "capShare": 0.0438
+     },
+     "wnbaAfter": {
+      "season": 2026,
+      "games": 33,
+      "minutes": 337.0,
+      "gameScorePer40": 9.83,
+      "minutesShare": 0.0381,
+      "startsShare": 0.0,
+      "capHit": 277500.0,
+      "capShare": 0.0396
+     }
+    }
+   ]
+  },
+  {
+   "slug": "maddy-siegrist",
+   "name": "Maddy Siegrist",
+   "position": "Forward",
+   "seasons": [
+    {
+     "unrivaledSeason": 2026,
+     "team": "Laces",
+     "unrivaled": {
+      "games": 13,
+      "minutesPerGame": 8.8,
+      "pointsPerGame": 8.1,
+      "reboundsPerGame": 3.2,
+      "assistsPerGame": 0.2
+     },
+     "wnbaBefore": {
+      "season": 2025,
+      "games": 26,
+      "minutes": 704.0,
+      "gameScorePer40": 14.3,
+      "minutesShare": 0.0798,
+      "startsShare": 0.3409,
+      "capHit": 83371.0,
+      "capShare": 0.0553
+     },
+     "wnbaAfter": {
+      "season": 2026,
+      "games": 41,
+      "minutes": 607.0,
+      "gameScorePer40": 14.04,
+      "minutesShare": 0.0686,
+      "startsShare": 0.2273,
+      "capHit": 501080.0,
+      "capShare": 0.0716
+     }
+    }
+   ]
+  },
+  {
+   "slug": "marina-mabrey",
+   "name": "Marina Mabrey",
+   "position": "Guard",
+   "seasons": [
+    {
+     "unrivaledSeason": 2025,
+     "team": "Phantom",
+     "unrivaled": {
+      "games": 3,
+      "minutesPerGame": 12.3,
+      "pointsPerGame": 14.7,
+      "reboundsPerGame": 4.3,
+      "assistsPerGame": 3.0
+     },
+     "wnbaBefore": {
+      "season": 2024,
+      "games": 40,
+      "minutes": 1236.0,
+      "gameScorePer40": 12.5,
+      "minutesShare": 0.1545,
+      "startsShare": 0.675,
+      "capHit": 217592.0,
+      "capShare": 0.1487
+     },
+     "wnbaAfter": {
+      "season": 2025,
+      "games": 35,
+      "minutes": 1103.0,
+      "gameScorePer40": 9.85,
+      "minutesShare": 0.1248,
+      "startsShare": 0.7727,
+      "capHit": 210000.0,
+      "capShare": 0.1393
+     }
+    },
+    {
+     "unrivaledSeason": 2026,
+     "team": "Lunar Owls",
+     "unrivaled": {
+      "games": 13,
+      "minutesPerGame": 19.7,
+      "pointsPerGame": 25.3,
+      "reboundsPerGame": 6.8,
+      "assistsPerGame": 4.8
+     },
+     "wnbaBefore": {
+      "season": 2025,
+      "games": 35,
+      "minutes": 1103.0,
+      "gameScorePer40": 9.85,
+      "minutesShare": 0.1248,
+      "startsShare": 0.7727,
+      "capHit": 210000.0,
+      "capShare": 0.1393
+     },
+     "wnbaAfter": {
+      "season": 2026,
+      "games": 32,
+      "minutes": 943.0,
+      "gameScorePer40": 18.13,
+      "minutesShare": 0.1067,
+      "startsShare": 0.7273,
+      "capHit": 1200000.0,
+      "capShare": 0.1714
+     }
+    }
+   ]
+  },
+  {
+   "slug": "monique-billings",
+   "name": "Monique Billings",
+   "position": "Forward",
+   "seasons": [
+    {
+     "unrivaledSeason": 2026,
+     "team": "Hive",
+     "unrivaled": {
+      "games": 14,
+      "minutesPerGame": 13.6,
+      "pointsPerGame": 14.2,
+      "reboundsPerGame": 10.9,
+      "assistsPerGame": 1.4
+     },
+     "wnbaBefore": {
+      "season": 2025,
+      "games": 26,
+      "minutes": 474.0,
+      "gameScorePer40": 13.32,
+      "minutesShare": 0.0537,
+      "startsShare": 0.1818,
+      "capHit": 110000.0,
+      "capShare": 0.073
+     },
+     "wnbaAfter": {
+      "season": 2026,
+      "games": 43,
+      "minutes": 806.0,
+      "gameScorePer40": 13.63,
+      "minutesShare": 0.0905,
+      "startsShare": 0.7045,
+      "capHit": 800000.0,
+      "capShare": 0.1143
+     }
+    }
+   ]
+  },
+  {
+   "slug": "nalyssa-smith",
+   "name": "NaLyssa Smith",
+   "position": "Forward",
+   "seasons": [
+    {
+     "unrivaledSeason": 2025,
+     "team": "Mist",
+     "unrivaled": {
+      "games": 1,
+      "minutesPerGame": 5.0,
+      "pointsPerGame": 2.0,
+      "reboundsPerGame": 0.0,
+      "assistsPerGame": 1.0
+     },
+     "wnbaBefore": {
+      "season": 2024,
+      "games": 40,
+      "minutes": 989.0,
+      "gameScorePer40": 13.25,
+      "minutesShare": 0.1233,
+      "startsShare": 0.925,
+      "capHit": 80943.0,
+      "capShare": 0.0553
+     },
+     "wnbaAfter": {
+      "season": 2025,
+      "games": 45,
+      "minutes": 959.0,
+      "gameScorePer40": 10.67,
+      "minutesShare": 0.1038,
+      "startsShare": 0.8913,
+      "capHit": 91981.0,
+      "capShare": 0.061
+     }
+    }
+   ]
+  },
+  {
+   "slug": "napheesa-collier",
+   "name": "Napheesa Collier",
+   "position": "Forward",
+   "seasons": [
+    {
+     "unrivaledSeason": 2025,
+     "team": "Lunar Owls",
+     "unrivaled": {
+      "games": 14,
+      "minutesPerGame": 21.1,
+      "pointsPerGame": 25.7,
+      "reboundsPerGame": 10.7,
+      "assistsPerGame": 2.8
+     },
+     "wnbaBefore": {
+      "season": 2024,
+      "games": 34,
+      "minutes": 1181.0,
+      "gameScorePer40": 20.69,
+      "minutesShare": 0.1463,
+      "startsShare": 0.85,
+      "capHit": 215469.0,
+      "capShare": 0.1473
+     },
+     "wnbaAfter": {
+      "season": 2025,
+      "games": 33,
+      "minutes": 1065.0,
+      "gameScorePer40": 24.58,
+      "minutesShare": 0.1207,
+      "startsShare": 0.75,
+      "capHit": 214284.0,
+      "capShare": 0.1422
+     }
+    }
+   ]
+  },
+  {
+   "slug": "natasha-cloud",
+   "name": "Natasha Cloud",
+   "position": "Guard",
+   "seasons": [
+    {
+     "unrivaledSeason": 2025,
+     "team": "Phantom",
+     "unrivaled": {
+      "games": 14,
+      "minutesPerGame": 14.4,
+      "pointsPerGame": 9.7,
+      "reboundsPerGame": 4.9,
+      "assistsPerGame": 4.7
+     },
+     "wnbaBefore": {
+      "season": 2024,
+      "games": 38,
+      "minutes": 1271.0,
+      "gameScorePer40": 11.8,
+      "minutesShare": 0.1578,
+      "startsShare": 0.95,
+      "capHit": 200000.0,
+      "capShare": 0.1367
+     },
+     "wnbaAfter": {
+      "season": 2025,
+      "games": 41,
+      "minutes": 1192.0,
+      "gameScorePer40": 12.06,
+      "minutesShare": 0.1354,
+      "startsShare": 0.9318,
+      "capHit": 200000.0,
+      "capShare": 0.1327
+     }
+    },
+    {
+     "unrivaledSeason": 2026,
+     "team": "Phantom",
+     "unrivaled": {
+      "games": 14,
+      "minutesPerGame": 15.6,
+      "pointsPerGame": 8.4,
+      "reboundsPerGame": 4.1,
+      "assistsPerGame": 4.0
+     },
+     "wnbaBefore": {
+      "season": 2025,
+      "games": 41,
+      "minutes": 1192.0,
+      "gameScorePer40": 12.06,
+      "minutesShare": 0.1354,
+      "startsShare": 0.9318,
+      "capHit": 200000.0,
+      "capShare": 0.1327
+     },
+     "wnbaAfter": {
+      "season": 2026,
+      "games": 40,
+      "minutes": 1130.0,
+      "gameScorePer40": 13.53,
+      "minutesShare": 0.1276,
+      "startsShare": 0.6136,
+      "capHit": 555000.0,
+      "capShare": 0.0793
+     }
+    }
+   ]
+  },
+  {
+   "slug": "natisha-hiedeman",
+   "name": "Natisha Hiedeman",
+   "position": "Guard",
+   "seasons": [
+    {
+     "unrivaledSeason": 2025,
+     "team": "Rose",
+     "unrivaled": {
+      "games": 12,
+      "minutesPerGame": 10.3,
+      "pointsPerGame": 7.8,
+      "reboundsPerGame": 3.4,
+      "assistsPerGame": 2.2
+     },
+     "wnbaBefore": {
+      "season": 2024,
+      "games": 40,
+      "minutes": 608.0,
+      "gameScorePer40": 9.8,
+      "minutesShare": 0.0753,
+      "startsShare": 0.0,
+      "capHit": 120000.0,
+      "capShare": 0.082
+     },
+     "wnbaAfter": {
+      "season": 2025,
+      "games": 44,
+      "minutes": 831.0,
+      "gameScorePer40": 14.88,
+      "minutesShare": 0.0942,
+      "startsShare": 0.0,
+      "capHit": 135000.0,
+      "capShare": 0.0896
+     }
+    },
+    {
+     "unrivaledSeason": 2026,
+     "team": "Hive",
+     "unrivaled": {
+      "games": 12,
+      "minutesPerGame": 8.1,
+      "pointsPerGame": 6.1,
+      "reboundsPerGame": 1.9,
+      "assistsPerGame": 1.3
+     },
+     "wnbaBefore": {
+      "season": 2025,
+      "games": 44,
+      "minutes": 831.0,
+      "gameScorePer40": 14.88,
+      "minutesShare": 0.0942,
+      "startsShare": 0.0,
+      "capHit": 135000.0,
+      "capShare": 0.0896
+     },
+     "wnbaAfter": {
+      "season": 2026,
+      "games": 40,
+      "minutes": 1198.0,
+      "gameScorePer40": 14.32,
+      "minutesShare": 0.1357,
+      "startsShare": 0.9091,
+      "capHit": 750000.0,
+      "capShare": 0.1071
+     }
+    }
+   ]
+  },
+  {
+   "slug": "naz-hillmon",
+   "name": "Naz Hillmon",
+   "position": "Forward",
+   "seasons": [
+    {
+     "unrivaledSeason": 2025,
+     "team": "Rose",
+     "unrivaled": {
+      "games": 1,
+      "minutesPerGame": 0.0,
+      "pointsPerGame": 0.0,
+      "reboundsPerGame": 0.0,
+      "assistsPerGame": 0.0
+     },
+     "wnbaBefore": {
+      "season": 2024,
+      "games": 40,
+      "minutes": 868.0,
+      "gameScorePer40": 11.1,
+      "minutesShare": 0.1074,
+      "startsShare": 0.475,
+      "capHit": 71124.0,
+      "capShare": 0.0486
+     },
+     "wnbaAfter": {
+      "season": 2025,
+      "games": 44,
+      "minutes": 1122.0,
+      "gameScorePer40": 12.79,
+      "minutesShare": 0.1271,
+      "startsShare": 0.3864,
+      "capHit": 80823.0,
+      "capShare": 0.0536
+     }
+    },
+    {
+     "unrivaledSeason": 2026,
+     "team": "Laces",
+     "unrivaled": {
+      "games": 14,
+      "minutesPerGame": 12.2,
+      "pointsPerGame": 8.3,
+      "reboundsPerGame": 6.9,
+      "assistsPerGame": 1.1
+     },
+     "wnbaBefore": {
+      "season": 2025,
+      "games": 44,
+      "minutes": 1122.0,
+      "gameScorePer40": 12.79,
+      "minutesShare": 0.1271,
+      "startsShare": 0.3864,
+      "capHit": 80823.0,
+      "capShare": 0.0536
+     },
+     "wnbaAfter": {
+      "season": 2026,
+      "games": 43,
+      "minutes": 1237.0,
+      "gameScorePer40": 9.7,
+      "minutesShare": 0.14,
+      "startsShare": 0.9318,
+      "capHit": 840000.0,
+      "capShare": 0.12
+     }
+    }
+   ]
+  },
+  {
+   "slug": "paige-bueckers",
+   "name": "Paige Bueckers",
+   "position": "Guard",
+   "seasons": [
+    {
+     "unrivaledSeason": 2026,
+     "team": "Breeze",
+     "unrivaled": {
+      "games": 14,
+      "minutesPerGame": 18.9,
+      "pointsPerGame": 22.1,
+      "reboundsPerGame": 6.1,
+      "assistsPerGame": 5.5
+     },
+     "wnbaBefore": {
+      "season": 2025,
+      "games": 36,
+      "minutes": 1197.0,
+      "gameScorePer40": 18.78,
+      "minutesShare": 0.1356,
+      "startsShare": 0.8182,
+      "capHit": 78831.0,
+      "capShare": 0.0523
+     },
+     "wnbaAfter": {
+      "season": 2026,
+      "games": 42,
+      "minutes": 1375.0,
+      "gameScorePer40": 20.41,
+      "minutesShare": 0.1554,
+      "startsShare": 0.9545,
+      "capHit": 500000.0,
+      "capShare": 0.0714
+     }
+    }
+   ]
+  },
+  {
+   "slug": "rachel-banham",
+   "name": "Rachel Banham",
+   "position": "Guard",
+   "seasons": [
+    {
+     "unrivaledSeason": 2026,
+     "team": "Lunar Owls",
+     "unrivaled": {
+      "games": 14,
+      "minutesPerGame": 6.6,
+      "pointsPerGame": 4.4,
+      "reboundsPerGame": 1.7,
+      "assistsPerGame": 0.9
+     },
+     "wnbaBefore": {
+      "season": 2025,
+      "games": 44,
+      "minutes": 1084.0,
+      "gameScorePer40": 9.05,
+      "minutesShare": 0.1231,
+      "startsShare": 0.75,
+      "capHit": 95000.0,
+      "capShare": 0.063
+     },
+     "wnbaAfter": {
+      "season": 2026,
+      "games": 40,
+      "minutes": 551.0,
+      "gameScorePer40": 7.83,
+      "minutesShare": 0.0622,
+      "startsShare": 0.0455,
+      "capHit": 425000.0,
+      "capShare": 0.0607
+     }
+    }
+   ]
+  },
+  {
+   "slug": "rae-burrell",
+   "name": "Rae Burrell",
+   "position": "Guard",
+   "seasons": [
+    {
+     "unrivaledSeason": 2025,
+     "team": "Vinyl",
+     "unrivaled": {
+      "games": 13,
+      "minutesPerGame": 9.6,
+      "pointsPerGame": 8.5,
+      "reboundsPerGame": 2.5,
+      "assistsPerGame": 1.5
+     },
+     "wnbaBefore": {
+      "season": 2024,
+      "games": 37,
+      "minutes": 579.0,
+      "gameScorePer40": 10.71,
+      "minutesShare": 0.0722,
+      "startsShare": 0.175,
+      "capHit": 125000.0,
+      "capShare": 0.0854
+     },
+     "wnbaAfter": {
+      "season": 2025,
+      "games": 28,
+      "minutes": 516.0,
+      "gameScorePer40": 11.14,
+      "minutesShare": 0.0581,
+      "startsShare": 0.0227,
+      "capHit": 137500.0,
+      "capShare": 0.0912
+     }
+    },
+    {
+     "unrivaledSeason": 2026,
+     "team": "Vinyl",
+     "unrivaled": {
+      "games": 14,
+      "minutesPerGame": 12.1,
+      "pointsPerGame": 12.8,
+      "reboundsPerGame": 3.7,
+      "assistsPerGame": 1.9
+     },
+     "wnbaBefore": {
+      "season": 2025,
+      "games": 28,
+      "minutes": 516.0,
+      "gameScorePer40": 11.14,
+      "minutesShare": 0.0581,
+      "startsShare": 0.0227,
+      "capHit": 137500.0,
+      "capShare": 0.0912
+     },
+     "wnbaAfter": {
+      "season": 2026,
+      "games": 43,
+      "minutes": 1242.0,
+      "gameScorePer40": 13.11,
+      "minutesShare": 0.1407,
+      "startsShare": 0.7955,
+      "capHit": 277500.0,
+      "capShare": 0.0396
+     }
+    }
+   ]
+  },
+  {
+   "slug": "rebecca-allen",
+   "name": "Rebecca Allen",
+   "position": "Guard",
+   "seasons": [
+    {
+     "unrivaledSeason": 2026,
+     "team": "Lunar Owls",
+     "unrivaled": {
+      "games": 13,
+      "minutesPerGame": 9.5,
+      "pointsPerGame": 3.8,
+      "reboundsPerGame": 2.7,
+      "assistsPerGame": 1.0
+     },
+     "wnbaBefore": {
+      "season": 2025,
+      "games": 44,
+      "minutes": 824.0,
+      "gameScorePer40": 6.82,
+      "minutesShare": 0.0936,
+      "startsShare": 0.3864,
+      "capHit": 160000.0,
+      "capShare": 0.1062
+     },
+     "wnbaAfter": {
+      "season": 2026,
+      "games": 29,
+      "minutes": 529.0,
+      "gameScorePer40": 8.9,
+      "minutesShare": 0.0598,
+      "startsShare": 0.2727,
+      "capHit": 350000.0,
+      "capShare": 0.05
+     }
+    }
+   ]
+  },
+  {
+   "slug": "rhyne-howard",
+   "name": "Rhyne Howard",
+   "position": "Guard",
+   "seasons": [
+    {
+     "unrivaledSeason": 2025,
+     "team": "Vinyl",
+     "unrivaled": {
+      "games": 13,
+      "minutesPerGame": 19.8,
+      "pointsPerGame": 20.5,
+      "reboundsPerGame": 5.7,
+      "assistsPerGame": 2.2
+     },
+     "wnbaBefore": {
+      "season": 2024,
+      "games": 30,
+      "minutes": 1015.0,
+      "gameScorePer40": 14.4,
+      "minutesShare": 0.1256,
+      "startsShare": 0.725,
+      "capHit": 80943.0,
+      "capShare": 0.0553
+     },
+     "wnbaAfter": {
+      "season": 2025,
+      "games": 33,
+      "minutes": 1151.0,
+      "gameScorePer40": 15.16,
+      "minutesShare": 0.1304,
+      "startsShare": 0.7273,
+      "capHit": 91981.0,
+      "capShare": 0.061
+     }
+    },
+    {
+     "unrivaledSeason": 2026,
+     "team": "Vinyl",
+     "unrivaled": {
+      "games": 13,
+      "minutesPerGame": 20.7,
+      "pointsPerGame": 16.3,
+      "reboundsPerGame": 4.7,
+      "assistsPerGame": 3.1
+     },
+     "wnbaBefore": {
+      "season": 2025,
+      "games": 33,
+      "minutes": 1151.0,
+      "gameScorePer40": 15.16,
+      "minutesShare": 0.1304,
+      "startsShare": 0.7273,
+      "capHit": 91981.0,
+      "capShare": 0.061
+     },
+     "wnbaAfter": {
+      "season": 2026,
+      "games": 43,
+      "minutes": 1472.0,
+      "gameScorePer40": 16.71,
+      "minutesShare": 0.1666,
+      "startsShare": 0.9773,
+      "capHit": 1100000.0,
+      "capShare": 0.1571
+     }
+    }
+   ]
+  },
+  {
+   "slug": "rickea-jackson",
+   "name": "Rickea Jackson",
+   "position": "Forward",
+   "seasons": [
+    {
+     "unrivaledSeason": 2025,
+     "team": "Mist",
+     "unrivaled": {
+      "games": 14,
+      "minutesPerGame": 14.2,
+      "pointsPerGame": 13.7,
+      "reboundsPerGame": 4.1,
+      "assistsPerGame": 1.0
+     },
+     "wnbaBefore": {
+      "season": 2024,
+      "games": 40,
+      "minutes": 1149.0,
+      "gameScorePer40": 11.83,
+      "minutesShare": 0.1432,
+      "startsShare": 0.875,
+      "capHit": 76535.0,
+      "capShare": 0.0523
+     },
+     "wnbaAfter": {
+      "season": 2025,
+      "games": 38,
+      "minutes": 1174.0,
+      "gameScorePer40": 10.87,
+      "minutesShare": 0.1323,
+      "startsShare": 0.8409,
+      "capHit": 78066.0,
+      "capShare": 0.0518
+     }
+    },
+    {
+     "unrivaledSeason": 2026,
+     "team": "Breeze",
+     "unrivaled": {
+      "games": 12,
+      "minutesPerGame": 18.3,
+      "pointsPerGame": 14.9,
+      "reboundsPerGame": 6.0,
+      "assistsPerGame": 2.8
+     },
+     "wnbaBefore": {
+      "season": 2025,
+      "games": 38,
+      "minutes": 1174.0,
+      "gameScorePer40": 10.87,
+      "minutesShare": 0.1323,
+      "startsShare": 0.8409,
+      "capHit": 78066.0,
+      "capShare": 0.0518
+     },
+     "wnbaAfter": {
+      "season": 2026,
+      "games": 4,
+      "minutes": 118.0,
+      "gameScorePer40": 15.59,
+      "minutesShare": 0.0133,
+      "startsShare": 0.0909,
+      "capHit": 430654.0,
+      "capShare": 0.0615
+     }
+    }
+   ]
+  },
+  {
+   "slug": "sabrina-ionescu",
+   "name": "Sabrina Ionescu",
+   "position": "Guard",
+   "seasons": [
+    {
+     "unrivaledSeason": 2025,
+     "team": "Phantom",
+     "unrivaled": {
+      "games": 9,
+      "minutesPerGame": 19.2,
+      "pointsPerGame": 18.2,
+      "reboundsPerGame": 7.0,
+      "assistsPerGame": 4.1
+     },
+     "wnbaBefore": {
+      "season": 2024,
+      "games": 38,
+      "minutes": 1221.0,
+      "gameScorePer40": 16.67,
+      "minutesShare": 0.1525,
+      "startsShare": 0.95,
+      "capHit": 202000.0,
+      "capShare": 0.1381
+     },
+     "wnbaAfter": {
+      "season": 2025,
+      "games": 38,
+      "minutes": 1191.0,
+      "gameScorePer40": 17.87,
+      "minutesShare": 0.1353,
+      "startsShare": 0.8636,
+      "capHit": 222060.0,
+      "capShare": 0.1473
+     }
+    }
+   ]
+  },
+  {
+   "slug": "saniya-rivers",
+   "name": "Saniya Rivers",
+   "position": "Guard",
+   "seasons": [
+    {
+     "unrivaledSeason": 2026,
+     "team": "Vinyl",
+     "unrivaled": {
+      "games": 11,
+      "minutesPerGame": 8.5,
+      "pointsPerGame": 5.2,
+      "reboundsPerGame": 2.4,
+      "assistsPerGame": 1.1
+     },
+     "wnbaBefore": {
+      "season": 2025,
+      "games": 42,
+      "minutes": 1099.0,
+      "gameScorePer40": 11.0,
+      "minutesShare": 0.1244,
+      "startsShare": 0.5682,
+      "capHit": 75643.0,
+      "capShare": 0.0502
+     },
+     "wnbaAfter": {
+      "season": 2026,
+      "games": 38,
+      "minutes": 857.0,
+      "gameScorePer40": 8.43,
+      "minutesShare": 0.0971,
+      "startsShare": 0.4091,
+      "capHit": 309622.0,
+      "capShare": 0.0442
+     }
+    }
+   ]
+  },
+  {
+   "slug": "satou-sabally",
+   "name": "Satou Sabally",
+   "position": "Forward",
+   "seasons": [
+    {
+     "unrivaledSeason": 2025,
+     "team": "Phantom",
+     "unrivaled": {
+      "games": 14,
+      "minutesPerGame": 13.5,
+      "pointsPerGame": 15.3,
+      "reboundsPerGame": 5.7,
+      "assistsPerGame": 1.9
+     },
+     "wnbaBefore": {
+      "season": 2024,
+      "games": 15,
+      "minutes": 511.0,
+      "gameScorePer40": 16.38,
+      "minutesShare": 0.0633,
+      "startsShare": 0.375,
+      "capHit": 195000.0,
+      "capShare": 0.1333
+     },
+     "wnbaAfter": {
+      "season": 2025,
+      "games": 39,
+      "minutes": 1040.0,
+      "gameScorePer40": 16.94,
+      "minutesShare": 0.1182,
+      "startsShare": 0.8864,
+      "capHit": 215000.0,
+      "capShare": 0.1427
+     }
+    }
+   ]
+  },
+  {
+   "slug": "shakira-austin",
+   "name": "Shakira Austin",
+   "position": "Center",
+   "seasons": [
+    {
+     "unrivaledSeason": 2025,
+     "team": "Lunar Owls",
+     "unrivaled": {
+      "games": 14,
+      "minutesPerGame": 9.3,
+      "pointsPerGame": 8.4,
+      "reboundsPerGame": 4.3,
+      "assistsPerGame": 0.6
+     },
+     "wnbaBefore": {
+      "season": 2024,
+      "games": 12,
+      "minutes": 240.0,
+      "gameScorePer40": 15.38,
+      "minutesShare": 0.0298,
+      "startsShare": 0.275,
+      "capHit": 80943.0,
+      "capShare": 0.0553
+     },
+     "wnbaAfter": {
+      "season": 2025,
+      "games": 38,
+      "minutes": 874.0,
+      "gameScorePer40": 15.55,
+      "minutesShare": 0.0989,
+      "startsShare": 0.6818,
+      "capHit": 91981.0,
+      "capShare": 0.061
+     }
+    },
+    {
+     "unrivaledSeason": 2026,
+     "team": "Rose",
+     "unrivaled": {
+      "games": 14,
+      "minutesPerGame": 15.9,
+      "pointsPerGame": 15.6,
+      "reboundsPerGame": 8.5,
+      "assistsPerGame": 1.3
+     },
+     "wnbaBefore": {
+      "season": 2025,
+      "games": 38,
+      "minutes": 874.0,
+      "gameScorePer40": 15.55,
+      "minutesShare": 0.0989,
+      "startsShare": 0.6818,
+      "capHit": 91981.0,
+      "capShare": 0.061
+     },
+     "wnbaAfter": {
+      "season": 2026,
+      "games": 43,
+      "minutes": 1264.0,
+      "gameScorePer40": 18.32,
+      "minutesShare": 0.1412,
+      "startsShare": 0.9773,
+      "capHit": 1190000.0,
+      "capShare": 0.17
+     }
+    }
+   ]
+  },
+  {
+   "slug": "skylar-diggins",
+   "name": "Skylar Diggins",
+   "position": "Guard",
+   "seasons": [
+    {
+     "unrivaledSeason": 2025,
+     "team": "Lunar Owls",
+     "unrivaled": {
+      "games": 14,
+      "minutesPerGame": 16.1,
+      "pointsPerGame": 17.9,
+      "reboundsPerGame": 2.6,
+      "assistsPerGame": 4.7
+     },
+     "wnbaBefore": {
+      "season": 2024,
+      "games": 40,
+      "minutes": 1267.0,
+      "gameScorePer40": 15.41,
+      "minutesShare": 0.1571,
+      "startsShare": 1.0,
+      "capHit": 208219.0,
+      "capShare": 0.1423
+     },
+     "wnbaAfter": {
+      "season": 2025,
+      "games": 43,
+      "minutes": 1346.0,
+      "gameScorePer40": 15.86,
+      "minutesShare": 0.152,
+      "startsShare": 0.9773,
+      "capHit": 214466.0,
+      "capShare": 0.1423
+     }
+    },
+    {
+     "unrivaledSeason": 2026,
+     "team": "Lunar Owls",
+     "unrivaled": {
+      "games": 11,
+      "minutesPerGame": 16.9,
+      "pointsPerGame": 16.7,
+      "reboundsPerGame": 3.7,
+      "assistsPerGame": 4.2
+     },
+     "wnbaBefore": {
+      "season": 2025,
+      "games": 43,
+      "minutes": 1346.0,
+      "gameScorePer40": 15.86,
+      "minutesShare": 0.152,
+      "startsShare": 0.9773,
+      "capHit": 214466.0,
+      "capShare": 0.1423
+     },
+     "wnbaAfter": {
+      "season": 2026,
+      "games": 19,
+      "minutes": 553.0,
+      "gameScorePer40": 14.83,
+      "minutesShare": 0.0624,
+      "startsShare": 0.4318,
+      "capHit": 920000.0,
+      "capShare": 0.1314
+     }
+    }
+   ]
+  },
+  {
+   "slug": "sonia-citron",
+   "name": "Sonia Citron",
+   "position": "Guard",
+   "seasons": [
+    {
+     "unrivaledSeason": 2026,
+     "team": "Hive",
+     "unrivaled": {
+      "games": 13,
+      "minutesPerGame": 16.8,
+      "pointsPerGame": 15.2,
+      "reboundsPerGame": 4.1,
+      "assistsPerGame": 3.1
+     },
+     "wnbaBefore": {
+      "season": 2025,
+      "games": 44,
+      "minutes": 1415.0,
+      "gameScorePer40": 13.62,
+      "minutesShare": 0.1602,
+      "startsShare": 1.0,
+      "capHit": 78831.0,
+      "capShare": 0.0523
+     },
+     "wnbaAfter": {
+      "season": 2026,
+      "games": 40,
+      "minutes": 1320.0,
+      "gameScorePer40": 16.79,
+      "minutesShare": 0.1474,
+      "startsShare": 0.9091,
+      "capHit": 436016.0,
+      "capShare": 0.0623
+     }
+    }
+   ]
+  },
+  {
+   "slug": "stefanie-dolson",
+   "name": "Stefanie Dolson",
+   "position": "Center",
+   "seasons": [
+    {
+     "unrivaledSeason": 2025,
+     "team": "Laces",
+     "unrivaled": {
+      "games": 13,
+      "minutesPerGame": 11.6,
+      "pointsPerGame": 8.4,
+      "reboundsPerGame": 4.8,
+      "assistsPerGame": 1.2
+     },
+     "wnbaBefore": {
+      "season": 2024,
+      "games": 39,
+      "minutes": 1012.0,
+      "gameScorePer40": 11.35,
+      "minutesShare": 0.1258,
+      "startsShare": 0.975,
+      "capHit": 185000.0,
+      "capShare": 0.1264
+     },
+     "wnbaAfter": {
+      "season": 2025,
+      "games": 43,
+      "minutes": 654.0,
+      "gameScorePer40": 6.97,
+      "minutesShare": 0.074,
+      "startsShare": 0.3182,
+      "capHit": 170000.0,
+      "capShare": 0.1128
+     }
+    }
+   ]
+  },
+  {
+   "slug": "sug-sutton",
+   "name": "Sug Sutton",
+   "position": "Guard",
+   "seasons": [
+    {
+     "unrivaledSeason": 2026,
+     "team": "Rose",
+     "unrivaled": {
+      "games": 10,
+      "minutesPerGame": 7.5,
+      "pointsPerGame": 4.9,
+      "reboundsPerGame": 1.1,
+      "assistsPerGame": 1.6
+     },
+     "wnbaBefore": {
+      "season": 2025,
+      "games": 43,
+      "minutes": 1125.0,
+      "gameScorePer40": 8.33,
+      "minutesShare": 0.1274,
+      "startsShare": 0.9773,
+      "capHit": 93831.0,
+      "capShare": 0.0623
+     },
+     "wnbaAfter": {
+      "season": 2026,
+      "games": 25,
+      "minutes": 260.0,
+      "gameScorePer40": 10.29,
+      "minutesShare": 0.0429,
+      "startsShare": 0.0667,
+      "capHit": 249309.0,
+      "capShare": 0.0356
+     }
+    }
+   ]
+  },
+  {
+   "slug": "temi-fagbenle",
+   "name": "Temi Fágbénlé",
+   "position": "Center",
+   "seasons": [
+    {
+     "unrivaledSeason": 2026,
+     "team": "Lunar Owls",
+     "unrivaled": {
+      "games": 14,
+      "minutesPerGame": 9.2,
+      "pointsPerGame": 6.4,
+      "reboundsPerGame": 4.9,
+      "assistsPerGame": 0.9
+     },
+     "wnbaBefore": {
+      "season": 2025,
+      "games": 39,
+      "minutes": 925.0,
+      "gameScorePer40": 10.07,
+      "minutesShare": 0.1048,
+      "startsShare": 0.8636,
+      "capHit": 90000.0,
+      "capShare": 0.0597
+     },
+     "wnbaAfter": {
+      "season": 2026,
+      "games": 25,
+      "minutes": 444.0,
+      "gameScorePer40": 9.09,
+      "minutesShare": 0.0502,
+      "startsShare": 0.2273,
+      "capHit": 1000000.0,
+      "capShare": 0.1429
+     }
+    }
+   ]
+  },
+  {
+   "slug": "tiffany-hayes",
+   "name": "Tiffany Hayes",
+   "position": "Guard",
+   "seasons": [
+    {
+     "unrivaledSeason": 2025,
+     "team": "Laces",
+     "unrivaled": {
+      "games": 10,
+      "minutesPerGame": 15.8,
+      "pointsPerGame": 16.1,
+      "reboundsPerGame": 5.3,
+      "assistsPerGame": 2.6
+     },
+     "wnbaBefore": {
+      "season": 2024,
+      "games": 33,
+      "minutes": 713.0,
+      "gameScorePer40": 14.37,
+      "minutesShare": 0.0888,
+      "startsShare": 0.125,
+      "capHit": 88000.0,
+      "capShare": 0.0601
+     },
+     "wnbaAfter": {
+      "season": 2025,
+      "games": 26,
+      "minutes": 696.0,
+      "gameScorePer40": 11.84,
+      "minutesShare": 0.0789,
+      "startsShare": 0.5455,
+      "capHit": 200000.0,
+      "capShare": 0.1327
+     }
+    },
+    {
+     "unrivaledSeason": 2026,
+     "team": "Phantom",
+     "unrivaled": {
+      "games": 13,
+      "minutesPerGame": 12.2,
+      "pointsPerGame": 11.9,
+      "reboundsPerGame": 3.1,
+      "assistsPerGame": 2.5
+     },
+     "wnbaBefore": {
+      "season": 2025,
+      "games": 26,
+      "minutes": 696.0,
+      "gameScorePer40": 11.84,
+      "minutesShare": 0.0789,
+      "startsShare": 0.5455,
+      "capHit": 200000.0,
+      "capShare": 0.1327
+     },
+     "wnbaAfter": {
+      "season": 2026,
+      "games": 42,
+      "minutes": 714.0,
+      "gameScorePer40": 16.2,
+      "minutesShare": 0.0809,
+      "startsShare": 0.0909,
+      "capHit": 600000.0,
+      "capShare": 0.0857
+     }
+    }
+   ]
+  },
+  {
+   "slug": "veronica-burton",
+   "name": "Veronica Burton",
+   "position": "Guard",
+   "seasons": [
+    {
+     "unrivaledSeason": 2026,
+     "team": "Mist",
+     "unrivaled": {
+      "games": 14,
+      "minutesPerGame": 15.4,
+      "pointsPerGame": 9.6,
+      "reboundsPerGame": 5.7,
+      "assistsPerGame": 4.6
+     },
+     "wnbaBefore": {
+      "season": 2025,
+      "games": 44,
+      "minutes": 1291.0,
+      "gameScorePer40": 15.58,
+      "minutesShare": 0.1463,
+      "startsShare": 1.0,
+      "capHit": 103831.0,
+      "capShare": 0.0689
+     },
+     "wnbaAfter": {
+      "season": 2026,
+      "games": 44,
+      "minutes": 1257.0,
+      "gameScorePer40": 16.8,
+      "minutesShare": 0.1425,
+      "startsShare": 1.0,
+      "capHit": 925000.0,
+      "capShare": 0.1321
+     }
+    }
+   ]
+  }
+ ]
+}
