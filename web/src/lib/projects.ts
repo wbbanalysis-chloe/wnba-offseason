@@ -42,6 +42,14 @@ export const projects: Project[] = [
       "Refit weights track team point margin better on seasons the fit never saw (0.885 vs 0.835) and stop rewarding volume shooting.",
     tags: ["Regression", "Out-of-sample testing", "Metric design"],
   },
+  {
+    href: "/breakout-2027",
+    title: "Who breaks out in 2027?",
+    question: "Can box scores alone tell you which WNBA players are about to make a big jump?",
+    takeaway:
+      "Tested on 2019-2026, the rankings find breakouts about three times as often as chance. Jordan Harrison, Mackenzie Holmes and Aneesah Morrow make both 2027 top 10s.",
+    tags: ["Logistic regression", "Rolling backtest", "Forecasting"],
+  },
 ];
 
 export const GITHUB = "https://github.com/wbbanalysis-chloe/wnba-offseason";
