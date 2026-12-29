@@ -1,0 +1,27 @@
+season,metric,value,unit,scope,source_name,source_url,note
+2025,arena_capacity,850,seats,Miami home arena (Wayfair Arena),Sports Business Journal,https://www.sportsbusinessjournal.com/Articles/2025/01/13/unrivaled-basketball-league/,approximate
+2025,ticket_price_low,45,usd,Miami home arena,Sports Business Journal,https://www.sportsbusinessjournal.com/Articles/2025/01/13/unrivaled-basketball-league/,face value range at launch
+2025,ticket_price_high,250,usd,Miami home arena,Sports Business Journal,https://www.sportsbusinessjournal.com/Articles/2025/01/13/unrivaled-basketball-league/,face value range at launch
+2025,all_games_sold_out,1,flag,Miami home arena,Unrivaled,https://www.unrivaled.basketball/news/unrivaled-numbers-hv7drqrpaw37,league statement
+2025,ticket_revenue_min,1000000,usd,season,Unrivaled,https://www.unrivaled.basketball/news/unrivaled-numbers-hv7drqrpaw37,"""surpassed seven figures""; exact figure not published"
+2025,tv_avg_viewers,221000,viewers,season incl. playoffs (TNT/truTV),Unrivaled,https://www.unrivaled.basketball/news/unrivaled-numbers-hv7drqrpaw37,
+2025,tv_playoff_avg_viewers,284000,viewers,playoffs (TNT/truTV),ESPN,https://www.espn.com/wnba/story/_/id/48146436/unrivaled-sells-arenas-sees-ratings-dip-2nd-season,
+2026,arena_capacity,1000,seats,Miami home arena (Sephora Arena),Yahoo Sports,https://sports.yahoo.com/sports-business/articles/unrivaled-could-leave-miami-behind-123559546.html,"about 1,000 after a ~25% expansion"
+2026,revenue_total,45000000,usd,season,Unrivaled,https://www.unrivaled.basketball/news/unrivaled-numbers-in-season-2-2xxhf3n3q35f,league-reported; all sources
+2026,ticket_revenue_growth,2.04,share,season vs 2025,Unrivaled,https://www.unrivaled.basketball/news/unrivaled-numbers-in-season-2-2xxhf3n3q35f,+204% year over year
+2026,tickets_sold_growth,2.49,share,season vs 2025,Unrivaled,https://www.unrivaled.basketball/news/unrivaled-numbers-in-season-2-2xxhf3n3q35f,+249% year over year; includes tour stops
+2026,merch_revenue_growth,1.30,share,season vs 2025,Unrivaled,https://www.unrivaled.basketball/news/unrivaled-numbers-in-season-2-2xxhf3n3q35f,+130% year over year
+2026,tour_attendance,21490,fans,Philadelphia tour stop (Xfinity Mobile Arena),Unrivaled,https://www.unrivaled.basketball/news/unrivaled-numbers-in-season-2-2xxhf3n3q35f,sellout
+2026,tour_ticket_revenue,1000000,usd,Philadelphia tour stop (Xfinity Mobile Arena),Unrivaled,https://www.unrivaled.basketball/news/unrivaled-numbers-in-season-2-2xxhf3n3q35f,
+2026,tour_merch_revenue,400000,usd,Philadelphia tour stop (Xfinity Mobile Arena),Unrivaled,https://www.unrivaled.basketball/news/unrivaled-numbers-in-season-2-2xxhf3n3q35f,
+2026,tour_attendance,18261,fans,Brooklyn tour stop (Barclays Center),Unrivaled,https://www.unrivaled.basketball/news/unrivaled-numbers-in-season-2-2xxhf3n3q35f,sellout
+2026,tour_ticket_revenue,1100000,usd,Brooklyn tour stop (Barclays Center),Unrivaled,https://www.unrivaled.basketball/news/unrivaled-numbers-in-season-2-2xxhf3n3q35f,
+2026,tour_merch_revenue,405000,usd,Brooklyn tour stop (Barclays Center),Unrivaled,https://www.unrivaled.basketball/news/unrivaled-numbers-in-season-2-2xxhf3n3q35f,
+2026,tv_playoff_avg_viewers,258000,viewers,playoffs (TNT/truTV),Unrivaled,https://www.unrivaled.basketball/news/unrivaled-numbers-in-season-2-2xxhf3n3q35f,-9% vs 2025
+2026,tv_final_viewers,314000,viewers,championship game,Unrivaled,https://www.unrivaled.basketball/news/unrivaled-numbers-in-season-2-2xxhf3n3q35f,
+2026,web_visits,6000000,visits,Jan 5 - Mar 4,Unrivaled,https://www.unrivaled.basketball/news/unrivaled-numbers-in-season-2-2xxhf3n3q35f,+41% vs 2025
+2026,newsletter_open_rate,0.5424,share,season,Unrivaled,https://www.unrivaled.basketball/news/unrivaled-numbers-in-season-2-2xxhf3n3q35f,industry average 28.8% per Unrivaled
+2026,social_followers_league,926600,followers,league accounts,Unrivaled,https://www.unrivaled.basketball/news/unrivaled-numbers-in-season-2-2xxhf3n3q35f,+37%
+2027,tour_stops,8,cities,Season 3 tour,Unrivaled,https://www.unrivaled.basketball/tours/2027/bus,
+2027,la_tour_stop_date,2027-01-08,date,"Los Angeles tour stop (Intuit Dome, Inglewood)",Unrivaled,https://www.unrivaled.basketball/news/unrivaled-announces-first-ever-los-angeles-tour-stop-on-season-threes-opening-night-ihtnxr8jg4kc,season opener; attendance to add once published
+2028,arena_capacity,3000,seats,Santa Monica home (Barker Hangar),Sports Business Journal,https://www.sportsbusinessjournal.com/Articles/2026/12/08/unrivaled-on-verge-of-moving-to-los-angeles-for-2028-season/,venue's listed indoor capacity; Unrivaled's final layout not announced (3k-8k reported)
