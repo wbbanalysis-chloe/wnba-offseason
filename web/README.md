@@ -47,7 +47,9 @@ npm run lint
 
 ## Deploy (Vercel)
 
-In Vercel: **Add New → Project**, import `wbbanalysis-chloe/wnba-offseason`, and set **Root Directory** to `web`. The defaults (framework Next.js, `npm run build`) are right. After that, every merge to `main` redeploys.
+Live at **https://wnba-offseason.vercel.app** (Vercel project `wnba-offseason`, Hobby plan).
+
+How it was set up: in Vercel: **Add New → Project**, import `wbbanalysis-chloe/wnba-offseason`, and set **Root Directory** to `web`. The defaults (framework Next.js, `npm run build`) are right. After that, every merge to `main` redeploys.
 
 ## Adding an analysis page
 
