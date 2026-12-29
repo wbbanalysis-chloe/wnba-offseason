@@ -5,12 +5,14 @@ Each league's stats live in their own file, with their own player names, their
 own season labels and their own stat basis (totals vs per game). This script
 puts them on one shared footing so a player's whole career reads as one
 timeline: college, then WNBA summers, plus whatever she did each winter
-(Unrivaled, Athletes Unlimited, an overseas club).
+(Unrivaled, Athletes Unlimited, an overseas club) and for her country (FIBA).
 
 WHAT GOES IN
   data/clean/player_seasons.parquet         WNBA, from pipeline/build.py (totals)
   data/raw/wbb_player_box_*.parquet         college box scores (player_profiles/college.py
                                             downloads them; see that file for linking rules)
+  player_profiles/inputs/fiba_national_team.csv  FIBA senior national-team events
+                                            (collected once; see player_profiles/fiba.py)
   player_profiles/inputs/unrivaled_...csv   Unrivaled, PER GAME (unrivaled.basketball)
   player_profiles/inputs/athletes_...csv    Athletes Unlimited, season TOTALS
   player_profiles/inputs/offseason_...csv   overseas club stints, games + minutes only
@@ -24,6 +26,7 @@ WHAT COMES OUT (player_profiles/output/)
   name_crosswalk.csv         how every non-WNBA name was linked (or not) to a
                              WNBA player, so every join can be audited
   college_review.csv         college links that were dropped or are ambiguous
+  fiba_review.csv            FIBA links not used because the birth dates disagree
   profiles.json              the same data nested per player, for the website
 
 HOW PLAYERS ARE LINKED
@@ -62,8 +65,9 @@ ID_MERGES_CSV = ROOT / "pipeline" / "id_merges.csv"
 # Where a season sits inside its calendar year, so a career sorts in the order
 # it was played. Winter leagues (Unrivaled Jan-Mar, Athletes Unlimited Feb-Mar,
 # overseas Oct-Apr) all finish before that year's WNBA season starts in May.
-# College also ends in spring; it gets order 0.
-TIMELINE_ORDER = {"college": 0, "winter": 1, "wnba": 2}
+# College also ends in spring; it gets order 0. FIBA national-team events
+# sort after that year's WNBA season (see player_profiles/fiba.py).
+TIMELINE_ORDER = {"college": 0, "winter": 1, "wnba": 2, "fiba": 3}
 
 # The shared columns every league is put into. Anything a source doesn't have
 # stays empty (NaN), never zero: "unknown" and "none" are different things.
@@ -369,6 +373,14 @@ def build(write: bool = True, with_college: bool = True):
         col, college_review = college.load_college(college.wnba_players(w))
         frames.append(col.assign(profile_id=col["athlete_id"].astype(str)))
 
+    from player_profiles import fiba
+    fiba_review = pd.DataFrame()
+    if fiba.FIBA_CSV.exists():
+        raw = pd.read_csv(fiba.FIBA_CSV)
+        fiba_review = raw[~raw["dob_match"]].drop_duplicates("espn_athlete_id")
+        fb = fiba.load_fiba()
+        frames.append(fb.assign(profile_id=fb["athlete_id"].astype(str)))
+
     crosswalk = (
         pd.concat([unr, au, ovs])
         [["league", "player_name", "source_key", "profile_id", "match_method"]]
@@ -390,6 +402,7 @@ def build(write: bool = True, with_college: bool = True):
         players.to_csv(OUTPUT / "players.csv", index=False)
         crosswalk.to_csv(OUTPUT / "name_crosswalk.csv", index=False)
         college_review.to_csv(OUTPUT / "college_review.csv", index=False)
+        fiba_review.to_csv(OUTPUT / "fiba_review.csv", index=False)
         write_json(players, seasons, OUTPUT / "profiles.json")
     return seasons, players, crosswalk
 
@@ -414,7 +427,7 @@ def build_players(seasons: pd.DataFrame) -> pd.DataFrame:
 
     p = pd.DataFrame({"player_name": name})
     p["leagues"] = s.groupby("profile_id")["league"].agg(lambda x: ";".join(sorted(set(x))))
-    for lg in ["college", "wnba", "unrivaled", "athletes_unlimited", "overseas"]:
+    for lg in ["college", "wnba", "unrivaled", "athletes_unlimited", "overseas", "fiba"]:
         y = years(lg)
         p[f"{lg}_first"] = y["min"].reindex(p.index).astype("Int64")
         p[f"{lg}_last"] = y["max"].reindex(p.index).astype("Int64")

@@ -1,13 +1,15 @@
 # Player profiles: one career history per player, across every league
 
 Each league keeps its own stats in its own format. This folder puts them on one
-timeline per player: college, her WNBA summers, plus what she did each winter
-(Unrivaled, Athletes Unlimited or an overseas club). It's the data behind the
+timeline per player: college, her WNBA summers, what she did each winter
+(Unrivaled, Athletes Unlimited or an overseas club), and her senior national
+team (FIBA). It's the data behind the
 player pages on the portfolio site.
 
 **Covers** WNBA 2015–2026, NCAA Division I 2005-06 to 2025-26, Unrivaled
 2025–2026, Athletes Unlimited 2022–2026 and overseas club stints in 2024-25 and
-2025-26. FIBA national-team play comes next, in its own pull request.
+2025-26, and FIBA senior national-team events (Olympics, World Cups,
+continental championships and their qualifiers).
 
 ## Output (`output/`)
 
@@ -18,10 +20,11 @@ player pages on the portfolio site.
 | `profiles.json` | one player, with her seasons nested inside | the website |
 | `name_crosswalk.csv` | one league name → player link | auditing how every non-WNBA name was matched |
 | `college_review.csv` | one college link that was dropped or is ambiguous | deciding the leftover college matches |
+| `fiba_review.csv` | one FIBA player page not used (birth dates disagree) | checking the leftover FIBA matches |
 
 Rebuild with `python player_profiles/build_profiles.py` (after `python pipeline/build.py`).
-Today's build: 4,352 league-season rows for 616 players (1,987 WNBA, 1,653
-college, 93 Unrivaled, 210 Athletes Unlimited, 409 overseas). The first run
+Today's build: 5,354 league-season rows for 616 players (1,987 WNBA, 1,653
+college, 1,002 FIBA, 93 Unrivaled, 210 Athletes Unlimited, 409 overseas). The first run
 downloads about 33 MB of college box scores into `data/raw/`.
 
 ### Key columns
@@ -52,6 +55,21 @@ downloads about 33 MB of college box scores into `data/raw/`.
   in 2012-13, Candace Parker has no minutes). Those rows say "Partial season"
   in `notes`. College totals include conference and NCAA tournament games, the
   way college stats are usually reported; WNBA rows are regular season only.
+- **FIBA rows have no minutes.** FIBA's player page gives games and points,
+  rebounds and assists per game for each event, so totals are per game ×
+  games and per-40 stays empty. Coverage is the players FIBA could be found
+  for (see `player_profiles/fiba.py`), so a missing FIBA row does not prove
+  she never played for her country. The year is FIBA's event year, so
+  qualifiers played in windows over two years carry the tournament's year
+  (EuroBasket 2027 qualifiers from November 2026 show as 2027).
+
+### FIBA links
+FIBA pages were found for 168 WNBA players (every player with 500+ WNBA
+minutes plus every player without US college history was searched); 134 have
+senior national-team events, 1,002 event rows in all. Every link was checked
+by birth date: all 134 FIBA birth dates equal ours. Spot checks against FIBA's
+pages: Breanna Stewart's 2026 World Cup (6 games, 12.8 points) and A'ja
+Wilson's Paris 2024 Olympics (6 games, 18.7 points).
 - **Athletes Unlimited has no team** because teams are re-drafted every week.
   `points` is basketball points, not AU's leaderboard score.
 

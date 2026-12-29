@@ -488,3 +488,13 @@ This version reads one raw CSV and does all cleaning in the notebook, so the not
 - **Link by ESPN ID first.** ESPN uses one ID for college and pro for recent players. Old pro IDs under 100,000 were reused for unrelated college players (IDs 1048 and 1053), so an ID match with a different name on one of those is dropped.
 - **Name fallback for older players** (who had a separate college ID): exact name after removing accents, career ending within 8 seasons before her first WNBA season, and only when exactly one college player fits. Ambiguous cases go to `college_review.csv` unlinked. *Alternative:* also match on school; not available in the WNBA data.
 - **Partial seasons are flagged, not dropped:** before 2013-14, or under 25 team games in ESPN's data.
+
+## 2026-12-16 — Player profiles: FIBA senior national-team events
+
+**Status:** Source chosen by Chloe (read FIBA through the Firecrawl connector, 2026-12-16). Other choices proposed by Claude for her review (part 3 of 3).
+
+- **Source:** each player's fiba.basketball page, "National Team: Senior" table (games, and points, rebounds, assists per game, per event). No minutes on that page, so totals are per game × games and per-40 is empty. *Alternative:* game box scores, which have minutes; rejected because FIBA loads them with JavaScript, and it would take thousands of pages.
+- **Who was searched:** WNBA players with 500+ career minutes, plus everyone without US college history. *Alternative:* all 563; rejected to keep the page count near what Chloe approved.
+- **Link check:** a FIBA page counts only if its name equals the WNBA name (accents removed) and its birth date equals ours. All 134 passed.
+- **Youth events left out** (profiles start at college). **Year = FIBA's event year** (EuroBasket 2027 qualifiers played in Nov 2026 show as 2027).
+- **The input file is committed** (`player_profiles/inputs/fiba_national_team.csv`), because re-collecting it costs paid page reads; `collect_fiba.py` shows how it was parsed.
